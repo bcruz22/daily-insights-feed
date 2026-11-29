@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T00:11:19+00:00",
+ "generated_at": "2026-11-29T02:11:27+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 22,
+  "aqi": 20,
   "pollutant": "OZONE",
   "category": "Good",
-  "observed": "2026-11-28 18:00 EST"
+  "observed": "2026-11-28 20:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -124,42 +124,7 @@
  "m365_roadmap": {
   "status": "ok",
   "window_hours": 72,
-  "items": [
-   {
-    "title": "Microsoft Teams: Open and collaborate on Pages in Teams",
-    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=580886",
-    "published": "2026-11-26T00:16:54+00:00",
-    "categories": [
-     "In development",
-     "General Availability",
-     "Preview",
-     "Targeted Release",
-     "Worldwide (Standard Multi-Tenant)",
-     "GCC",
-     "GCC High",
-     "DoD",
-     "Microsoft Teams",
-     "Desktop",
-     "Mac",
-     "Web"
-    ],
-    "summary": "When someone shares a page in chat or a channel, you can open it in Teams, edit, and discuss with teammates. Open a page in your main Teams window or a new window, whichever works best for you. More info: https://support.microsoft.com/en-us/teams/teams-channels/manage-pages-and-loop-components-in-ch"
-   },
-   {
-    "title": "Microsoft Viva: Access Management for Copilot Analytics",
-    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=578862",
-    "published": "2026-11-26T00:16:54+00:00",
-    "categories": [
-     "In development",
-     "General Availability",
-     "Worldwide (Standard Multi-Tenant)",
-     "GCC",
-     "Microsoft Viva",
-     "Web"
-    ],
-    "summary": "Admins can now manage who has access to Viva Insights - Copilot Analytics, and what they can do, directly in the product. The new Access Management experience brings role assignment and permissions into one place for Global administrators, AI administrators and Viva Insights administrators, instead "
-   }
-  ]
+  "items": []
  },
  "kev": {
   "status": "ok",
