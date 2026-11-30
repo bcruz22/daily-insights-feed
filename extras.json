@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T20:11:52+00:00",
+ "generated_at": "2026-11-30T22:10:51+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 32,
+  "aqi": 31,
   "pollutant": "OZONE",
   "category": "Good",
-  "observed": "2026-11-30 14:00 EST"
+  "observed": "2026-11-30 16:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -313,12 +313,60 @@
   "window_hours": 48,
   "cves": [
    {
+    "id": "CVE-2026-137199",
+    "score": 9.2,
+    "cvss": "4.0",
+    "published": "2026-11-30T21:17:25.533",
+    "summary": "cross-spawn is a cross-platform solution for Node.js spawn and spawnSync. Prior to 6.0.7 and 7.1.0, Windows applications that pass untrusted arguments to commands routed through cmd.exe can be vulnerable because cross-spawn did not account for the second cmd.exe parse performed when a batch file outside node_modules/.bin forwards its arguments. A crafted argument could break out of its quotes and ",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137199"
+   },
+   {
+    "id": "CVE-2026-137198",
+    "score": 8.3,
+    "cvss": "4.0",
+    "published": "2026-11-30T21:17:25.383",
+    "summary": "cross-spawn is a cross-platform solution for Node.js spawn and spawnSync. From 6.0.6 until 6.0.7 and from 7.0.4 until 7.1.0, Windows applications that pass untrusted arguments to commands routed through cmd.exe can be vulnerable because cross-spawn did not correctly double runs of backslashes before a double quote or at the end of an argument. Two or more backslashes could escape the argument's cl",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137198"
+   },
+   {
     "id": "CVE-2026-139876",
     "score": 8.2,
     "cvss": "4.0",
     "published": "2026-11-30T17:18:52.047",
     "summary": "Axios 1.7.6 before 1.21.0 contains a prototype pollution gadget in the fetch adapter signal cleanup in lib/helpers/composeSignals.js that allows attackers to crash Node.js processes. Attackers who pollute Object.prototype.unsubscribe with a non-callable value trigger an uncaught TypeError during AbortSignal cleanup, terminating the process when no uncaughtException handler exists.",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-139876"
+   },
+   {
+    "id": "CVE-2026-137197",
+    "score": 8.1,
+    "cvss": "3.1",
+    "published": "2026-11-30T21:17:25.223",
+    "summary": "cross-spawn is a cross-platform solution for Node.js spawn and spawnSync. Prior to 6.0.8 and 7.1.1, applications running on Windows that pass untrusted arguments can be vulnerable when a command sent through cmd.exe is not written as a plain program name or path. Commands containing quotes, command-name delimiters, trailing whitespace, or a child-specific PATHEXT could cause cross-spawn to miss th",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137197"
+   },
+   {
+    "id": "CVE-2026-137191",
+    "score": 7.8,
+    "cvss": "3.1",
+    "published": "2026-11-30T21:17:24.900",
+    "summary": "Vite+ is a unified toolchain and entry point for web development. From 0.2.9 until 1.5.1, the global vp setup path downloads the pinned pnpm package manager through download_package_manager and executes it without comparing the bytes to a trusted digest. A cloned repository's .npmrc can select an attacker-controlled registry, allowing substituted pnpm bytes to run before dependency installation or",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137191"
+   },
+   {
+    "id": "CVE-2026-137200",
+    "score": 7.5,
+    "cvss": "3.1",
+    "published": "2026-11-30T21:17:25.680",
+    "summary": "Socket.IO enables bidirectional and low-latency communication for every platform. Prior to Engine.IO 6.6.12, a remote unauthenticated client can send an upgrade request to a non-Engine.IO path and disconnect before the destruction timeout fires. The socket can emit an ECONNRESET error before Engine.IO installs its error listener, producing an uncaught exception that crashes the Node.js process. Th",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137200"
+   },
+   {
+    "id": "CVE-2026-137190",
+    "score": 7.0,
+    "cvss": "3.1",
+    "published": "2026-11-30T21:17:24.740",
+    "summary": "Vite+ is a unified toolchain and entry point for web development. From 0.3.3 until 1.5.1, the global vp command line interface's vp env use path can place an unvalidated package-manager version from a repository-selected registry into generated shell export statements. When no project file selects a version, a cloned repository's .npmrc can direct the latest dist-tag lookup to an attacker-controll",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137190"
    }
   ]
  }
