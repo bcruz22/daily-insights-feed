@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T04:08:22+00:00",
+ "generated_at": "2026-12-01T06:08:26+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 28,
+  "aqi": 29,
   "pollutant": "OZONE",
   "category": "Good",
-  "observed": "2026-11-30 22:00 EST"
+  "observed": "2026-12-01 00:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -354,39 +354,6 @@
     "kev_added": "2026-11-25",
     "kev_due": "2026-11-28",
     "kev_name": "Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability"
-   },
-   {
-    "id": "CVE-2026-132224",
-    "score": 7.1,
-    "cvss": "4.0",
-    "published": "2026-11-18T16:18:15.627",
-    "summary": "Optimizely Web Experimentation before 2026-11-17 mishandles the account signup flow, leading to presence of attacker-controlled code in the projectJS (aka Project JavaScript) field of certain cdn.optimizely.com assets.",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132224",
-    "kev_added": "2026-11-24",
-    "kev_due": "2026-11-27",
-    "kev_name": "Optimizely Web Experimentation External Control of Critical State Data Vulnerability"
-   },
-   {
-    "id": "CVE-2026-131914",
-    "score": 9.3,
-    "cvss": "4.0",
-    "published": "2026-11-19T02:17:20.360",
-    "summary": "Deserialization of untrusted data in double-submit cookie vs. form field validation in Idunno.AntiCsrf versions through 0.9.1 Beta on ASP.NET allows remote unauthenticated attackers to execute code via object injection",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131914",
-    "kev_added": "2026-11-24",
-    "kev_due": "2026-11-27",
-    "kev_name": "Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability"
-   },
-   {
-    "id": "CVE-2026-132165",
-    "score": 9.8,
-    "cvss": "3.1",
-    "published": "2026-11-26T01:17:10.290",
-    "summary": "Missing Authentication for Critical Function vulnerability in Drupal Drupal core allows Exploiting Incorrectly Configured Access Control Security Levels. This issue affects Drupal core versions: from 0.0.0 to 10.6.22, from 11.0.0 to 11.3.22, from 11.4.0 to 11.4.13.",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132165",
-    "kev_added": "2026-11-24",
-    "kev_due": "2026-11-27",
-    "kev_name": "Drupal Core Remote Code Execution Vulnerability"
    }
   ]
  },
