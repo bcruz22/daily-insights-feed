@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T14:09:52+00:00",
+ "generated_at": "2026-12-01T16:09:41+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -54,7 +54,7 @@
   "aqi": 26,
   "pollutant": "OZONE",
   "category": "Good",
-  "observed": "2026-12-01 08:00 EST"
+  "observed": "2026-12-01 10:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -79,6 +79,11 @@
  "igel_isn": {
   "status": "ok",
   "notices": [
+   {
+    "isn": "2026-53",
+    "title": "ISN 2026-53: USB2Shell IGEL OS Vulnerability",
+    "link": "https://kb.igel.com/en/security-safety/current/isn-2026-53-usb2shell-igel-os-vulnerability"
+   },
    {
     "isn": "2026-52",
     "title": "ISN 2026-52: Critical Webkit Vulnerability",
@@ -113,11 +118,6 @@
     "isn": "2026-46",
     "title": "ISN 2026-46: Critical Linux Kernel Issue in IGEL OS",
     "link": "https://kb.igel.com/en/security-safety/current/isn-2026-46-critical-linux-kernel-issue-in-igel-os"
-   },
-   {
-    "isn": "2026-45",
-    "title": "ISN 2026-45: EMudhra CA Compromise Affecting UMS",
-    "link": "https://kb.igel.com/en/security-safety/current/isn-2026-45-emudhra-ca-compromise-affecting-ums"
    }
   ]
  },
