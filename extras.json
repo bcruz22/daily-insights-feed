@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T00:11:27+00:00",
+ "generated_at": "2026-12-01T02:10:50+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 29,
+  "aqi": 27,
   "pollutant": "OZONE",
   "category": "Good",
-  "observed": "2026-11-30 18:00 EST"
+  "observed": "2026-11-30 20:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -124,7 +124,67 @@
  "m365_roadmap": {
   "status": "ok",
   "window_hours": 72,
-  "items": []
+  "items": [
+   {
+    "title": "Microsoft Teams: Sensitivity label inheritance for meeting recordings and notes",
+    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582254",
+    "published": "2026-11-30T23:56:15+00:00",
+    "categories": [
+     "In development",
+     "General Availability",
+     "Worldwide (Standard Multi-Tenant)",
+     "GCC",
+     "GCC High",
+     "DoD",
+     "Microsoft Teams",
+     "Android",
+     "Desktop",
+     "iOS",
+     "Mac"
+    ],
+    "summary": "Meeting recordings and notes now automatically inherit your meeting\u2019s sensitivity label. When admins enable label inheritance in the sensitivity label policy, any labeled meeting applies the same label to its MP4 recording and Loop note, ensuring access controls and data handling rules carry forward"
+   },
+   {
+    "title": "Microsoft Teams: Make hybrid meetings feel like everyone's in the room",
+    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581892",
+    "published": "2026-11-30T23:56:15+00:00",
+    "categories": [
+     "In development",
+     "General Availability",
+     "Worldwide (Standard Multi-Tenant)",
+     "Microsoft Teams",
+     "Android"
+    ],
+    "summary": "Help remote attendees see who's in the room and feel like part of the conversation. In meetings in Teams Rooms on Android with Cloud IntelliFrame, Teams recognizes you, adds you to the meeting roster and adjusts camera views to frame the people in the room. To get started, enroll your face profile i"
+   },
+   {
+    "title": "Microsoft Copilot (Microsoft 365): Customize copy behavior on Copilot",
+    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581795",
+    "published": "2026-11-30T23:56:15+00:00",
+    "categories": [
+     "In development",
+     "General Availability",
+     "Worldwide (Standard Multi-Tenant)",
+     "Microsoft Copilot (Microsoft 365)",
+     "Web"
+    ],
+    "summary": "Customize how citations are copied Choose whether citations are included when you copy a Copilot response. Keep Copy with sources turned on to include citations with your copied content, making it easier to preserve and reference the original sources. Turn it off when you want clean text that\u2019s read"
+   },
+   {
+    "title": "Microsoft Copilot (Microsoft 365): Enhanced prompt categories for Microsoft 365 Copilot",
+    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581736",
+    "published": "2026-11-30T23:56:15+00:00",
+    "categories": [
+     "In development",
+     "General Availability",
+     "Worldwide (Standard Multi-Tenant)",
+     "Microsoft Viva",
+     "Microsoft Copilot (Microsoft 365)",
+     "Web"
+    ],
+    "summary": "Enhanced prompt categories provide a detailed view of Copilot Chat usage by users with a Microsoft 365 Copilot license. Copilot Chat prompts are classified into 13 categories and 41 subcategories, which show how users apply Copilot Chat in their work. The enhanced categories replace the four legacy "
+   }
+  ]
  },
  "kev": {
   "status": "ok",
