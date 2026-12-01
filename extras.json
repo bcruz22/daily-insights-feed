@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T22:10:51+00:00",
+ "generated_at": "2026-12-01T00:11:27+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 31,
+  "aqi": 29,
   "pollutant": "OZONE",
   "category": "Good",
-  "observed": "2026-11-30 16:00 EST"
+  "observed": "2026-11-30 18:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -130,6 +130,28 @@
   "status": "ok",
   "window_days": 7,
   "cves": [
+   {
+    "id": "CVE-2026-61500",
+    "score": 9.3,
+    "cvss": "4.0",
+    "published": "2026-07-13T18:16:29.903",
+    "summary": "Rejetto HFS 3.0.0 through 3.2.0 derives its session-cookie signing key from the non-cryptographic Math.random() generator and discloses outputs of the same generator to unauthenticated clients during login. A remote attacker can collect a small number of login responses, reconstruct the generator's state, recover the signing key, and forge a valid administrator session cookie, leading to full admi",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500",
+    "kev_added": "2026-11-30",
+    "kev_due": "2026-12-03",
+    "kev_name": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability"
+   },
+   {
+    "id": "CVE-2026-125160",
+    "score": 6.3,
+    "cvss": "4.0",
+    "published": "2026-11-17T11:17:25.030",
+    "summary": "Files uploaded through FileUpload or ImageUpload elements are stored in an unguessable sub-folder that remains the same for the whole form session. If storing an uploaded file failed, for example because of a file name exceeding the file system's length limit, the raw error message was shown to the frontend user disclosing the storage path including the unguessable folder name and the server's tem",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160",
+    "kev_added": "2026-11-30",
+    "kev_due": "2026-12-14",
+    "kev_name": "TYPO3 CMS Information Disclosure Vulnerability"
+   },
    {
     "id": "CVE-2026-136716",
     "score": 9.8,
@@ -359,6 +381,46 @@
     "published": "2026-11-30T21:17:25.680",
     "summary": "Socket.IO enables bidirectional and low-latency communication for every platform. Prior to Engine.IO 6.6.12, a remote unauthenticated client can send an upgrade request to a non-Engine.IO path and disconnect before the destruction timeout fires. The socket can emit an ECONNRESET error before Engine.IO installs its error listener, producing an uncaught exception that crashes the Node.js process. Th",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137200"
+   },
+   {
+    "id": "CVE-2026-140001",
+    "score": 7.5,
+    "cvss": "3.1",
+    "published": "2026-11-30T22:17:29.533",
+    "summary": "websocket-driver is a WebSocket protocol handler with pluggable input and output. Prior to 0.8.1, the fragmented-message buffer stores every received frame payload, including zero-length Buffer objects, until a final fragment arrives. An unauthenticated remote client can keep one message unfinished while sending an indefinite stream of zero-length continuation frames, causing the fragment array to",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140001"
+   },
+   {
+    "id": "CVE-2026-140003",
+    "score": 7.5,
+    "cvss": "3.1",
+    "published": "2026-11-30T22:17:29.830",
+    "summary": "websocket-driver is a WebSocket protocol handler with pluggable input and output. Prior to 0.8.0, the draft76 handshake parser derives integers from Sec-WebSocket-Key1 and Sec-WebSocket-Key2 by extracting digits and dividing by the number of spaces, then writes the results as unsigned 32-bit values. An unauthenticated remote client can supply a key whose derived value exceeds 32 bits, causing a Bu",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140003"
+   },
+   {
+    "id": "CVE-2026-140005",
+    "score": 7.5,
+    "cvss": "3.1",
+    "published": "2026-11-30T22:17:30.120",
+    "summary": "websocket-driver is a WebSocket protocol handler with pluggable input and output. Prior to 0.8.0, pong payloads are used directly as property names in an ordinary JavaScript callback object, allowing inherited Object properties to be selected even when no matching ping callback was registered. An unauthenticated remote peer can send a pong whose payload names a property such as __proto__ or hasOwn",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140005"
+   },
+   {
+    "id": "CVE-2026-140009",
+    "score": 7.5,
+    "cvss": "3.1",
+    "published": "2026-11-30T22:17:30.703",
+    "summary": "ws is an open source WebSocket client and server for Node.js. Prior to 5.2.8, 6.2.7, 7.5.14, and 8.23.0, a malicious WebSocket peer can send Ping frames while stopping reads, causing ws to generate and buffer automatic Pong responses without a pending-response bound. The queued Pong frames can exhaust process memory and terminate the application; disabling autoPong where available or combining rat",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140009"
+   },
+   {
+    "id": "CVE-2026-140102",
+    "score": 7.5,
+    "cvss": "3.1",
+    "published": "2026-11-30T23:17:24.697",
+    "summary": "http-proxy-middleware is node.js http-proxy middleware. From 0.8.0 until 2.0.12, 3.0.11, and 4.2.2, an Upgrade request whose path does not match pathFilter can leave the raw socket without an error listener when ws: true is enabled. A remote unauthenticated client can send such an Upgrade request and reset the TCP connection, causing an unhandled ECONNRESET error that terminates the gateway proces",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140102"
    },
    {
     "id": "CVE-2026-137190",
