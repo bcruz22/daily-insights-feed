@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T22:12:31+00:00",
+ "generated_at": "2026-12-02T00:08:07+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -39,8 +39,8 @@
   },
   "plex": {
    "status": "ok",
-   "version": "1.43.5.11079-b3b13e506",
-   "published": "2026-10-23T11:44:26+00:00"
+   "version": "1.43.6.11212-fa660d0cd",
+   "published": "2026-11-23T16:57:36+00:00"
   }
  },
  "uv": {
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 31,
+  "aqi": 30,
   "pollutant": "OZONE",
   "category": "Good",
-  "observed": "2026-12-01 16:00 EST"
+  "observed": "2026-12-01 18:00 EST"
  },
  "nodejs": {
   "status": "ok",
