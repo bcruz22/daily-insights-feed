@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T16:08:30+00:00",
+ "generated_at": "2026-12-02T18:13:07+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 39,
+  "aqi": 29,
   "pollutant": "PM2.5",
   "category": "Good",
-  "observed": "2026-12-02 10:00 EST"
+  "observed": "2026-12-02 12:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -358,6 +358,14 @@
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137199"
    },
    {
+    "id": "CVE-2026-142184",
+    "score": 8.7,
+    "cvss": "4.0",
+    "published": "2026-12-02T17:17:39.130",
+    "summary": "Formidable through 3.5.4 contains an inefficient regular expression vulnerability in IncomingForm._getFileName that allows remote unauthenticated attackers to cause denial of service via crafted Content-Disposition headers. Attackers can send multipart requests with long part headers containing many repeated filename= sequences to block the Node.js event loop and delay all other requests.",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142184"
+   },
+   {
     "id": "CVE-2026-137198",
     "score": 8.3,
     "cvss": "4.0",
@@ -366,12 +374,12 @@
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137198"
    },
    {
-    "id": "CVE-2026-139876",
+    "id": "CVE-2026-142215",
     "score": 8.2,
     "cvss": "4.0",
-    "published": "2026-11-30T17:18:52.047",
-    "summary": "Axios 1.7.6 before 1.21.0 contains a prototype pollution gadget in the fetch adapter signal cleanup in lib/helpers/composeSignals.js that allows attackers to crash Node.js processes. Attackers who pollute Object.prototype.unsubscribe with a non-callable value trigger an uncaught TypeError during AbortSignal cleanup, terminating the process when no uncaughtException handler exists.",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-139876"
+    "published": "2026-12-02T17:17:43.937",
+    "summary": "@libp2p/gossipsub through 17.2.3 contains an uncontrolled resource consumption vulnerability that allows remote peers to grow the metrics registry by sending messages with arbitrary topics when metrics are enabled. Attackers can send messages with unbounded distinct topic strings, creating never-removed labelled time series before validation, to exhaust Node.js process memory.",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142215"
    },
    {
     "id": "CVE-2026-137197",
@@ -388,6 +396,14 @@
     "published": "2026-11-30T21:17:24.900",
     "summary": "Vite+ is a unified toolchain and entry point for web development. From 0.2.9 until 1.5.1, the global vp setup path downloads the pinned pnpm package manager through download_package_manager and executes it without comparing the bytes to a trusted digest. A cloned repository's .npmrc can select an attacker-controlled registry, allowing substituted pnpm bytes to run before dependency installation or",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137191"
+   },
+   {
+    "id": "CVE-2026-142226",
+    "score": 7.7,
+    "cvss": "4.0",
+    "published": "2026-12-02T17:17:45.640",
+    "summary": "DeepSeek Harness experimental inspector through 0.2.3-alpha.3 contains a remote code execution vulnerability that allows local processes or malicious web pages to run code via an unauthenticated CDP WebSocket. Attackers can use DNS rebinding to read the targetId from /json, open /devtools/page/ , and call Runtime.evaluate to execute JavaScript in the host Node.js process.",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142226"
    },
    {
     "id": "CVE-2026-137200",
@@ -636,6 +652,14 @@
     "published": "2026-12-01T19:17:15.080",
     "summary": "node-tar is a tar archive manipulation library for Node.js. From 7.5.22 until 8.0.0, during synchronous stream extraction, UnpackSync performs entry work without calling PEND, but inherited nonfatal error handling calls UNPEND after an entry fails. The pending counter becomes negative, so the exactly-zero completion condition is never reached and the stream does not emit end, finish, or close. The",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140252"
+   },
+   {
+    "id": "CVE-2026-142225",
+    "score": 7.1,
+    "cvss": "4.0",
+    "published": "2026-12-02T17:17:45.467",
+    "summary": "Bytebase DBHub through 2.1.0 contains a regular expression denial of service vulnerability that allows MCP clients to block the server by supplying crafted LIKE patterns to search_objects. Attackers can submit short patterns with many % wildcards that likePatternToRegex converts to unbounded .* expressions, causing polynomial backtracking that blocks the Node.js event loop for all sessions.",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142225"
    },
    {
     "id": "CVE-2026-137190",
