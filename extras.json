@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T00:08:07+00:00",
+ "generated_at": "2026-12-02T02:10:39+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 30,
-  "pollutant": "OZONE",
-  "category": "Good",
-  "observed": "2026-12-01 18:00 EST"
+  "aqi": 56,
+  "pollutant": "PM2.5",
+  "category": "Moderate",
+  "observed": "2026-12-01 20:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -126,13 +126,110 @@
   "window_hours": 72,
   "items": [
    {
+    "title": "Planner: Custom templates in shared and private channels in Microsoft Teams",
+    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582255",
+    "published": "2026-12-01T23:59:32+00:00",
+    "categories": [
+     "In development",
+     "General Availability",
+     "Preview",
+     "Worldwide (Standard Multi-Tenant)",
+     "Microsoft Teams",
+     "Planner",
+     "Web"
+    ],
+    "summary": "You can now use custom templates in Planner through shared and private channels in Microsoft Teams. This will let you create and publish a new template or reuse an existing template published to the channel. GA date: February CY2027 Preview date: January CY2026"
+   },
+   {
+    "title": "Microsoft Copilot (Microsoft 365): Export Copilot responses to Word, Excel, PowerPoint, and PDF",
+    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582253",
+    "published": "2026-12-01T23:59:32+00:00",
+    "categories": [
+     "In development",
+     "General Availability",
+     "Worldwide (Standard Multi-Tenant)",
+     "Microsoft Copilot (Microsoft 365)",
+     "Desktop",
+     "Web"
+    ],
+    "summary": "Users can now export their chat responses to more formats, including PowerPoint, Excel, and PDF documents. Exports are now model-generated, allowing content to be transformed seamlessly across formats, making content easier to edit, share, and use across Microsoft 365. GA date: December CY2026"
+   },
+   {
+    "title": "Microsoft Teams: See two shared screens side by side in Teams Rooms",
+    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582103",
+    "published": "2026-12-01T23:59:32+00:00",
+    "categories": [
+     "In development",
+     "General Availability",
+     "Worldwide (Standard Multi-Tenant)",
+     "Microsoft Teams",
+     "Android"
+    ],
+    "summary": "Keep meetings in Teams Rooms on Android moving with fewer interruptions from passing screen sharing back and forth. You can now view up to two shared screens side by side and switch to an expanded view when you want to focus on one. You can see who is presenting each screen, and layouts are optimize"
+   },
+   {
+    "title": "Microsoft Copilot (Microsoft 365): Copilot Workspaces - Organize shared workspace content into sections",
+    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582069",
+    "published": "2026-12-01T23:59:32+00:00",
+    "categories": [
+     "In development",
+     "General Availability",
+     "Preview",
+     "Worldwide (Standard Multi-Tenant)",
+     "Microsoft 365 app",
+     "Microsoft Copilot (Microsoft 365)",
+     "Web"
+    ],
+    "summary": "In Copilot Workspaces, you can now group files, pages, and other content into named sections such as Planning, Research, and Deliverables. Create and reorder sections, move content between them, and expand or collapse each section as needed. Everyone in the workspace sees the same organization. GA d"
+   },
+   {
+    "title": "Microsoft Copilot (Microsoft 365): Copilot Workspaces - Add an existing Project as a reference",
+    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582068",
+    "published": "2026-12-01T23:59:32+00:00",
+    "categories": [
+     "In development",
+     "General Availability",
+     "Preview",
+     "Worldwide (Standard Multi-Tenant)",
+     "Microsoft 365 app",
+     "Microsoft Copilot (Microsoft 365)",
+     "Web"
+    ],
+    "summary": "In Copilot Workspaces, you can now link an existing Project in Copilot from \"Add content\" just like you add files and other references. Copilot in the Workspace can use supported files from the project\u2019s context and outputs to inform chat responses in the workspace, without copying those files. GA d"
+   },
+   {
+    "title": "Microsoft Viva: Inline images in discussion posts",
+    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581740",
+    "published": "2026-12-01T23:59:32+00:00",
+    "categories": [
+     "In development",
+     "General Availability",
+     "Worldwide (Standard Multi-Tenant)",
+     "Microsoft Viva",
+     "Web"
+    ],
+    "summary": "Viva Engage is introducing support for inline images in discussion posts, making it easier to create rich, visually engaging conversations. Users will be able to insert images directly within the body of a post, alongside text, rather than having images appear only as attachments at the bottom. GA d"
+   },
+   {
+    "title": "Microsoft Teams: Share key moments from your large events with Event Highlights",
+    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581727",
+    "published": "2026-12-01T23:59:32+00:00",
+    "categories": [
+     "In development",
+     "General Availability",
+     "Worldwide (Standard Multi-Tenant)",
+     "Microsoft Teams",
+     "Desktop"
+    ],
+    "summary": "Help people quickly catch up on what mattered after your large events in Teams. Event Highlights is coming soon for eligible users and uses AI to create highlights from the transcript of events optimized for scale (previously called town halls). After your event ends, go back to its details in the E"
+   },
+   {
     "title": "Microsoft Teams: Sensitivity label inheritance for meeting recordings and notes",
     "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582254",
     "published": "2026-11-30T23:56:15+00:00",
     "categories": [
      "In development",
      "General Availability",
-     "Worldwide (Standard Multi-Tenant)",
      "GCC",
      "GCC High",
      "DoD",
@@ -140,7 +237,8 @@
      "Android",
      "Desktop",
      "iOS",
-     "Mac"
+     "Mac",
+     "Web"
     ],
     "summary": "Meeting recordings and notes now automatically inherit your meeting\u2019s sensitivity label. When admins enable label inheritance in the sensitivity label policy, any labeled meeting applies the same label to its MP4 recording and Loop note, ensuring access controls and data handling rules carry forward"
    },
