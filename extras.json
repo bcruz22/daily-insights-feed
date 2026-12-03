@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T18:11:42+00:00",
+ "generated_at": "2026-12-03T20:09:27+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 62,
+  "aqi": 56,
   "pollutant": "PM2.5",
   "category": "Moderate",
-  "observed": "2026-12-03 12:00 EST"
+  "observed": "2026-12-03 14:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -125,51 +125,6 @@
   "status": "ok",
   "window_hours": 72,
   "items": [
-   {
-    "title": "Microsoft Copilot (Microsoft 365): Automatically generate a segment of your target groups contacts",
-    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582571",
-    "published": "2026-12-02T23:58:27+00:00",
-    "categories": [
-     "In development",
-     "General Availability",
-     "Preview",
-     "Worldwide (Standard Multi-Tenant)",
-     "Microsoft Copilot (Microsoft 365)",
-     "Dynamics 365 Customer Insights - Journeys",
-     "Web"
-    ],
-    "summary": "Directly create a static segment of decision-makers for each account. The segmentation skill in Coworks enable you to easily create a segment of key contacts from your target accounts to start engaging them in your next journeys. Add confirmed contacts as members of a static Customer Insights - Jour"
-   },
-   {
-    "title": "Microsoft Copilot (Microsoft 365): Identify the group of decision makers to engage in each account",
-    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582570",
-    "published": "2026-12-02T23:58:27+00:00",
-    "categories": [
-     "In development",
-     "General Availability",
-     "Preview",
-     "Worldwide (Standard Multi-Tenant)",
-     "Microsoft Copilot (Microsoft 365)",
-     "Dynamics 365 Customer Insights - Journeys",
-     "Web"
-    ],
-    "summary": "Reach the right decision-makers across every account. The Target Group skill in\u00a0Cowork uses your outreach goal and account list to suggest target groups, identifying key stakeholders and their roles in the buying decision. Share your outreach goal and receive suggested target group of contact for ea"
-   },
-   {
-    "title": "Microsoft Copilot (Microsoft 365): Find the right accounts based on your outreach goal in Microsoft Copilot",
-    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582569",
-    "published": "2026-12-02T23:58:27+00:00",
-    "categories": [
-     "In development",
-     "General Availability",
-     "Preview",
-     "Worldwide (Standard Multi-Tenant)",
-     "Microsoft Copilot (Microsoft 365)",
-     "Dynamics 365 Customer Insights - Journeys",
-     "Web"
-    ],
-    "summary": "Turn an outreach prompt into a reviewed account list. The\u00a0Account Context skill\u00a0in Cowork checks your Dynamics 365 Customer Insights, Sales and Customer Service data, to suggest the best accounts\u00a0to engage for your outreach. Describe your outreach goal and the accounts you want to reach in plain lan"
-   },
    {
     "title": "Microsoft Teams: Pause and update your content privately before resuming screen share",
     "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582049",
@@ -348,6 +303,17 @@
   "window_days": 7,
   "cves": [
    {
+    "id": "CVE-2026-87887",
+    "score": 7.5,
+    "cvss": "3.0",
+    "published": "2026-12-03T15:17:16.633",
+    "summary": "Sensitive information disclosure due to improper authorization. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1031, Acronis Backup plugin for cPanel & WHM (Linux) version 1.9.4 (affected users can downgrade to 1.9.3), Acronis Backup extension for Plesk (Linux) before build 1.8.12.659.",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887",
+    "kev_added": "2026-12-03",
+    "kev_due": "2026-12-17",
+    "kev_name": "Acronis Acronis Backup Incorrect Authorization Vulnerability"
+   },
+   {
     "id": "CVE-2026-61500",
     "score": 9.3,
     "cvss": "4.0",
@@ -433,156 +399,20 @@
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142226"
    },
    {
-    "id": "CVE-2026-140235",
-    "score": 7.2,
-    "cvss": "4.0",
-    "published": "2026-12-01T18:17:27.007",
-    "summary": "node-tar is a tar archive manipulation library for Node.js. From 7.5.0 until 8.0.0, parseKV splits length-delimited PAX records on newline characters, so a newline inside a record value can drop the original field and turn a trailing fragment into a forged path, size, linkpath, or other entry attribute. Default extraction confines a forged path to the extraction root. When preservePaths is enabled",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140235"
-   },
-   {
-    "id": "CVE-2026-140236",
-    "score": 7.2,
-    "cvss": "4.0",
-    "published": "2026-12-01T18:17:27.190",
-    "summary": "node-tar is a tar archive manipulation library for Node.js. Prior to 8.0.0, ReadEntry still applies PAX size values to GNU and PAX metadata entries, causing node-tar to frame archive bodies differently from other tar implementations. Related inconsistencies can bypass maxMetaEntrySize and reverse local-versus-global PAX precedence. The output-archive variant requires the archive-file input repacki",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140236"
-   },
-   {
-    "id": "CVE-2026-140238",
-    "score": 7.2,
-    "cvss": "4.0",
-    "published": "2026-12-01T18:17:27.547",
-    "summary": "node-tar is a tar archive manipulation library for Node.js. Prior to 8.0.0, newline splitting of PAX extended header records permits attacker-controlled entry attributes to be forged. Direct node-tar extraction without strip can overwrite a path within the extraction target. The npm execution chain additionally requires Windows strip:1 normalization, an overwrite of package.json, and later executi",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140238"
-   },
-   {
-    "id": "CVE-2026-140239",
-    "score": 7.2,
-    "cvss": "4.0",
-    "published": "2026-12-01T18:17:27.827",
-    "summary": "node-tar is a tar archive manipulation library for Node.js. Prior to 8.0.0, a PAX Global Extended Header containing linkpath can populate entry.linkpath on every entry returned by tar.Parser without a strict-mode warning. Direct tar.Parser or tar.list consumers that trust this value can create paths or symlinks outside their intended directory, resulting in arbitrary file read or write. Node-tar's",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140239"
-   },
-   {
-    "id": "CVE-2026-140243",
-    "score": 7.2,
-    "cvss": "4.0",
-    "published": "2026-12-01T18:17:28.470",
-    "summary": "node-tar is a tar archive manipulation library for Node.js. From 7.5.5 until 8.0.0, there is a symlink escape from the extraction directory via a trailing /. in the entry path. Any application that extracts attacker-supplied tarballs with tar.x() / tar.extract() and then reads, serves, copies or rewrites the extracted files can be pointed at an arbitrary file outside the extraction directory. This",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140243"
-   },
-   {
-    "id": "CVE-2026-140244",
-    "score": 7.2,
-    "cvss": "4.0",
-    "published": "2026-12-01T18:17:28.623",
-    "summary": "node-tar is a tar archive manipulation library for Node.js. Prior to 8.0.0, the STRIPABSOLUTEPATH linkpath containment check uses path.resolve and collapses parent components without following an earlier archive-created symlink. A second symlink can therefore be planted inside the extraction root while pointing outside it. A later consumer that reads, serves, copies, or archives the extracted tree",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140244"
-   },
-   {
-    "id": "CVE-2026-140245",
-    "score": 7.2,
-    "cvss": "4.0",
-    "published": "2026-12-01T18:17:28.777",
-    "summary": "node-tar is a tar archive manipulation library for Node.js. From 7.5.5 until 8.0.0, symlink linkpath containment bypass via entry paths ending in '/.'. A crafted archive can create a symlink pointing outside the extraction directory using default options and without any warning. The affected security path includes [STRIPABSOLUTEPATH], linkpath, path.posix.dirname(entry.path). This issue is fixed i",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140245"
-   },
-   {
-    "id": "CVE-2026-140246",
-    "score": 7.2,
-    "cvss": "4.0",
-    "published": "2026-12-01T18:17:28.937",
-    "summary": "node-tar is a tar archive manipulation library for Node.js. Prior to 8.0.0, on non-Windows hosts, SymbolicLink extraction applies Windows-style backslash separator semantics during the linkpath containment check but passes the raw linkpath to the filesystem, where a backslash is an ordinary filename character. A crafted archive can therefore plant a link inside the extraction directory that resolv",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140246"
-   },
-   {
-    "id": "CVE-2026-140247",
-    "score": 7.2,
-    "cvss": "4.0",
-    "published": "2026-12-01T18:17:29.093",
-    "summary": "node-tar is a tar archive manipulation library for Node.js. Prior to 8.0.0, a crafted archive can create a SymbolicLink inside the extraction directory whose linkpath contains a previously created symlink component followed by a parent traversal. STRIPABSOLUTEPATH evaluates the target lexically, but the filesystem follows the earlier symlink first, so the planted link target resolves outside the e",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140247"
-   },
-   {
-    "id": "CVE-2026-140248",
-    "score": 7.2,
-    "cvss": "4.0",
-    "published": "2026-12-01T18:17:29.267",
-    "summary": "node-tar is a tar archive manipulation library for Node.js. From 7.5.22 until 8.0.0, with preservePaths disabled, a crafted archive can first create an in-root symlink and then create a second SymbolicLink whose linkpath traverses that symlink followed by a parent component. STRIPABSOLUTEPATH evaluates the target lexically, while the filesystem follows the first symlink before applying the parent ",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140248"
-   },
-   {
-    "id": "CVE-2026-140249",
-    "score": 7.2,
-    "cvss": "4.0",
-    "published": "2026-12-01T18:17:29.427",
-    "summary": "node-tar is a tar archive manipulation library for Node.js. From 7.5.5 until 8.0.0, symlink target escapes the extraction directory through an in-archive symlink chain. An attacker who supplies a tarball can make tar.x() with default options leave symlinks inside the extraction directory that point to any path on the system. tar itself does not write through them, but any later read or write of th",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140249"
-   },
-   {
-    "id": "CVE-2026-140250",
-    "score": 7.2,
-    "cvss": "4.0",
-    "published": "2026-12-01T19:17:14.760",
-    "summary": "node-tar is a tar archive manipulation library for Node.js. From 7.5.5 until 8.0.0, tar.x incorrectly validates symbolic link targets when an archive contains chained symbolic links. An attacker who can supply a crafted archive can cause extraction to create a symbolic link that resolves outside the extraction directory. If the application subsequently follows the link, it may disclose or modify f",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140250"
-   },
-   {
-    "id": "CVE-2026-140234",
-    "score": 7.1,
-    "cvss": "4.0",
-    "published": "2026-12-01T18:17:26.853",
-    "summary": "node-tar is a tar archive manipulation library for Node.js. Prior to 8.0.0, /\\0.*/ truncation stops at \\n, \\r, U+2028 and U+2029, so NUL bytes survive in ustar, GNU and PAX names: a name differential and an async crash. In async extraction, a name that still contains a NUL reaches fs and throws, which crashes a process that doesn't catch it. With strip, the surviving characters make node-tar's vie",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140234"
-   },
-   {
-    "id": "CVE-2026-140240",
-    "score": 7.1,
-    "cvss": "4.0",
-    "published": "2026-12-01T18:17:27.983",
-    "summary": "node-tar is a tar archive manipulation library for Node.js. Prior to 8.0.2, a small crafted archive can exhaust memory or CPU through several path bookkeeping paths. Asynchronous PathReservations performs excessive work for unbounded linkpath depth and long path components, retains completed reservation state, and stores long names in the normalizeUnicode cache whose entry-count limit does not bou",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140240"
-   },
-   {
-    "id": "CVE-2026-140241",
-    "score": 7.1,
-    "cvss": "4.0",
-    "published": "2026-12-01T18:17:28.147",
-    "summary": "node-tar is a tar archive manipulation library for Node.js. From 7.5.22 until 8.0.0, node-tar fails to handle an exception when automatically detecting Zstandard (zstd) compression on Node.js runtimes without native zstd support. An attacker who can supply a specially crafted input file to the asynchronous file listing or extraction API can cause an uncaught exception that terminates the process, ",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140241"
-   },
-   {
-    "id": "CVE-2026-140242",
-    "score": 7.1,
-    "cvss": "4.0",
-    "published": "2026-12-01T18:17:28.307",
-    "summary": "node-tar is a tar archive manipulation library for Node.js. From 7.0.0 until 7.5.24, tar: non-finite PAX size (Infinity) bypasses validation, causing extraction entry loss and an uncaught exception when re-packing. The affected security path includes tar, size, 17 size=Infinity\\n. This issue is fixed in version 7.5.24.",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140242"
-   },
-   {
-    "id": "CVE-2026-140251",
-    "score": 7.1,
-    "cvss": "4.0",
-    "published": "2026-12-01T19:17:14.920",
-    "summary": "node-tar is a tar archive manipulation library for Node.js. From 7.5.22 until 8.0.0, node-tar contains a path-reservation deadlock affecting asynchronous archive extraction on POSIX systems. An attacker who can supply a crafted archive containing an entry whose link target is an ancestor or descendant of its own path can cause extraction to stall indefinitely, resulting in denial of service. Synch",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140251"
-   },
-   {
-    "id": "CVE-2026-140252",
-    "score": 7.1,
-    "cvss": "4.0",
-    "published": "2026-12-01T19:17:15.080",
-    "summary": "node-tar is a tar archive manipulation library for Node.js. From 7.5.22 until 8.0.0, during synchronous stream extraction, UnpackSync performs entry work without calling PEND, but inherited nonfatal error handling calls UNPEND after an entry fails. The pending counter becomes negative, so the exactly-zero completion condition is never reached and the stream does not emit end, finish, or close. The",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140252"
-   },
-   {
     "id": "CVE-2026-142225",
     "score": 7.1,
     "cvss": "4.0",
     "published": "2026-12-02T17:17:45.467",
     "summary": "Bytebase DBHub through 2.1.0 contains a regular expression denial of service vulnerability that allows MCP clients to block the server by supplying crafted LIKE patterns to search_objects. Attackers can submit short patterns with many % wildcards that likePatternToRegex converts to unbounded .* expressions, causing polynomial backtracking that blocks the Node.js event loop for all sessions.",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142225"
+   },
+   {
+    "id": "CVE-2026-144324",
+    "score": 7.0,
+    "cvss": "3.1",
+    "published": "2026-12-03T18:17:27.380",
+    "summary": "i18n is a lightweight translation module for Node.js and Express.js with dynamic JSON storage. Prior to 0.15.4, i18n.__({ phrase, locale }) and i18n.__n({ ..., locale }) pass an unsanitized locale to getStorageFilePath, whose path normalization does not reject traversal outside the configured locales directory. An application that forwards attacker-controlled locale values can read a named key fro",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144324"
    }
   ]
  }
