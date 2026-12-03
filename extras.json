@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T16:08:27+00:00",
+ "generated_at": "2026-12-03T18:11:42+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 64,
+  "aqi": 62,
   "pollutant": "PM2.5",
   "category": "Moderate",
-  "observed": "2026-12-03 10:00 EST"
+  "observed": "2026-12-03 12:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -433,14 +433,6 @@
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142226"
    },
    {
-    "id": "CVE-2026-140233",
-    "score": 7.2,
-    "cvss": "4.0",
-    "published": "2026-12-01T17:17:36.077",
-    "summary": "node-tar is a tar archive manipulation library for Node.js. From 7.5.22 until 8.0.0, an application that repacks attacker-controlled tar input through the documented archive-file input feature route and relies on an entry filter or inspection can be bypassed by conflicting local and global PAX size values. ReadEntry.size can disagree with the body bytes copied to the output, allowing body bytes to",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140233"
-   },
-   {
     "id": "CVE-2026-140235",
     "score": 7.2,
     "cvss": "4.0",
@@ -535,54 +527,6 @@
     "published": "2026-12-01T19:17:14.760",
     "summary": "node-tar is a tar archive manipulation library for Node.js. From 7.5.5 until 8.0.0, tar.x incorrectly validates symbolic link targets when an archive contains chained symbolic links. An attacker who can supply a crafted archive can cause extraction to create a symbolic link that resolves outside the extraction directory. If the application subsequently follows the link, it may disclose or modify f",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140250"
-   },
-   {
-    "id": "CVE-2026-140118",
-    "score": 7.1,
-    "cvss": "4.0",
-    "published": "2026-12-01T17:17:35.063",
-    "summary": "node-tar is a tar archive manipulation library for Node.js. Prior to 8.0.0, on POSIX hosts, asynchronous extraction of an attacker-controlled archive with a deeply nested linkpath causes PathReservations.getDirs() to materialize every ancestor prefix. The quadratic allocation can exhaust the Node.js heap and terminate the process. The reserve() path is not used for this purpose on Windows. This is",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140118"
-   },
-   {
-    "id": "CVE-2026-140119",
-    "score": 7.1,
-    "cvss": "4.0",
-    "published": "2026-12-01T17:17:35.237",
-    "summary": "node-tar is a tar archive manipulation library for Node.js. Prior to 8.0.0, on non-Windows hosts, asynchronous Unpack extraction of an attacker-controlled archive with a deeply nested linkpath reaches the quadratic PathReservations.getDirs() path. This can exhaust the Node.js heap and terminate the process. Synchronous extraction and the Windows reservation path are not affected by this vector. Th",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140119"
-   },
-   {
-    "id": "CVE-2026-140229",
-    "score": 7.1,
-    "cvss": "4.0",
-    "published": "2026-12-01T17:17:35.413",
-    "summary": "node-tar is a tar archive manipulation library for Node.js. Prior to 8.0.0, when node-tar processes compressed attacker-controlled input, node zlib can materialize the inflated output before maxDecompressionRatio is evaluated. The guard therefore observes an allocation after it occurred rather than bounding it, allowing memory exhaustion despite the configured ratio limit. This issue is fixed in v",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140229"
-   },
-   {
-    "id": "CVE-2026-140230",
-    "score": 7.1,
-    "cvss": "4.0",
-    "published": "2026-12-01T17:17:35.583",
-    "summary": "node-tar is a tar archive manipulation library for Node.js. Prior to 8.0.0, extraction of a crafted archive with a shallow entry path and deeply nested entry.linkpath bypasses the maxDepth guard and drives quadratic PathReservations.getDirs() allocation. A small crafted archive can exhaust the available Node.js heap and terminate the process. This issue is fixed in version 8.0.0.",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140230"
-   },
-   {
-    "id": "CVE-2026-140231",
-    "score": 7.1,
-    "cvss": "4.0",
-    "published": "2026-12-01T17:17:35.743",
-    "summary": "node-tar is a tar archive manipulation library for Node.js. Prior to 8.0.0, decompression within the ratio limit is buffered in memory without backpressure, and zero-size entries queue without bound. A service that extracts or lists untrusted compressed archives can be made to use much more memory than the archive size suggests, without hitting the ratio limit. The affected security path includes ",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140231"
-   },
-   {
-    "id": "CVE-2026-140232",
-    "score": 7.1,
-    "cvss": "4.0",
-    "published": "2026-12-01T17:17:35.910",
-    "summary": "node-tar is a tar archive manipulation library for Node.js. From 7.5.17 until 8.0.0, during asynchronous extraction, string sanitization removes content after a NUL byte only within the same line. A line terminator followed by a later NUL byte can therefore leave that NUL in a pathname passed to an asynchronous filesystem operation, causing an uncaught exception and process termination. Listing an",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140232"
    },
    {
     "id": "CVE-2026-140234",
