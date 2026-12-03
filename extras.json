@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T00:12:58+00:00",
+ "generated_at": "2026-12-03T02:07:51+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 24,
-  "pollutant": "OZONE",
+  "aqi": 37,
+  "pollutant": "PM2.5",
   "category": "Good",
-  "observed": "2026-12-02 18:00 EST"
+  "observed": "2026-12-02 20:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -125,6 +125,65 @@
   "status": "ok",
   "window_hours": 72,
   "items": [
+   {
+    "title": "Microsoft Copilot (Microsoft 365): Automatically generate a segment of your target groups contacts",
+    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582571",
+    "published": "2026-12-02T23:58:27+00:00",
+    "categories": [
+     "In development",
+     "General Availability",
+     "Preview",
+     "Worldwide (Standard Multi-Tenant)",
+     "Microsoft Copilot (Microsoft 365)",
+     "Dynamics 365 Customer Insights - Journeys",
+     "Web"
+    ],
+    "summary": "Directly create a static segment of decision-makers for each account. The segmentation skill in Coworks enable you to easily create a segment of key contacts from your target accounts to start engaging them in your next journeys. Add confirmed contacts as members of a static Customer Insights - Jour"
+   },
+   {
+    "title": "Microsoft Copilot (Microsoft 365): Identify the group of decision makers to engage in each account",
+    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582570",
+    "published": "2026-12-02T23:58:27+00:00",
+    "categories": [
+     "In development",
+     "General Availability",
+     "Preview",
+     "Worldwide (Standard Multi-Tenant)",
+     "Microsoft Copilot (Microsoft 365)",
+     "Dynamics 365 Customer Insights - Journeys",
+     "Web"
+    ],
+    "summary": "Reach the right decision-makers across every account. The Target Group skill in\u00a0Cowork uses your outreach goal and account list to suggest target groups, identifying key stakeholders and their roles in the buying decision. Share your outreach goal and receive suggested target group of contact for ea"
+   },
+   {
+    "title": "Microsoft Copilot (Microsoft 365): Find the right accounts based on your outreach goal in Microsoft Copilot",
+    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582569",
+    "published": "2026-12-02T23:58:27+00:00",
+    "categories": [
+     "In development",
+     "General Availability",
+     "Preview",
+     "Worldwide (Standard Multi-Tenant)",
+     "Microsoft Copilot (Microsoft 365)",
+     "Dynamics 365 Customer Insights - Journeys",
+     "Web"
+    ],
+    "summary": "Turn an outreach prompt into a reviewed account list. The\u00a0Account Context skill\u00a0in Cowork checks your Dynamics 365 Customer Insights, Sales and Customer Service data, to suggest the best accounts\u00a0to engage for your outreach. Describe your outreach goal and the accounts you want to reach in plain lan"
+   },
+   {
+    "title": "Microsoft Teams: Pause and update your content privately before resuming screen share",
+    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582049",
+    "published": "2026-12-02T23:58:27+00:00",
+    "categories": [
+     "In development",
+     "General Availability",
+     "Worldwide (Standard Multi-Tenant)",
+     "Microsoft Teams",
+     "Desktop",
+     "Mac"
+    ],
+    "summary": "Make changes to your shared content without attendees seeing every step. Presenters can now pause their screen share during a Teams meeting, update their content privately, and resume when they're ready--all without stopping and restarting the share. Attendees see the last frame, allowing them to co"
+   },
    {
     "title": "Planner: Custom templates in shared and private channels in Microsoft Teams",
     "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582255",
