@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T16:12:50+00:00",
+ "generated_at": "2026-12-04T18:10:23+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 67,
+  "aqi": 63,
   "pollutant": "PM2.5",
   "category": "Moderate",
-  "observed": "2026-12-04 10:00 EST"
+  "observed": "2026-12-04 12:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -376,14 +376,6 @@
   "window_hours": 48,
   "cves": [
    {
-    "id": "CVE-2026-142184",
-    "score": 8.7,
-    "cvss": "4.0",
-    "published": "2026-12-02T17:17:39.130",
-    "summary": "Formidable through 3.5.4 contains an inefficient regular expression vulnerability in IncomingForm._getFileName that allows remote unauthenticated attackers to cause denial of service via crafted Content-Disposition headers. Attackers can send multipart requests with long part headers containing many repeated filename= sequences to block the Node.js event loop and delay all other requests.",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142184"
-   },
-   {
     "id": "CVE-2026-144590",
     "score": 8.7,
     "cvss": "4.0",
@@ -392,12 +384,20 @@
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144590"
    },
    {
-    "id": "CVE-2026-142215",
-    "score": 8.2,
+    "id": "CVE-2026-145164",
+    "score": 8.7,
     "cvss": "4.0",
-    "published": "2026-12-02T17:17:43.937",
-    "summary": "@libp2p/gossipsub through 17.2.3 contains an uncontrolled resource consumption vulnerability that allows remote peers to grow the metrics registry by sending messages with arbitrary topics when metrics are enabled. Attackers can send messages with unbounded distinct topic strings, creating never-removed labelled time series before validation, to exhaust Node.js process memory.",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142215"
+    "published": "2026-12-04T17:19:48.373",
+    "summary": "domutils 2.8.0 before 4.1.0 contains a memory exhaustion vulnerability in getFeed() that allows remote attackers to crash Node.js processes by supplying feeds with nested items. Attackers can nest many item or entry elements around media:content elements, multiplying collected media objects and causing an uncatchable out-of-memory process termination.",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145164"
+   },
+   {
+    "id": "CVE-2026-145165",
+    "score": 8.7,
+    "cvss": "4.0",
+    "published": "2026-12-04T17:19:48.563",
+    "summary": "domutils 1.3.0 before 4.1.0 contains an inefficient algorithm in removeSubsets() that allows remote attackers to cause CPU exhaustion by supplying documents with many nested or sibling nodes. Attackers can submit crafted HTML or XML processed by css-select selectAll() or cheerio find() to block the Node.js event loop for seconds.",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145165"
    },
    {
     "id": "CVE-2026-144684",
@@ -406,22 +406,6 @@
     "published": "2026-12-04T02:17:15.500",
     "summary": "postcss-selector-parser before 6.1.6 and 7.x before 7.1.8 contains a denial of service vulnerability that allows remote attackers to exhaust CPU through quadratic-time selector parsing in src/parser.js. Attackers can supply tens of kilobytes of crafted selectors exploiting splitWord(), space(), parenthesis handling, or cssesc backslash escaping to block the Node.js event loop for seconds.",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144684"
-   },
-   {
-    "id": "CVE-2026-142226",
-    "score": 7.7,
-    "cvss": "4.0",
-    "published": "2026-12-02T17:17:45.640",
-    "summary": "DeepSeek Harness experimental inspector through 0.2.3-alpha.3 contains a remote code execution vulnerability that allows local processes or malicious web pages to run code via an unauthenticated CDP WebSocket. Attackers can use DNS rebinding to read the targetId from /json, open /devtools/page/ , and call Runtime.evaluate to execute JavaScript in the host Node.js process.",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142226"
-   },
-   {
-    "id": "CVE-2026-142225",
-    "score": 7.1,
-    "cvss": "4.0",
-    "published": "2026-12-02T17:17:45.467",
-    "summary": "Bytebase DBHub through 2.1.0 contains a regular expression denial of service vulnerability that allows MCP clients to block the server by supplying crafted LIKE patterns to search_objects. Attackers can submit short patterns with many % wildcards that likePatternToRegex converts to unbounded .* expressions, causing polynomial backtracking that blocks the Node.js event loop for all sessions.",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142225"
    },
    {
     "id": "CVE-2026-144324",
