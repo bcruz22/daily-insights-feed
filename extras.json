@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T22:10:47+00:00",
+ "generated_at": "2026-12-05T00:12:14+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 54,
+  "aqi": 56,
   "pollutant": "PM2.5",
   "category": "Moderate",
-  "observed": "2026-12-04 16:00 EST"
+  "observed": "2026-12-04 18:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -126,6 +126,109 @@
   "window_hours": 72,
   "items": [
    {
+    "title": "Microsoft 365: Introducing Ink Canvas for capturing and developing ideas with pen and touch",
+    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=571190",
+    "published": "2026-12-04T23:15:54+00:00",
+    "categories": [
+     "In development",
+     "General Availability",
+     "Worldwide (Standard Multi-Tenant)",
+     "Microsoft 365",
+     "Desktop",
+     "Web"
+    ],
+    "summary": "Introducing Ink Canvas for capturing and developing ideas with pen, touch, and Copilot. GA date: April CY2027"
+   },
+   {
+    "title": "Microsoft Copilot (Microsoft 365): Add Microsoft 365 Copilot to Teams workflows",
+    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582104",
+    "published": "2026-12-04T23:10:39+00:00",
+    "categories": [
+     "In development",
+     "General Availability",
+     "Worldwide (Standard Multi-Tenant)",
+     "Microsoft Teams",
+     "Microsoft Copilot (Microsoft 365)",
+     "Android",
+     "Desktop",
+     "iOS",
+     "Mac"
+    ],
+    "summary": "Make Teams workflows more powerful with Microsoft 365 Copilot. Use prebuilt templates or create custom workflows that leverage Copilot to summarize information, generate content, and transform data. Include human review steps when needed to keep people in control. GA date: January CY2027"
+   },
+   {
+    "title": "Microsoft Teams: Generate workflow field values with AI",
+    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582564",
+    "published": "2026-12-04T23:10:32+00:00",
+    "categories": [
+     "In development",
+     "General Availability",
+     "Worldwide (Standard Multi-Tenant)",
+     "Microsoft Teams",
+     "Desktop",
+     "Mac"
+    ],
+    "summary": "When building workflows in Microsoft Teams, you can use AI to generate values for supported fields. Simply describe what you want in natural language, and AI uses information available from earlier steps in your workflow to generate the value when the workflow runs. This makes it easier to create dy"
+   },
+   {
+    "title": "Microsoft Purview: DLP for Copilot Studio agents",
+    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582697",
+    "published": "2026-12-04T23:10:09+00:00",
+    "categories": [
+     "In development",
+     "General Availability",
+     "Preview",
+     "Worldwide (Standard Multi-Tenant)",
+     "Microsoft Purview",
+     "Web"
+    ],
+    "summary": "Admins can now use Microsoft Purview Data Loss Prevention (DLP) to protect sensitive data in interactions with agents built in Microsoft Copilot Studio. Create a DLP policy for the Agents location, scope it to specific agents, and block sensitive information in user prompts, agent responses, and sup"
+   },
+   {
+    "title": "Microsoft Teams: Explicit Consent now covers Copilot for phone participants (PSTN)",
+    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582700",
+    "published": "2026-12-04T23:09:31+00:00",
+    "categories": [
+     "In development",
+     "General Availability",
+     "Worldwide (Standard Multi-Tenant)",
+     "GCC High",
+     "DoD",
+     "Microsoft Teams",
+     "Android",
+     "iOS"
+    ],
+    "summary": "People who join Teams meetings and one-on-one calls by phone (PSTN) can now choose how their audio is used, including when Copilot is on. Explicit Consent can now cover Copilot as well as recording and transcription. When the policy is applied, ne decision applies to all three, so participants aren'"
+   },
+   {
+    "title": "Microsoft Copilot (Microsoft 365): Government Cloud Support for Copilot on Edge Sidebar and Edge NTP",
+    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582706",
+    "published": "2026-12-04T23:09:16+00:00",
+    "categories": [
+     "In development",
+     "General Availability",
+     "GCC",
+     "GCC High",
+     "DoD",
+     "Microsoft Copilot (Microsoft 365)",
+     "Web"
+    ],
+    "summary": "Copilot on the right hand sidepane in Edge as well as the Edge New Tab Page will support government clouds (GCC-M, GCC-H, and DoD). GA date: January CY2027"
+   },
+   {
+    "title": "Microsoft Purview: Information Protection - Auth Consent Page for Recurring Classification in Purview",
+    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582702",
+    "published": "2026-12-04T00:17:04+00:00",
+    "categories": [
+     "In development",
+     "General Availability",
+     "Worldwide (Standard Multi-Tenant)",
+     "Microsoft Purview",
+     "Web"
+    ],
+    "summary": "Recurring classification refresh helps keep existing content classification current as data and context change. In order to carry out recurring classification, customer would need to grant consent. GA date: January CY2027"
+   },
+   {
     "title": "Outlook: Calendar Lock Screen Widget for iOS",
     "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582705",
     "published": "2026-12-04T00:17:04+00:00",
@@ -156,20 +259,6 @@
      "Mac"
     ],
     "summary": "Get ready for your meetings without leaving your inbox. When you open an email with a meeting invitation, you'll see a Copilot card at the top of the message. Tap it to get a short meeting brief of 3\u20134 key points based on related emails, documents and chats you can access. If you want more detail, y"
-   },
-   {
-    "title": "Microsoft Purview: Information Protection - Auth Consent Page for Recurring Classification in Purview",
-    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582702",
-    "published": "2026-12-04T00:17:04+00:00",
-    "categories": [
-     "In development",
-     "General Availability",
-     "Preview",
-     "Worldwide (Standard Multi-Tenant)",
-     "Microsoft Purview",
-     "Web"
-    ],
-    "summary": "Recurring classification refresh helps keep existing content classification current as data and context change. In order to carry out recurring classification, customer would need to grant consent. GA date: January CY2027 Preview date: December CY2026"
    },
    {
     "title": "Outlook: Custom MailTips",
@@ -231,104 +320,6 @@
      "Mac"
     ],
     "summary": "Make changes to your shared content without attendees seeing every step. Presenters can now pause their screen share during a Teams meeting, update their content privately, and resume when they're ready--all without stopping and restarting the share. Attendees see the last frame, allowing them to co"
-   },
-   {
-    "title": "Planner: Custom templates in shared and private channels in Microsoft Teams",
-    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582255",
-    "published": "2026-12-01T23:59:32+00:00",
-    "categories": [
-     "In development",
-     "General Availability",
-     "Preview",
-     "Worldwide (Standard Multi-Tenant)",
-     "Microsoft Teams",
-     "Planner",
-     "Web"
-    ],
-    "summary": "You can now use custom templates in Planner through shared and private channels in Microsoft Teams. This will let you create and publish a new template or reuse an existing template published to the channel. GA date: February CY2027 Preview date: January CY2026"
-   },
-   {
-    "title": "Microsoft Copilot (Microsoft 365): Export Copilot responses to Word, Excel, PowerPoint, and PDF",
-    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582253",
-    "published": "2026-12-01T23:59:32+00:00",
-    "categories": [
-     "In development",
-     "General Availability",
-     "Worldwide (Standard Multi-Tenant)",
-     "Microsoft Copilot (Microsoft 365)",
-     "Desktop",
-     "Web"
-    ],
-    "summary": "Users can now export their chat responses to more formats, including PowerPoint, Excel, and PDF documents. Exports are now model-generated, allowing content to be transformed seamlessly across formats, making content easier to edit, share, and use across Microsoft 365. GA date: December CY2026"
-   },
-   {
-    "title": "Microsoft Teams: See two shared screens side by side in Teams Rooms",
-    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582103",
-    "published": "2026-12-01T23:59:32+00:00",
-    "categories": [
-     "In development",
-     "General Availability",
-     "Worldwide (Standard Multi-Tenant)",
-     "Microsoft Teams",
-     "Android"
-    ],
-    "summary": "Keep meetings in Teams Rooms on Android moving with fewer interruptions from passing screen sharing back and forth. You can now view up to two shared screens side by side and switch to an expanded view when you want to focus on one. You can see who is presenting each screen, and layouts are optimize"
-   },
-   {
-    "title": "Microsoft Copilot (Microsoft 365): Copilot Workspaces - Organize shared workspace content into sections",
-    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582069",
-    "published": "2026-12-01T23:59:32+00:00",
-    "categories": [
-     "In development",
-     "General Availability",
-     "Preview",
-     "Worldwide (Standard Multi-Tenant)",
-     "Microsoft 365 app",
-     "Microsoft Copilot (Microsoft 365)",
-     "Web"
-    ],
-    "summary": "In Copilot Workspaces, you can now group files, pages, and other content into named sections such as Planning, Research, and Deliverables. Create and reorder sections, move content between them, and expand or collapse each section as needed. Everyone in the workspace sees the same organization. GA d"
-   },
-   {
-    "title": "Microsoft Copilot (Microsoft 365): Copilot Workspaces - Add an existing Project as a reference",
-    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582068",
-    "published": "2026-12-01T23:59:32+00:00",
-    "categories": [
-     "In development",
-     "General Availability",
-     "Preview",
-     "Worldwide (Standard Multi-Tenant)",
-     "Microsoft 365 app",
-     "Microsoft Copilot (Microsoft 365)",
-     "Web"
-    ],
-    "summary": "In Copilot Workspaces, you can now link an existing Project in Copilot from \"Add content\" just like you add files and other references. Copilot in the Workspace can use supported files from the project\u2019s context and outputs to inform chat responses in the workspace, without copying those files. GA d"
-   },
-   {
-    "title": "Microsoft Viva: Inline images in discussion posts",
-    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581740",
-    "published": "2026-12-01T23:59:32+00:00",
-    "categories": [
-     "In development",
-     "General Availability",
-     "Worldwide (Standard Multi-Tenant)",
-     "Microsoft Viva",
-     "Web"
-    ],
-    "summary": "Viva Engage is introducing support for inline images in discussion posts, making it easier to create rich, visually engaging conversations. Users will be able to insert images directly within the body of a post, alongside text, rather than having images appear only as attachments at the bottom. GA d"
-   },
-   {
-    "title": "Microsoft Teams: Share key moments from your large events with Event Highlights",
-    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581727",
-    "published": "2026-12-01T23:59:32+00:00",
-    "categories": [
-     "In development",
-     "General Availability",
-     "Worldwide (Standard Multi-Tenant)",
-     "Microsoft Teams",
-     "Desktop"
-    ],
-    "summary": "Help people quickly catch up on what mattered after your large events in Teams. Event Highlights is coming soon for eligible users and uses AI to create highlights from the transcript of events optimized for scale (previously called town halls). After your event ends, go back to its details in the E"
    }
   ]
  },
