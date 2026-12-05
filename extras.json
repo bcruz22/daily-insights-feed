@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T00:12:14+00:00",
+ "generated_at": "2026-12-05T02:12:41+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 56,
+  "aqi": 55,
   "pollutant": "PM2.5",
   "category": "Moderate",
-  "observed": "2026-12-04 18:00 EST"
+  "observed": "2026-12-04 20:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -125,6 +125,35 @@
   "status": "ok",
   "window_hours": 72,
   "items": [
+   {
+    "title": "Work IQ: Introducing SharePoint Tool in Work IQ",
+    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=570156",
+    "published": "2026-12-04T23:55:00+00:00",
+    "categories": [
+     "In development",
+     "General Availability",
+     "Preview",
+     "Worldwide (Standard Multi-Tenant)",
+     "Work IQ",
+     "Microsoft Copilot (Microsoft 365)",
+     "Web"
+    ],
+    "summary": "We are introducing the tools backing Copilot in SharePoint to Work IQ so that developers can incorporate the extensive capabilities and bespoke agentic actions within their applications. GA date: February CY2027 Preview date: October CY2026"
+   },
+   {
+    "title": "Microsoft Copilot (Microsoft 365): Richer, more visual responses with generative UI",
+    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581864",
+    "published": "2026-12-04T23:19:37+00:00",
+    "categories": [
+     "In development",
+     "General Availability",
+     "Worldwide (Standard Multi-Tenant)",
+     "Microsoft Copilot (Microsoft 365)",
+     "Desktop",
+     "Web"
+    ],
+    "summary": "Experience richer, more visual and interactive responses with generative UI designed to help you explore information, make informed decisions, and take action with ease. GA date: December CY2026"
+   },
    {
     "title": "Microsoft 365: Introducing Ink Canvas for capturing and developing ideas with pen and touch",
     "link": "https://www.microsoft.com/microsoft-365/roadmap?id=571190",
