@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T09:43:01+00:00",
+ "generated_at": "2026-12-05T12:10:03+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 51,
+  "aqi": 32,
   "pollutant": "PM2.5",
-  "category": "Moderate",
-  "observed": "2026-12-05 04:00 EST"
+  "category": "Good",
+  "observed": "2026-12-05 06:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -459,6 +459,70 @@
     "published": "2026-12-04T02:17:15.500",
     "summary": "postcss-selector-parser before 6.1.6 and 7.x before 7.1.8 contains a denial of service vulnerability that allows remote attackers to exhaust CPU through quadratic-time selector parsing in src/parser.js. Attackers can supply tens of kilobytes of crafted selectors exploiting splitWord(), space(), parenthesis handling, or cssesc backslash escaping to block the Node.js event loop for seconds.",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144684"
+   },
+   {
+    "id": "CVE-2026-137980",
+    "score": 7.5,
+    "cvss": "3.1",
+    "published": "2026-12-05T10:17:32.183",
+    "summary": "undici is an HTTP client for Node.js. In versions 7.0.0 through 7.30.3 and 8.0.0 through 8.14.0, the built-in cache stores, MemoryCacheStore and SqliteCacheStore, count response body bytes against their byte limits but hold each delivered body chunk as a separate Buffer, so a malicious or compromised origin can send a cacheable response framed as a very large number of tiny chunks, for example one",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137980"
+   },
+   {
+    "id": "CVE-2026-137987",
+    "score": 7.5,
+    "cvss": "3.1",
+    "published": "2026-12-05T10:17:32.413",
+    "summary": "undici is an HTTP client for Node.js. In versions 7.17.0 through 7.30.3 and 8.0.0 through 8.14.0, a malicious or compromised HTTP/2 origin can hold a request open without ever opening a stream, either by advertising a maximum of zero concurrent streams or while an extended CONNECT request such as a WebSocket handshake waits for the peer's settings, and then repeatedly send GOAWAY or close the conn",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137987"
+   },
+   {
+    "id": "CVE-2026-138000",
+    "score": 7.5,
+    "cvss": "3.1",
+    "published": "2026-12-05T10:17:32.583",
+    "summary": "undici is an HTTP client for Node.js. In versions 8.12.0 through 8.14.0, when an application composes the retry interceptor outside an interceptor that normalizes request headers, such as dns, cache, or deduplicate, and passes request headers as an array of name and value pairs, an origin that sends part of a resumable response body and then closes the connection makes the retry interceptor rebuil",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138000"
+   },
+   {
+    "id": "CVE-2026-139829",
+    "score": 7.5,
+    "cvss": "3.1",
+    "published": "2026-12-05T10:17:32.977",
+    "summary": "undici is an HTTP client for Node.js. In versions 7.0.0 through 7.30.3 and 8.0.0 through 8.14.0, when an application uses the stream API with a Node.js Readable request body over HTTP/2, a server that starts a response and then destroys the HTTP/2 session while the upload is still pending causes a single request body error to reach the stream handler's error path twice. The second call clears the ",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-139829"
+   },
+   {
+    "id": "CVE-2026-141997",
+    "score": 7.5,
+    "cvss": "3.1",
+    "published": "2026-12-05T10:17:34.210",
+    "summary": "undici is an HTTP client for Node.js. In versions 6.26.0 through 6.29.1, 7.26.0 through 7.30.3, and 8.3.0 through 8.4.0, the HTTP/1.1 client asserts that the response parser is not paused when the connection ends, but the parser is paused whenever the application applies backpressure to a response body. A server that sends a response large enough to fill the body buffer and then closes or resets t",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-141997"
+   },
+   {
+    "id": "CVE-2026-139849",
+    "score": 7.4,
+    "cvss": "3.1",
+    "published": "2026-12-05T10:17:33.450",
+    "summary": "undici is an HTTP client for Node.js. In versions 6.14.0 through 6.29.1, 7.0.0 through 7.30.3, and 8.0.0 through 8.14.0, EnvHttpProxyAgent picks a direct or proxied route for each request from the HTTP_PROXY, HTTPS_PROXY, and NO_PROXY environment variables but applies the application's target TLS options on only one of those routes. Options passed as requestTls are dropped when a request goes dire",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-139849"
+   },
+   {
+    "id": "CVE-2026-141996",
+    "score": 7.4,
+    "cvss": "3.1",
+    "published": "2026-12-05T10:17:34.033",
+    "summary": "undici is an HTTP client for Node.js. In versions 6.8.0 through 6.29.1, 7.0.0 through 7.30.3, and 8.0.0 through 8.14.0, the redirect interceptor builds each follow-up request from the options of the previous one and, on a cross-origin redirect, kept the TLS servername of the first request, so the redirect target's certificate was validated against the first host's name instead of its own. Applicat",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-141996"
+   },
+   {
+    "id": "CVE-2026-133890",
+    "score": 7.4,
+    "cvss": "3.1",
+    "published": "2026-12-05T11:17:42.133",
+    "summary": "undici is an HTTP client for Node.js. In versions 7.30.1 through 7.30.3 and 8.12.2 through 8.14.0, the fix for the cross-origin redirect cache poisoning issues CVE-2026-109829 and CVE-2026-116592 stores a response only when every hop in the redirect history is on the cache key's origin, but each hop is recorded by resolving the request path against the origin, which misreads a path beginning with ",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133890"
    },
    {
     "id": "CVE-2026-144324",
