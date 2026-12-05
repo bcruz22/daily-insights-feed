@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T18:11:30+00:00",
+ "generated_at": "2026-12-05T20:12:35+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 38,
+  "aqi": 42,
   "pollutant": "PM2.5",
   "category": "Good",
-  "observed": "2026-12-05 12:00 EST"
+  "observed": "2026-12-05 14:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -523,14 +523,6 @@
     "published": "2026-12-05T11:17:42.133",
     "summary": "undici is an HTTP client for Node.js. In versions 7.30.1 through 7.30.3 and 8.12.2 through 8.14.0, the fix for the cross-origin redirect cache poisoning issues CVE-2026-109829 and CVE-2026-116592 stores a response only when every hop in the redirect history is on the cache key's origin, but each hop is recorded by resolving the request path against the origin, which misreads a path beginning with ",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133890"
-   },
-   {
-    "id": "CVE-2026-144324",
-    "score": 7.0,
-    "cvss": "3.1",
-    "published": "2026-12-03T18:17:27.380",
-    "summary": "i18n is a lightweight translation module for Node.js and Express.js with dynamic JSON storage. Prior to 0.15.4, i18n.__({ phrase, locale }) and i18n.__n({ ..., locale }) pass an unsanitized locale to getStorageFilePath, whose path normalization does not reject traversal outside the configured locales directory. An application that forwards attacker-controlled locale values can read a named key fro",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144324"
    }
   ]
  }
