@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T02:11:49+00:00",
+ "generated_at": "2026-12-06T04:09:49+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 23,
+  "aqi": 26,
   "pollutant": "OZONE",
   "category": "Good",
-  "observed": "2026-12-05 20:00 EST"
+  "observed": "2026-12-05 22:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -415,14 +415,6 @@
   "window_hours": 48,
   "cves": [
    {
-    "id": "CVE-2026-144590",
-    "score": 8.7,
-    "cvss": "4.0",
-    "published": "2026-12-04T02:17:03.010",
-    "summary": "adm-zip through 0.6.1 contains a denial of service vulnerability that allows remote attackers to crash Node.js processes by supplying ZIP archives with malformed STORED or unknown-method entries. The decompress() function in zipEntry.js throws BAD_CRC or UNKNOWN_METHOD errors outside any try/catch during extractAllToAsync(), terminating the process and interrupting in-flight requests.",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144590"
-   },
-   {
     "id": "CVE-2026-145164",
     "score": 8.7,
     "cvss": "4.0",
@@ -437,14 +429,6 @@
     "published": "2026-12-04T17:19:48.563",
     "summary": "domutils 1.3.0 before 4.1.0 contains an inefficient algorithm in removeSubsets() that allows remote attackers to cause CPU exhaustion by supplying documents with many nested or sibling nodes. Attackers can submit crafted HTML or XML processed by css-select selectAll() or cheerio find() to block the Node.js event loop for seconds.",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145165"
-   },
-   {
-    "id": "CVE-2026-144684",
-    "score": 8.2,
-    "cvss": "4.0",
-    "published": "2026-12-04T02:17:15.500",
-    "summary": "postcss-selector-parser before 6.1.6 and 7.x before 7.1.8 contains a denial of service vulnerability that allows remote attackers to exhaust CPU through quadratic-time selector parsing in src/parser.js. Attackers can supply tens of kilobytes of crafted selectors exploiting splitWord(), space(), parenthesis handling, or cssesc backslash escaping to block the Node.js event loop for seconds.",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144684"
    },
    {
     "id": "CVE-2026-145602",
