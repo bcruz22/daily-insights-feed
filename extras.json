@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T22:10:27+00:00",
+ "generated_at": "2026-12-06T00:09:28+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 27,
-  "pollutant": "PM2.5",
+  "aqi": 24,
+  "pollutant": "OZONE",
   "category": "Good",
-  "observed": "2026-12-05 16:00 EST"
+  "observed": "2026-12-05 18:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -335,20 +335,6 @@
      "Web"
     ],
     "summary": "Turn the way your business works into the skills your agents use. Business Skill learning from your system transforms the expertise embedded in your existing workflows and business logic into ready-to-use business skill suggestions, tailored specifically to your organization\u2014not generic templates. I"
-   },
-   {
-    "title": "Microsoft Teams: Pause and update your content privately before resuming screen share",
-    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582049",
-    "published": "2026-12-02T23:58:27+00:00",
-    "categories": [
-     "In development",
-     "General Availability",
-     "Worldwide (Standard Multi-Tenant)",
-     "Microsoft Teams",
-     "Desktop",
-     "Mac"
-    ],
-    "summary": "Make changes to your shared content without attendees seeing every step. Presenters can now pause their screen share during a Teams meeting, update their content privately, and resume when they're ready--all without stopping and restarting the share. Attendees see the last frame, allowing them to co"
    }
   ]
  },
