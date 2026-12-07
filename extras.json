@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T00:10:38+00:00",
+ "generated_at": "2026-12-07T02:11:24+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -52,9 +52,9 @@
  "aqi": {
   "status": "ok",
   "aqi": 27,
-  "pollutant": "OZONE",
+  "pollutant": "PM2.5",
   "category": "Good",
-  "observed": "2026-12-06 18:00 EST"
+  "observed": "2026-12-06 20:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -243,98 +243,6 @@
      "Web"
     ],
     "summary": "Copilot on the right hand sidepane in Edge as well as the Edge New Tab Page will support government clouds (GCC-M, GCC-H, and DoD). GA date: January CY2027"
-   },
-   {
-    "title": "Microsoft Purview: Information Protection - Auth Consent Page for Recurring Classification in Purview",
-    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582702",
-    "published": "2026-12-04T00:17:04+00:00",
-    "categories": [
-     "In development",
-     "General Availability",
-     "Worldwide (Standard Multi-Tenant)",
-     "Microsoft Purview",
-     "Web"
-    ],
-    "summary": "Recurring classification refresh helps keep existing content classification current as data and context change. In order to carry out recurring classification, customer would need to grant consent. GA date: January CY2027"
-   },
-   {
-    "title": "Outlook: Calendar Lock Screen Widget for iOS",
-    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582705",
-    "published": "2026-12-04T00:17:04+00:00",
-    "categories": [
-     "In development",
-     "General Availability",
-     "Worldwide (Standard Multi-Tenant)",
-     "GCC",
-     "GCC High",
-     "Outlook",
-     "iOS"
-    ],
-    "summary": "Stay on top of your day with the new Outlook calendar widget for the iPhone and iPad lock screen. See what your next meeting is, when it starts, and where it is at a glance, without opening Outlook. Tap the widget to go straight to the meeting or your calendar. GA date: January CY2027"
-   },
-   {
-    "title": "Outlook: Prepare with Copilot from a Meeting Invitation",
-    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582703",
-    "published": "2026-12-04T00:17:04+00:00",
-    "categories": [
-     "In development",
-     "General Availability",
-     "Worldwide (Standard Multi-Tenant)",
-     "GCC",
-     "GCC High",
-     "Outlook",
-     "Android",
-     "iOS",
-     "Mac"
-    ],
-    "summary": "Get ready for your meetings without leaving your inbox. When you open an email with a meeting invitation, you'll see a Copilot card at the top of the message. Tap it to get a short meeting brief of 3\u20134 key points based on related emails, documents and chats you can access. If you want more detail, y"
-   },
-   {
-    "title": "Outlook: Custom MailTips",
-    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582585",
-    "published": "2026-12-04T00:17:04+00:00",
-    "categories": [
-     "In development",
-     "General Availability",
-     "Worldwide (Standard Multi-Tenant)",
-     "GCC",
-     "GCC High",
-     "DoD",
-     "Outlook",
-     "Android",
-     "iOS"
-    ],
-    "summary": "Outlook for iOS and Android will support custom MailTips configured by your organization in Exchange Online. These messages provide users with additional information about recipients while composing an email, helping them make informed decisions before sending. GA date: January CY2027"
-   },
-   {
-    "title": "Microsoft Purview: Data Loss Prevention - Restrict Cowork grounding on content with pre-classified sensitive info types",
-    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582559",
-    "published": "2026-12-04T00:17:04+00:00",
-    "categories": [
-     "In development",
-     "General Availability",
-     "Preview",
-     "Worldwide (Standard Multi-Tenant)",
-     "Microsoft Purview",
-     "Web"
-    ],
-    "summary": "Microsoft Purview Data Loss Prevention (DLP) policies for Microsoft Cowork can now use sensitive information types (SITs) to restrict Cowork from grounding responses on files and emails that contain sensitive data. Admins can add the \"Content contains sensitive information types\" condition to a Copi"
-   },
-   {
-    "title": "Microsoft Copilot (Microsoft 365): Business Skill learning from your system",
-    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=579976",
-    "published": "2026-12-04T00:17:04+00:00",
-    "categories": [
-     "In development",
-     "General Availability",
-     "Preview",
-     "Worldwide (Standard Multi-Tenant)",
-     "Power Apps",
-     "Microsoft Copilot (Microsoft 365)",
-     "Work IQ",
-     "Web"
-    ],
-    "summary": "Turn the way your business works into the skills your agents use. Business Skill learning from your system transforms the expertise embedded in your existing workflows and business logic into ready-to-use business skill suggestions, tailored specifically to your organization\u2014not generic templates. I"
    }
   ]
  },
