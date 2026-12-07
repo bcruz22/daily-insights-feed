@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T18:10:52+00:00",
+ "generated_at": "2026-12-07T20:12:23+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -33,9 +33,9 @@
   },
   "home_assistant": {
    "status": "ok",
-   "version": "2026.12.0",
-   "published": "2026-12-02T18:57:16Z",
-   "url": "https://github.com/home-assistant/core/releases/tag/2026.12.0"
+   "version": "2026.12.1",
+   "published": "2026-12-07T18:38:25Z",
+   "url": "https://github.com/home-assistant/core/releases/tag/2026.12.1"
   },
   "plex": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 41,
-  "pollutant": "PM2.5",
+  "aqi": 19,
+  "pollutant": "OZONE",
   "category": "Good",
-  "observed": "2026-12-07 12:00 EST"
+  "observed": "2026-12-07 14:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -251,6 +251,17 @@
   "window_days": 7,
   "cves": [
    {
+    "id": "CVE-2026-145693",
+    "score": 9.3,
+    "cvss": "3.1",
+    "published": "2026-12-07T19:17:39.013",
+    "summary": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693",
+    "kev_added": "2026-12-07",
+    "kev_due": "2026-12-10",
+    "kev_name": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability"
+   },
+   {
     "id": "CVE-2026-80325",
     "score": 9.3,
     "cvss": "4.0",
@@ -307,6 +318,14 @@
     "published": "2026-12-06T15:16:44.630",
     "summary": "Pi-hole FTL 6.8 with Pi-hole Core before 6.6 contains an SQL injection vulnerability that allows authenticated admins to execute OS commands as the pihole user via the files.gravity setting. Attackers can set a single-quoted payload through PATCH /api/config and trigger gravity, injecting SQL that calls the sqlite3 edit() function to run system commands.",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145797"
+   },
+   {
+    "id": "CVE-2026-59972",
+    "score": 8.1,
+    "cvss": "3.1",
+    "published": "2026-12-07T19:17:45.030",
+    "summary": "unzipper is a cross-platform Node.js ZIP extraction library using streams. Prior to 0.12.4, lib/extract.js and lib/Open/directory.js check extraction paths using a string prefix rather than a directory boundary. A crafted ZIP entry can escape into a sibling directory whose name shares the extraction root's prefix, allowing files to be written outside the intended directory. The bypass is distinct ",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-59972"
    },
    {
     "id": "CVE-2026-145602",
