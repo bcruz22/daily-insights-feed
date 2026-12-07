@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T04:09:08+00:00",
+ "generated_at": "2026-12-07T06:11:24+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 28,
+  "aqi": 30,
   "pollutant": "OZONE",
   "category": "Good",
-  "observed": "2026-12-06 22:00 EST"
+  "observed": "2026-12-07 00:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -293,28 +293,6 @@
     "kev_added": "2026-12-03",
     "kev_due": "2026-12-17",
     "kev_name": "Acronis Acronis Backup Incorrect Authorization Vulnerability"
-   },
-   {
-    "id": "CVE-2026-61500",
-    "score": 9.3,
-    "cvss": "4.0",
-    "published": "2026-07-13T18:16:29.903",
-    "summary": "Rejetto HFS 3.0.0 through 3.2.0 derives its session-cookie signing key from the non-cryptographic Math.random() generator and discloses outputs of the same generator to unauthenticated clients during login. A remote attacker can collect a small number of login responses, reconstruct the generator's state, recover the signing key, and forge a valid administrator session cookie, leading to full admi",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500",
-    "kev_added": "2026-11-30",
-    "kev_due": "2026-12-03",
-    "kev_name": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability"
-   },
-   {
-    "id": "CVE-2026-125160",
-    "score": 6.3,
-    "cvss": "4.0",
-    "published": "2026-11-17T11:17:25.030",
-    "summary": "Files uploaded through FileUpload or ImageUpload elements are stored in an unguessable sub-folder that remains the same for the whole form session. If storing an uploaded file failed, for example because of a file name exceeding the file system's length limit, the raw error message was shown to the frontend user disclosing the storage path including the unguessable folder name and the server's tem",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160",
-    "kev_added": "2026-11-30",
-    "kev_due": "2026-12-14",
-    "kev_name": "TYPO3 CMS Information Disclosure Vulnerability"
    }
   ]
  },
