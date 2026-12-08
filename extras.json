@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T22:12:53+00:00",
+ "generated_at": "2026-12-08T00:12:43+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 22,
+  "aqi": 27,
   "pollutant": "OZONE",
   "category": "Good",
-  "observed": "2026-12-07 16:00 EST"
+  "observed": "2026-12-07 18:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -124,127 +124,7 @@
  "m365_roadmap": {
   "status": "ok",
   "window_hours": 72,
-  "items": [
-   {
-    "title": "Work IQ: Introducing SharePoint Tool in Work IQ",
-    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=570156",
-    "published": "2026-12-04T23:55:00+00:00",
-    "categories": [
-     "In development",
-     "General Availability",
-     "Preview",
-     "Worldwide (Standard Multi-Tenant)",
-     "Work IQ",
-     "Microsoft Copilot (Microsoft 365)",
-     "Web"
-    ],
-    "summary": "We are introducing the tools backing Copilot in SharePoint to Work IQ so that developers can incorporate the extensive capabilities and bespoke agentic actions within their applications. GA date: February CY2027 Preview date: October CY2026"
-   },
-   {
-    "title": "Microsoft Copilot (Microsoft 365): Richer, more visual responses with generative UI",
-    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581864",
-    "published": "2026-12-04T23:19:37+00:00",
-    "categories": [
-     "In development",
-     "General Availability",
-     "Worldwide (Standard Multi-Tenant)",
-     "Microsoft Copilot (Microsoft 365)",
-     "Desktop",
-     "Web"
-    ],
-    "summary": "Experience richer, more visual and interactive responses with generative UI designed to help you explore information, make informed decisions, and take action with ease. GA date: December CY2026"
-   },
-   {
-    "title": "Microsoft 365: Introducing Ink Canvas for capturing and developing ideas with pen and touch",
-    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=571190",
-    "published": "2026-12-04T23:15:54+00:00",
-    "categories": [
-     "In development",
-     "General Availability",
-     "Worldwide (Standard Multi-Tenant)",
-     "Microsoft 365",
-     "Desktop",
-     "Web"
-    ],
-    "summary": "Introducing Ink Canvas for capturing and developing ideas with pen, touch, and Copilot. GA date: April CY2027"
-   },
-   {
-    "title": "Microsoft Copilot (Microsoft 365): Add Microsoft 365 Copilot to Teams workflows",
-    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582104",
-    "published": "2026-12-04T23:10:39+00:00",
-    "categories": [
-     "In development",
-     "General Availability",
-     "Worldwide (Standard Multi-Tenant)",
-     "Microsoft Teams",
-     "Microsoft Copilot (Microsoft 365)",
-     "Android",
-     "Desktop",
-     "iOS",
-     "Mac"
-    ],
-    "summary": "Make Teams workflows more powerful with Microsoft 365 Copilot. Use prebuilt templates or create custom workflows that leverage Copilot to summarize information, generate content, and transform data. Include human review steps when needed to keep people in control. GA date: January CY2027"
-   },
-   {
-    "title": "Microsoft Teams: Generate workflow field values with AI",
-    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582564",
-    "published": "2026-12-04T23:10:32+00:00",
-    "categories": [
-     "In development",
-     "General Availability",
-     "Worldwide (Standard Multi-Tenant)",
-     "Microsoft Teams",
-     "Desktop",
-     "Mac"
-    ],
-    "summary": "When building workflows in Microsoft Teams, you can use AI to generate values for supported fields. Simply describe what you want in natural language, and AI uses information available from earlier steps in your workflow to generate the value when the workflow runs. This makes it easier to create dy"
-   },
-   {
-    "title": "Microsoft Purview: DLP for Copilot Studio agents",
-    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582697",
-    "published": "2026-12-04T23:10:09+00:00",
-    "categories": [
-     "In development",
-     "General Availability",
-     "Preview",
-     "Worldwide (Standard Multi-Tenant)",
-     "Microsoft Purview",
-     "Web"
-    ],
-    "summary": "Admins can now use Microsoft Purview Data Loss Prevention (DLP) to protect sensitive data in interactions with agents built in Microsoft Copilot Studio. Create a DLP policy for the Agents location, scope it to specific agents, and block sensitive information in user prompts, agent responses, and sup"
-   },
-   {
-    "title": "Microsoft Teams: Explicit Consent now covers Copilot for phone participants (PSTN)",
-    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582700",
-    "published": "2026-12-04T23:09:31+00:00",
-    "categories": [
-     "In development",
-     "General Availability",
-     "Worldwide (Standard Multi-Tenant)",
-     "GCC High",
-     "DoD",
-     "Microsoft Teams",
-     "Android",
-     "iOS"
-    ],
-    "summary": "People who join Teams meetings and one-on-one calls by phone (PSTN) can now choose how their audio is used, including when Copilot is on. Explicit Consent can now cover Copilot as well as recording and transcription. When the policy is applied, ne decision applies to all three, so participants aren'"
-   },
-   {
-    "title": "Microsoft Copilot (Microsoft 365): Government Cloud Support for Copilot on Edge Sidebar and Edge NTP",
-    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582706",
-    "published": "2026-12-04T23:09:16+00:00",
-    "categories": [
-     "In development",
-     "General Availability",
-     "GCC",
-     "GCC High",
-     "DoD",
-     "Microsoft Copilot (Microsoft 365)",
-     "Web"
-    ],
-    "summary": "Copilot on the right hand sidepane in Edge as well as the Edge New Tab Page will support government clouds (GCC-M, GCC-H, and DoD). GA date: January CY2027"
-   }
-  ]
+  "items": []
  },
  "kev": {
   "status": "ok",
