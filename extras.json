@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T00:12:43+00:00",
+ "generated_at": "2026-12-08T02:09:23+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 27,
+  "aqi": 26,
   "pollutant": "OZONE",
   "category": "Good",
-  "observed": "2026-12-07 18:00 EST"
+  "observed": "2026-12-07 20:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -124,7 +124,65 @@
  "m365_roadmap": {
   "status": "ok",
   "window_hours": 72,
-  "items": []
+  "items": [
+   {
+    "title": "Microsoft Purview: DLP for Microsoft Foundry agents",
+    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582698",
+    "published": "2026-12-08T00:19:29+00:00",
+    "categories": [
+     "In development",
+     "General Availability",
+     "Preview",
+     "Worldwide (Standard Multi-Tenant)",
+     "Microsoft Purview",
+     "Web"
+    ],
+    "summary": "Admins can now use Microsoft Purview Data Loss Prevention (DLP) to protect sensitive data in interactions with agents built in Microsoft Foundry. Create a DLP policy for the Agents location, scope it to specific agents, and block sensitive information in user prompts, agent responses, and supported "
+   },
+   {
+    "title": "Microsoft Teams: Spot network issues before your Teams event with expanded support for 1080p resolution",
+    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582565",
+    "published": "2026-12-08T00:19:29+00:00",
+    "categories": [
+     "In development",
+     "General Availability",
+     "Worldwide (Standard Multi-Tenant)",
+     "Microsoft Teams",
+     "Desktop",
+     "Mac"
+    ],
+    "summary": "Check whether your network is ready for your next Teams event at the resolution you plan to use. IT admins can now choose between 720p and 1080p (4 Mbps) when scheduling a silent test for Teams events in the Teams admin center. This helps you assess bandwidth needs, evaluate network performance, and"
+   },
+   {
+    "title": "SharePoint: SharePoint setting modernization",
+    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581730",
+    "published": "2026-12-08T00:19:29+00:00",
+    "categories": [
+     "In development",
+     "General Availability",
+     "Worldwide (Standard Multi-Tenant)",
+     "SharePoint",
+     "Web"
+    ],
+    "summary": "Classic SharePoint site settings pages will be updated to match the modern SharePoint visual style. As part of this update, the Site Settings page will use a two-level menu instead of a list of links, making it easier for you to find settings by category. The settings and the data behind them won\u2019t "
+   },
+   {
+    "title": "Microsoft Copilot (Microsoft 365): Dataverse Data Available in Agent Builder Declarative Agents",
+    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=573289",
+    "published": "2026-12-08T00:18:46+00:00",
+    "categories": [
+     "Launched",
+     "General Availability",
+     "Preview",
+     "Worldwide (Standard Multi-Tenant)",
+     "Microsoft Copilot (Microsoft 365)",
+     "Microsoft Dataverse",
+     "Work IQ",
+     "Web"
+    ],
+    "summary": "Makers can now select Power Apps and Dynamics 365 data as a knowledge data source when creating and editing Declarative Agents built in Agent Builder. GA date: November CY2026 Preview date: September CY2026"
+   }
+  ]
  },
  "kev": {
   "status": "ok",
@@ -206,14 +264,6 @@
     "published": "2026-12-07T19:17:45.030",
     "summary": "unzipper is a cross-platform Node.js ZIP extraction library using streams. Prior to 0.12.4, lib/extract.js and lib/Open/directory.js check extraction paths using a string prefix rather than a directory boundary. A crafted ZIP entry can escape into a sibling directory whose name shares the extraction root's prefix, allowing files to be written outside the intended directory. The bypass is distinct ",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-59972"
-   },
-   {
-    "id": "CVE-2026-145602",
-    "score": 7.7,
-    "cvss": "4.0",
-    "published": "2026-12-06T01:18:14.450",
-    "summary": "SiYuan from 3.8.10 before 3.8.12 contains a DOM-based cross-site scripting vulnerability in AgentSessionPanel.ts, where model-generated session titles are inserted into an aria-label without escaping double quotes. Attackers can use prompt injection in a document to make the model return a title carrying an event handler, executing script and, on desktop, OS-level code via Node.js when the user ho",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145602"
    }
   ]
  }
