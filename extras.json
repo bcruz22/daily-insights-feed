@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T16:11:30+00:00",
+ "generated_at": "2026-12-08T18:09:26+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 29,
+  "aqi": 30,
   "pollutant": "OZONE",
   "category": "Good",
-  "observed": "2026-12-08 10:00 EST"
+  "observed": "2026-12-08 12:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -249,6 +249,30 @@
   "status": "ok",
   "window_hours": 48,
   "cves": [
+   {
+    "id": "CVE-2026-85282",
+    "score": 10.0,
+    "cvss": "3.1",
+    "published": "2026-12-08T17:17:42.923",
+    "summary": "Enclave is a secure JavaScript sandbox designed for safe AI agent code execution. Prior to 2.15.0, createSecureProxy in libs/core/src/double-vm/parent-vm-bootstrap.ts re-wrapped values obtained through its get trap but defined no apply trap, so the return value of a call to a wrapped function reached the sandbox without being wrapped. Calling .then() on the secure proxy returned by callTool() ther",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-85282"
+   },
+   {
+    "id": "CVE-2026-85283",
+    "score": 10.0,
+    "cvss": "3.1",
+    "published": "2026-12-08T17:17:43.103",
+    "summary": "Enclave is a secure JavaScript sandbox designed for safe AI agent code execution. Prior to 2.15.0, sanitizeValue in libs/core/src/value-sanitizer.ts handled an array returned by sandboxed code by calling .map() on the untrusted value with a callback from the host realm. A script could return a Proxy over an empty array, which still passes Array.isArray, whose map trap receives the host callback an",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-85283"
+   },
+   {
+    "id": "CVE-2026-129310",
+    "score": 8.2,
+    "cvss": "4.0",
+    "published": "2026-12-08T17:17:23.883",
+    "summary": "Enclave is a secure JavaScript sandbox designed for safe AI agent code execution. Prior to 2.19.0, running scripts on Node.js 24 could crash the host process with a segmentation fault without any hostile script. The enclave runs a vm.Script repeatedly in fresh contexts, which instantiates the same compiled functions in each context. In V8 13.x, which Node.js 24 uses, entry into baseline-compiled c",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-129310"
+   },
    {
     "id": "CVE-2026-59972",
     "score": 8.1,
