@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T18:12:51+00:00",
+ "generated_at": "2026-12-09T20:12:26+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 39,
+  "aqi": 31,
   "pollutant": "PM2.5",
   "category": "Good",
-  "observed": "2026-12-09 12:00 EST"
+  "observed": "2026-12-09 14:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -189,6 +189,39 @@
   "window_days": 7,
   "cves": [
    {
+    "id": "CVE-2026-142748",
+    "score": 9.8,
+    "cvss": "3.1",
+    "published": "2026-12-08T18:23:30.160",
+    "summary": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
+    "kev_added": "2026-12-09",
+    "kev_due": "2026-12-12",
+    "kev_name": "Microsoft .NET Framework Code Injection Vulnerability"
+   },
+   {
+    "id": "CVE-2026-144435",
+    "score": 8.5,
+    "cvss": "4.0",
+    "published": "2026-12-09T15:56:15.900",
+    "summary": "Description: When the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set to the non-default value of True, an authenticated attacker with high-level administrative access to the AI Guardrails and Red Team web interface may be able to send HTTP requests to services on the local network. Important: We have learned that this vulnerability has been exploited. Impact: This vulnerability may ",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
+    "kev_added": "2026-12-09",
+    "kev_due": "2026-12-23",
+    "kev_name": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability"
+   },
+   {
+    "id": "CVE-2026-145717",
+    "score": 9.3,
+    "cvss": "4.0",
+    "published": "2026-12-09T15:56:16.117",
+    "summary": "When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured, undisclosed requests may lead to remote code execution (RCE). Impact: An unauthenticated remote attacker can make the Traffic Management Microkernel (TMM) run attacker-supplied code. There is no control plane exposure; this is a data plane issue only. Note: Software versions which have reached End of T",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
+    "kev_added": "2026-12-09",
+    "kev_due": "2026-12-12",
+    "kev_name": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability"
+   },
+   {
     "id": "CVE-2026-145693",
     "score": 9.3,
     "cvss": "3.1",
@@ -266,6 +299,22 @@
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-85283"
    },
    {
+    "id": "CVE-2026-135499",
+    "score": 9.3,
+    "cvss": "4.0",
+    "published": "2026-12-09T15:18:12.423",
+    "summary": "JSONPath Plus (jsonpath-plus) before 11.0.1 contains a sandbox escape vulnerability in the default safe evaluator that allows attackers who can supply JSONPath expressions to execute arbitrary JavaScript in the embedding Node.js process. Attackers can use a nested filter expression to obtain the Object constructor, retrieve Function through a property descriptor, install it as the RegExp Symbol.ma",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135499"
+   },
+   {
+    "id": "CVE-2026-148718",
+    "score": 8.7,
+    "cvss": "4.0",
+    "published": "2026-12-09T15:19:00.630",
+    "summary": "plist (npm) versions 5.0.1 through 5.1.1 contain a denial-of-service vulnerability in the binary property list parser where the offset table is validated for bounds but not for duplicate entries, allowing multiple distinct object indices to alias a single offset describing a large array and bypassing the index-keyed cache introduced to fix CVE-2026-124078. Attackers can craft a small malicious bpl",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-148718"
+   },
+   {
     "id": "CVE-2026-129310",
     "score": 8.2,
     "cvss": "4.0",
@@ -274,12 +323,36 @@
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-129310"
    },
    {
-    "id": "CVE-2026-59972",
-    "score": 8.1,
-    "cvss": "3.1",
-    "published": "2026-12-07T19:17:45.030",
-    "summary": "unzipper is a cross-platform Node.js ZIP extraction library using streams. Prior to 0.12.4, lib/extract.js and lib/Open/directory.js check extraction paths using a string prefix rather than a directory boundary. A crafted ZIP entry can escape into a sibling directory whose name shares the extraction root's prefix, allowing files to be written outside the intended directory. The bypass is distinct ",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-59972"
+    "id": "CVE-2026-143941",
+    "score": 7.5,
+    "cvss": "3.0",
+    "published": "2026-12-09T12:17:19.157",
+    "summary": "A use-after-free in Node.js HTTP/2 file responses lets a remote, unauthenticated client crash a server that uses stream.respondWithFD(). FileHandle::ReadStart() hands the in-flight read to the libuv thread pool, but the read only refers to its FileHandle through a raw pointer, and the FileHandle is a weak object kept alive by its JavaScript wrapper. When the client resets the stream with RST_STREA",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-143941"
+   },
+   {
+    "id": "CVE-2026-143942",
+    "score": 7.5,
+    "cvss": "3.0",
+    "published": "2026-12-09T12:17:19.373",
+    "summary": "A client certificate validation flaw in Node.js TLS lets a client keep socket.authorized set to true after switching to an untrusted certificate. onServerSocketSecure() in lib/internal/tls/wrap.js runs for every server handshake, including TLS 1.2 renegotiation, and sets authorized to true when the client certificate is valid, but never resets it to false when a later certificate fails verificatio",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-143942"
+   },
+   {
+    "id": "CVE-2026-143948",
+    "score": 7.5,
+    "cvss": "3.0",
+    "published": "2026-12-09T12:17:20.260",
+    "summary": "A denial of service in Node.js crypto lets a remote attacker block the event loop by supplying a PEM public key that carries Proc-Type: 4,ENCRYPTED and DEK-Info headers. When parsing PUBLIC KEY, RSA PUBLIC KEY and CERTIFICATE PEM data, TryParsePublicKeyInner() in deps/ncrypto passed no password callback to OpenSSL, so OpenSSL fell back to PEM_def_callback(), which prints a pass phrase prompt and s",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-143948"
+   },
+   {
+    "id": "CVE-2026-143943",
+    "score": 7.4,
+    "cvss": "3.0",
+    "published": "2026-12-09T12:17:19.603",
+    "summary": "An incomplete fix for CVE-2026-106072 in Node.js TLS hostname verification lets a certificate that only carries a DNS name authenticate an IPv6 endpoint. tls.checkServerIdentity() classifies a host as an IP address with net.isIP(), but a bracketed IPv6 literal such as [::1], which is what new URL().hostname returns, is never recognized as an IP, so it is matched against the certificate DNS names i",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-143943"
    },
    {
     "id": "CVE-2026-113777",
