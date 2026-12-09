@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T20:12:26+00:00",
+ "generated_at": "2026-12-09T22:09:28+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 31,
+  "aqi": 27,
   "pollutant": "PM2.5",
   "category": "Good",
-  "observed": "2026-12-09 14:00 EST"
+  "observed": "2026-12-09 16:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -222,6 +222,17 @@
     "kev_name": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability"
    },
    {
+    "id": "CVE-2026-131530",
+    "score": 6.5,
+    "cvss": "3.1",
+    "published": "2026-12-09T20:23:35.390",
+    "summary": "A vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system. This vulnerability is due to insufficient protections in the email headers parsing logic. An attacker could exploit this vulnerability by send",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
+    "kev_added": "2026-12-09",
+    "kev_due": "2026-12-12",
+    "kev_name": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability"
+   },
+   {
     "id": "CVE-2026-145693",
     "score": 9.3,
     "cvss": "3.1",
@@ -315,6 +326,14 @@
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-148718"
    },
    {
+    "id": "CVE-2026-42330",
+    "score": 8.7,
+    "cvss": "4.0",
+    "published": "2026-12-09T20:25:10.773",
+    "summary": "FastGPT is an open-source LLM platform for building AI applications on a knowledge base. Prior to 4.18.0, the agent-sandbox component executed user-submitted Node.js and Python code as root (uid 0) without restricting operating-system process APIs such as child_process. A user who can submit sandbox code can execute arbitrary operating-system commands with root privileges inside the sandbox contai",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-42330"
+   },
+   {
     "id": "CVE-2026-129310",
     "score": 8.2,
     "cvss": "4.0",
@@ -361,6 +380,14 @@
     "published": "2026-12-08T19:17:49.857",
     "summary": "Saulx Utils is a utility package. Prior to 6.7.3, deepMerge and deepMergeArrays in /utils/dist/src/deepMerge.js pass attacker-influenced objects produced by JSON.parse to the mergeExcludeArray and merge recursive helpers without filtering dangerous property names. When parsed input contains an own __proto__ property, the helpers' use of the in operator follows the target prototype chain and recurs",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-113777"
+   },
+   {
+    "id": "CVE-2026-71484",
+    "score": 7.3,
+    "cvss": "3.1",
+    "published": "2026-12-09T21:41:49.800",
+    "summary": "ContractCase is a contract testing framework. From 0.16.0 until 0.30.0 in the case-connector package, and from 0.19.0 until 0.30.0 in the Java contract-case package, the default case-connector execution path starts a gRPC server without authentication in packages/case-connector/src/connectors/grpc/contract-case-stream.mts using ServerCredentials.createInsecure(). The server binds to IPv6 loopback ",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-71484"
    }
   ]
  }
