@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T22:09:28+00:00",
+ "generated_at": "2026-12-10T00:09:26+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 27,
+  "aqi": 34,
   "pollutant": "PM2.5",
   "category": "Good",
-  "observed": "2026-12-09 16:00 EST"
+  "observed": "2026-12-09 18:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -188,6 +188,28 @@
   "status": "ok",
   "window_days": 7,
   "cves": [
+   {
+    "id": "CVE-2026-52910",
+    "score": 7.8,
+    "cvss": "3.1",
+    "published": "2026-06-19T15:16:35.487",
+    "summary": "In the Linux kernel, the following vulnerability has been resolved: bpf: Free reuseport cBPF prog after RCU grace period. Eulgyu Kim reported the splat below with a repro. [0] The repro sets up a UDP reuseport group with a cBPF prog and replaces it with a new one while another thread is sending a UDP packet to the group. The reuseport prog is freed by sk_reuseport_prog_free(). bpf_prog_put() is ca",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910",
+    "kev_added": "2026-12-09",
+    "kev_due": "2026-12-12",
+    "kev_name": "Linux Kernel BPF Reuseport Race Condition Vulnerability"
+   },
+   {
+    "id": "CVE-2026-23871",
+    "score": 3.5,
+    "cvss": "3.1",
+    "published": "2026-11-20T17:18:25.933",
+    "summary": "Incomplete validation of external ad-reply URLs in WhatsApp for Android and WhatsApp Business for Android before 2.26.17.4 could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread. This issue may have been abused in conjun",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871",
+    "kev_added": "2026-12-09",
+    "kev_due": "2026-12-23",
+    "kev_name": "Meta Platforms WhatsApp Improper Input Validation Vulnerability"
+   },
    {
     "id": "CVE-2026-142748",
     "score": 9.8,
