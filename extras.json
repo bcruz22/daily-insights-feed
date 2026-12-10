@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T00:09:26+00:00",
+ "generated_at": "2026-12-10T02:09:24+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 34,
+  "aqi": 48,
   "pollutant": "PM2.5",
   "category": "Good",
-  "observed": "2026-12-09 18:00 EST"
+  "observed": "2026-12-09 20:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -125,6 +125,66 @@
   "status": "ok",
   "window_hours": 72,
   "items": [
+   {
+    "title": "Microsoft Copilot (Microsoft 365): Polished HTML reports by default in SharePoint",
+    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583106",
+    "published": "2026-12-10T00:09:47+00:00",
+    "categories": [
+     "In development",
+     "General Availability",
+     "Worldwide (Standard Multi-Tenant)",
+     "SharePoint",
+     "Microsoft Copilot (Microsoft 365)",
+     "Web"
+    ],
+    "summary": "When you ask Microsoft Copilot in SharePoint to create an HTML report or dashboard from files in a document library or from a list, Copilot now applies a built-in design skill automatically. Reports get a consistent, professional look: clean layouts, color used to show status and meaning, accessible"
+   },
+   {
+    "title": "Microsoft 365 Apps: Cloud Update \u2013 Improvements to update delivery and rollout scheduling",
+    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582983",
+    "published": "2026-12-10T00:09:47+00:00",
+    "categories": [
+     "In development",
+     "General Availability",
+     "Preview",
+     "Worldwide (Standard Multi-Tenant)",
+     "Microsoft 365",
+     "Microsoft 365 app",
+     "Desktop",
+     "Web"
+    ],
+    "summary": "Cloud Update is introducing improvements to policy delivery and update scheduling, making rollouts more predictable and giving IT admins more control over timing. Here is what this means for you: Updates start sooner: Each device will receive its update schedule in advance, so updates can start imme"
+   },
+   {
+    "title": "Microsoft Edge: Skills Recorder",
+    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582978",
+    "published": "2026-12-10T00:09:47+00:00",
+    "categories": [
+     "In development",
+     "General Availability",
+     "Preview",
+     "Worldwide (Standard Multi-Tenant)",
+     "Microsoft Edge",
+     "Microsoft Copilot (Microsoft 365)",
+     "Web"
+    ],
+    "summary": "Teach Copilot Cowork a repeatable browser workflow by demonstrating it in Microsoft Edge. Skills Recorder turns your actions into a reusable personal skill that you can review, save, and ask Cowork to run later. GA date: March CY2027 Preview date: December CY2026"
+   },
+   {
+    "title": "Microsoft Teams: Drag and Drop Video Participants in a meeting",
+    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582831",
+    "published": "2026-12-10T00:09:47+00:00",
+    "categories": [
+     "In development",
+     "General Availability",
+     "Worldwide (Standard Multi-Tenant)",
+     "GCC",
+     "Microsoft Teams",
+     "Desktop",
+     "Mac"
+    ],
+    "summary": "Meeting participants can now drag and drop video tiles on the main meeting stage to rearrange the order in which people appear. This lets you keep the people who matter most to the conversation in view. Changes apply only to your view and don't affect what other attendees see.\" GA date: March CY2027"
+   },
    {
     "title": "Microsoft Purview: DLP for Microsoft Foundry agents",
     "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582698",
