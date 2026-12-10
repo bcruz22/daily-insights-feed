@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T16:11:30+00:00",
+ "generated_at": "2026-12-10T18:07:48+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 59,
+  "aqi": 54,
   "pollutant": "PM2.5",
   "category": "Moderate",
-  "observed": "2026-12-10 10:00 EST"
+  "observed": "2026-12-10 12:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -245,29 +245,158 @@
   ]
  },
  "kev": {
-  "status": "error",
-  "error": "HTTPError 503"
- },
- "nvd": {
-  "status": "partial",
-  "window_hours": 48,
+  "status": "ok",
+  "window_days": 7,
   "cves": [
    {
-    "id": "CVE-2026-85282",
-    "score": 10.0,
+    "id": "CVE-2026-136858",
+    "score": 9.1,
     "cvss": "3.1",
-    "published": "2026-12-08T17:17:42.923",
-    "summary": "Enclave is a secure JavaScript sandbox designed for safe AI agent code execution. Prior to 2.15.0, createSecureProxy in libs/core/src/double-vm/parent-vm-bootstrap.ts re-wrapped values obtained through its get trap but defined no apply trap, so the return value of a call to a wrapped function reached the sandbox without being wrapped. Calling .then() on the secure proxy returned by callTool() ther",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-85282"
+    "published": "2026-12-02T22:18:30.427",
+    "summary": "In JetBrains TeamCity before 2026.3, 2026.2.3, 2026.1.7 authentication bypass during agent registration allowed takeover of authorized build agents",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858",
+    "kev_added": "2026-12-10",
+    "kev_due": "2026-12-13",
+    "kev_name": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability"
    },
    {
-    "id": "CVE-2026-85283",
-    "score": 10.0,
+    "id": "CVE-2026-147577",
+    "score": 9.8,
     "cvss": "3.1",
-    "published": "2026-12-08T17:17:43.103",
-    "summary": "Enclave is a secure JavaScript sandbox designed for safe AI agent code execution. Prior to 2.15.0, sanitizeValue in libs/core/src/value-sanitizer.ts handled an array returned by sandboxed code by calling .map() on the untrusted value with a callback from the host realm. A script could return a Proxy over an empty array, which still passes Array.isArray, whose map trap receives the host callback an",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-85283"
+    "published": "2026-12-09T22:17:53.057",
+    "summary": "An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.1 through 8.0.2, FortiAnalyzer 7.6.8, FortiAnalyzer Cloud 8.0.1 through 8.0.2, FortiAnalyzer Cloud 7.6.8, FortiManager 8.0.1 through 8.0.2, FortiManager 7.6.8, FortiManager Cloud 8.0.1 through 8.0.2, FortiManager Cloud 7.6.8 may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
+    "kev_added": "2026-12-10",
+    "kev_due": "2026-12-13",
+    "kev_name": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability"
    },
+   {
+    "id": "CVE-2026-0342",
+    "score": 8.3,
+    "cvss": "4.0",
+    "published": "2026-12-09T23:17:06.500",
+    "summary": "An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS\u00ae software allows an unauthenticated user to cause a denial of service (DoS) by sending a specially crafted SAML response or to make unauthorized requests from the firewall to internal services. Repeated attempts to trigger this issue cause the firewall to reboot and enter maintenance mode. This iss",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
+    "kev_added": "2026-12-10",
+    "kev_due": "2026-12-24",
+    "kev_name": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability"
+   },
+   {
+    "id": "CVE-2026-52910",
+    "score": 7.8,
+    "cvss": "3.1",
+    "published": "2026-06-19T15:16:35.487",
+    "summary": "In the Linux kernel, the following vulnerability has been resolved: bpf: Free reuseport cBPF prog after RCU grace period. Eulgyu Kim reported the splat below with a repro. [0] The repro sets up a UDP reuseport group with a cBPF prog and replaces it with a new one while another thread is sending a UDP packet to the group. The reuseport prog is freed by sk_reuseport_prog_free(). bpf_prog_put() is ca",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910",
+    "kev_added": "2026-12-09",
+    "kev_due": "2026-12-12",
+    "kev_name": "Linux Kernel BPF Reuseport Race Condition Vulnerability"
+   },
+   {
+    "id": "CVE-2026-23871",
+    "score": 3.5,
+    "cvss": "3.1",
+    "published": "2026-11-20T17:18:25.933",
+    "summary": "Incomplete validation of external ad-reply URLs in WhatsApp for Android and WhatsApp Business for Android before 2.26.17.4 could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread. This issue may have been abused in conjun",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871",
+    "kev_added": "2026-12-09",
+    "kev_due": "2026-12-23",
+    "kev_name": "Meta Platforms WhatsApp Improper Input Validation Vulnerability"
+   },
+   {
+    "id": "CVE-2026-142748",
+    "score": 9.8,
+    "cvss": "3.1",
+    "published": "2026-12-08T18:23:30.160",
+    "summary": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
+    "kev_added": "2026-12-09",
+    "kev_due": "2026-12-12",
+    "kev_name": "Microsoft .NET Framework Code Injection Vulnerability"
+   },
+   {
+    "id": "CVE-2026-144435",
+    "score": 8.5,
+    "cvss": "4.0",
+    "published": "2026-12-09T15:56:15.900",
+    "summary": "Description: When the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set to the non-default value of True, an authenticated attacker with high-level administrative access to the AI Guardrails and Red Team web interface may be able to send HTTP requests to services on the local network. Important: We have learned that this vulnerability has been exploited. Impact: This vulnerability may ",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
+    "kev_added": "2026-12-09",
+    "kev_due": "2026-12-23",
+    "kev_name": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability"
+   },
+   {
+    "id": "CVE-2026-145717",
+    "score": 9.3,
+    "cvss": "4.0",
+    "published": "2026-12-09T15:56:16.117",
+    "summary": "When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured, undisclosed requests may lead to remote code execution (RCE). Impact: An unauthenticated remote attacker can make the Traffic Management Microkernel (TMM) run attacker-supplied code. There is no control plane exposure; this is a data plane issue only. Note: Software versions which have reached End of T",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
+    "kev_added": "2026-12-09",
+    "kev_due": "2026-12-12",
+    "kev_name": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability"
+   },
+   {
+    "id": "CVE-2026-131530",
+    "score": 6.5,
+    "cvss": "3.1",
+    "published": "2026-12-09T20:23:35.390",
+    "summary": "A vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system. This vulnerability is due to insufficient protections in the email headers parsing logic. An attacker could exploit this vulnerability by send",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
+    "kev_added": "2026-12-09",
+    "kev_due": "2026-12-12",
+    "kev_name": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability"
+   },
+   {
+    "id": "CVE-2026-145693",
+    "score": 9.3,
+    "cvss": "3.1",
+    "published": "2026-12-07T19:17:39.013",
+    "summary": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693",
+    "kev_added": "2026-12-07",
+    "kev_due": "2026-12-10",
+    "kev_name": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability"
+   },
+   {
+    "id": "CVE-2026-80325",
+    "score": 9.3,
+    "cvss": "4.0",
+    "published": "2026-12-02T21:18:17.430",
+    "summary": "Incorrect Permission Assignment for Critical Resource vulnerability in PingIDM allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application. New installations of versions 8.1.2, 8.0.3, and 7.5.4 are unaffected by default, but upgrading to one of these versions requires a config",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325",
+    "kev_added": "2026-12-04",
+    "kev_due": "2026-12-07",
+    "kev_name": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability"
+   },
+   {
+    "id": "CVE-2026-80326",
+    "score": 9.3,
+    "cvss": "4.0",
+    "published": "2026-12-02T21:18:17.590",
+    "summary": "Improper Preservation of Permissions vulnerability in PingIDM allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326",
+    "kev_added": "2026-12-04",
+    "kev_due": "2026-12-07",
+    "kev_name": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability"
+   },
+   {
+    "id": "CVE-2026-139934",
+    "score": 9.8,
+    "cvss": "3.1",
+    "published": "2026-12-04T00:19:11.340",
+    "summary": "Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network.",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
+    "kev_added": "2026-12-04",
+    "kev_due": "2026-12-07",
+    "kev_name": "Microsoft Azure API Management Incorrect Authorization Vulnerability"
+   }
+  ]
+ },
+ "nvd": {
+  "status": "ok",
+  "window_hours": 48,
+  "cves": [
    {
     "id": "CVE-2026-135499",
     "score": 9.3,
@@ -299,14 +428,6 @@
     "published": "2026-12-10T15:18:48.640",
     "summary": "SvelteKit @sveltejs/adapter-node from 6.0.0-next.12 before 6.0.6 contains a denial of service vulnerability that allows remote attackers to crash the server by triggering an invalid Location header. Attackers can request a prerendered page path containing non-Latin-1 characters without its trailing slash, causing an uncaught Node.js exception that terminates the server process.",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-149505"
-   },
-   {
-    "id": "CVE-2026-129310",
-    "score": 8.2,
-    "cvss": "4.0",
-    "published": "2026-12-08T17:17:23.883",
-    "summary": "Enclave is a secure JavaScript sandbox designed for safe AI agent code execution. Prior to 2.19.0, running scripts on Node.js 24 could crash the host process with a segmentation fault without any hostile script. The enclave runs a vm.Script repeatedly in fresh contexts, which instantiates the same compiled functions in each context. In V8 13.x, which Node.js 24 uses, entry into baseline-compiled c",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-129310"
    },
    {
     "id": "CVE-2026-143941",
@@ -356,7 +477,6 @@
     "summary": "ContractCase is a contract testing framework. From 0.16.0 until 0.30.0 in the case-connector package, and from 0.19.0 until 0.30.0 in the Java contract-case package, the default case-connector execution path starts a gRPC server without authentication in packages/case-connector/src/connectors/grpc/contract-case-stream.mts using ServerCredentials.createInsecure(). The server binds to IPv6 loopback ",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-71484"
    }
-  ],
-  "failed_queries": 4
+  ]
  }
 }
