@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T20:09:22+00:00",
+ "generated_at": "2026-12-10T22:12:43+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -33,9 +33,9 @@
   },
   "home_assistant": {
    "status": "ok",
-   "version": "2026.12.1",
-   "published": "2026-12-07T18:38:25Z",
-   "url": "https://github.com/home-assistant/core/releases/tag/2026.12.1"
+   "version": "2026.12.2",
+   "published": "2026-12-10T20:30:43Z",
+   "url": "https://github.com/home-assistant/core/releases/tag/2026.12.2"
   },
   "plex": {
    "status": "ok",
@@ -54,7 +54,7 @@
   "aqi": 48,
   "pollutant": "PM2.5",
   "category": "Good",
-  "observed": "2026-12-10 14:00 EST"
+  "observed": "2026-12-10 16:00 EST"
  },
  "nodejs": {
   "status": "ok",
