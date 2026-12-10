@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T18:07:48+00:00",
+ "generated_at": "2026-12-10T20:09:22+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 54,
+  "aqi": 48,
   "pollutant": "PM2.5",
-  "category": "Moderate",
-  "observed": "2026-12-10 12:00 EST"
+  "category": "Good",
+  "observed": "2026-12-10 14:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -319,7 +319,7 @@
     "score": 8.5,
     "cvss": "4.0",
     "published": "2026-12-09T15:56:15.900",
-    "summary": "Description: When the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set to the non-default value of True, an authenticated attacker with high-level administrative access to the AI Guardrails and Red Team web interface may be able to send HTTP requests to services on the local network. Important: We have learned that this vulnerability has been exploited. Impact: This vulnerability may ",
+    "summary": "Description: An authenticated attacker with high-level administrative access to the AI Guardrails and Red Team web interface may be able to send HTTP requests to services on the local network. Important: We have learned that this vulnerability has been exploited. Impact: This vulnerability may allow an authenticated attacker with high-level administrative access to the AI Guardrails and Red Team w",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
     "kev_added": "2026-12-09",
     "kev_due": "2026-12-23",
@@ -460,14 +460,6 @@
     "published": "2026-12-09T12:17:19.603",
     "summary": "An incomplete fix for CVE-2026-106072 in Node.js TLS hostname verification lets a certificate that only carries a DNS name authenticate an IPv6 endpoint. tls.checkServerIdentity() classifies a host as an IP address with net.isIP(), but a bracketed IPv6 literal such as [::1], which is what new URL().hostname returns, is never recognized as an IP, so it is matched against the certificate DNS names i",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-143943"
-   },
-   {
-    "id": "CVE-2026-113777",
-    "score": 7.3,
-    "cvss": "3.1",
-    "published": "2026-12-08T19:17:49.857",
-    "summary": "Saulx Utils is a utility package. Prior to 6.7.3, deepMerge and deepMergeArrays in /utils/dist/src/deepMerge.js pass attacker-influenced objects produced by JSON.parse to the mergeExcludeArray and merge recursive helpers without filtering dangerous property names. When parsed input contains an own __proto__ property, the helpers' use of the in operator follows the target prototype chain and recurs",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-113777"
    },
    {
     "id": "CVE-2026-71484",
