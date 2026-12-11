@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T20:10:24+00:00",
+ "generated_at": "2026-12-11T22:10:26+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 48,
+  "aqi": 34,
   "pollutant": "PM2.5",
   "category": "Good",
-  "observed": "2026-12-11 14:00 EST"
+  "observed": "2026-12-11 16:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -415,14 +415,6 @@
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-18407"
    },
    {
-    "id": "CVE-2026-42330",
-    "score": 8.7,
-    "cvss": "4.0",
-    "published": "2026-12-09T20:25:10.773",
-    "summary": "FastGPT is an open-source LLM platform for building AI applications on a knowledge base. Prior to 4.18.0, the agent-sandbox component executed user-submitted Node.js and Python code as root (uid 0) without restricting operating-system process APIs such as child_process. A user who can submit sandbox code can execute arbitrary operating-system commands with root privileges inside the sandbox contai",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-42330"
-   },
-   {
     "id": "CVE-2026-149505",
     "score": 8.7,
     "cvss": "4.0",
@@ -439,6 +431,30 @@
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-150002"
    },
    {
+    "id": "CVE-2026-150447",
+    "score": 8.7,
+    "cvss": "4.0",
+    "published": "2026-12-11T21:20:43.590",
+    "summary": "parse-nested-form-data from 1.0.0 before 1.1.0 contains an inefficient algorithmic complexity vulnerability in parseFormData that allows unauthenticated remote attackers to block the Node.js event loop. Attackers can submit a form field name with a large array index, forcing sparse array compaction via flat and splice to stall the server and deny service.",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-150447"
+   },
+   {
+    "id": "CVE-2026-150301",
+    "score": 8.2,
+    "cvss": "4.0",
+    "published": "2026-12-11T20:18:14.837",
+    "summary": "Hono 3.11.7 before 4.1.2, 4.8.0 before 4.13.23, and 5.0.0-rc.0 through 5.0.0-rc.1 contain a prototype pollution vulnerability in TrieRouter, which looks up route handlers by HTTP method name on a plain object, allowing a __proto__ method to add an enumerable property to Object.prototype. Unauthenticated attackers can send a single request with __proto__ as the method over HTTP/2 on Node.js or thro",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-150301"
+   },
+   {
+    "id": "CVE-2026-150442",
+    "score": 8.2,
+    "cvss": "4.0",
+    "published": "2026-12-11T21:20:42.040",
+    "summary": "tedious from 0.0.5 before 20.4.1 contains an infinite loop vulnerability that allows malicious servers to hang clients by sending an unvalidated ENVCHANGE PACKET_SIZE token. Attackers impersonating a SQL Server can send a packet size of 8 or less during login, so the loop in OutgoingMessageStream._write() never ends. This blocks the Node.js event loop or exhausts the heap, denying service to the c",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-150442"
+   },
+   {
     "id": "CVE-2026-133326",
     "score": 7.5,
     "cvss": "3.1",
@@ -453,14 +469,6 @@
     "published": "2026-12-11T13:17:47.883",
     "summary": "fastify is a fast and low overhead web framework for Node.js. In versions 5.0.0 through 5.12.8, fastify keeps every received request body chunk in memory until the body is complete, while bodyLimit only counts bytes and not chunks, so a client that sends a body in very small pieces, for example one byte per chunk with chunked transfer encoding, makes the server retain about 200 times the body size",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135218"
-   },
-   {
-    "id": "CVE-2026-71484",
-    "score": 7.3,
-    "cvss": "3.1",
-    "published": "2026-12-09T21:41:49.800",
-    "summary": "ContractCase is a contract testing framework. From 0.16.0 until 0.30.0 in the case-connector package, and from 0.19.0 until 0.30.0 in the Java contract-case package, the default case-connector execution path starts a gRPC server without authentication in packages/case-connector/src/connectors/grpc/contract-case-stream.mts using ServerCredentials.createInsecure(). The server binds to IPv6 loopback ",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-71484"
    }
   ]
  }
