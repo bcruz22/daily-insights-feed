@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T14:09:30+00:00",
+ "generated_at": "2026-12-11T16:10:27+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 51,
+  "aqi": 48,
   "pollutant": "PM2.5",
-  "category": "Moderate",
-  "observed": "2026-12-11 08:00 EST"
+  "category": "Good",
+  "observed": "2026-12-11 10:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -407,28 +407,12 @@
   "window_hours": 48,
   "cves": [
    {
-    "id": "CVE-2026-135499",
-    "score": 9.3,
-    "cvss": "4.0",
-    "published": "2026-12-09T15:18:12.423",
-    "summary": "JSONPath Plus (jsonpath-plus) before 11.0.1 contains a sandbox escape vulnerability in the default safe evaluator that allows attackers who can supply JSONPath expressions to execute arbitrary JavaScript in the embedding Node.js process. Attackers can use a nested filter expression to obtain the Object constructor, retrieve Function through a property descriptor, install it as the RegExp Symbol.ma",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135499"
-   },
-   {
     "id": "CVE-2026-18407",
     "score": 9.3,
     "cvss": "4.0",
     "published": "2026-12-11T00:17:22.177",
     "summary": "node-wkhtmltopdf versions 0.3.0 through 0.4.0 derive command-line option names from arbitrary options-object keys and, on macOS and Linux, join the resulting arguments into a command interpreted by a shell. An attacker who can cause a consuming application to pass an attacker-controlled options object can use shell metacharacters in an option name to execute commands with the Node.js process privi",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-18407"
-   },
-   {
-    "id": "CVE-2026-148718",
-    "score": 8.7,
-    "cvss": "4.0",
-    "published": "2026-12-09T15:19:00.630",
-    "summary": "plist (npm) versions 5.0.1 through 5.1.1 contain a denial-of-service vulnerability in the binary property list parser where the offset table is validated for bounds but not for duplicate entries, allowing multiple distinct object indices to alias a single offset describing a large array and bypassing the index-keyed cache introduced to fix CVE-2026-124078. Attackers can craft a small malicious bpl",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-148718"
    },
    {
     "id": "CVE-2026-42330",
