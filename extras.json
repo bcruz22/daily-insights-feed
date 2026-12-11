@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T16:10:27+00:00",
+ "generated_at": "2026-12-11T18:09:51+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -54,7 +54,7 @@
   "aqi": 48,
   "pollutant": "PM2.5",
   "category": "Good",
-  "observed": "2026-12-11 10:00 EST"
+  "observed": "2026-12-11 12:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -429,6 +429,14 @@
     "published": "2026-12-10T15:18:48.640",
     "summary": "SvelteKit @sveltejs/adapter-node from 6.0.0-next.12 before 6.0.6 contains a denial of service vulnerability that allows remote attackers to crash the server by triggering an invalid Location header. Attackers can request a prerendered page path containing non-Latin-1 characters without its trailing slash, causing an uncaught Node.js exception that terminates the server process.",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-149505"
+   },
+   {
+    "id": "CVE-2026-150002",
+    "score": 8.7,
+    "cvss": "4.0",
+    "published": "2026-12-11T17:20:45.340",
+    "summary": "Tinyhttp @tinyhttp/send before 2.2.13 contains an uncaught exception vulnerability in sendFile() that allows unauthenticated remote attackers to crash the Node.js server process. Attackers can request a directory name such as '.' through res.sendFile(), triggering an unhandled EISDIR stream error that terminates the process and denies service to all clients.",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-150002"
    },
    {
     "id": "CVE-2026-133326",
