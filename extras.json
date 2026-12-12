@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-11T22:10:26+00:00",
+ "generated_at": "2026-12-12T00:09:24+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
-   "version": "v1.106.4",
-   "published": "2026-12-04T05:58:52Z",
-   "url": "https://github.com/tailscale/tailscale/releases/tag/v1.106.4"
+   "version": "v1.106.5",
+   "published": "2026-12-11T23:34:34Z",
+   "url": "https://github.com/tailscale/tailscale/releases/tag/v1.106.5"
   },
   "pihole_core": {
    "status": "ok",
@@ -54,7 +54,7 @@
   "aqi": 34,
   "pollutant": "PM2.5",
   "category": "Good",
-  "observed": "2026-12-11 16:00 EST"
+  "observed": "2026-12-11 18:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -125,6 +125,62 @@
   "status": "ok",
   "window_hours": 72,
   "items": [
+   {
+    "title": "Microsoft Teams: Build workflows from scratch with natural language in Teams Workflows",
+    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583104",
+    "published": "2026-12-11T23:02:19+00:00",
+    "categories": [
+     "In development",
+     "General Availability",
+     "Worldwide (Standard Multi-Tenant)",
+     "Microsoft Teams",
+     "Desktop",
+     "Mac"
+    ],
+    "summary": "Use natural language when building a workflow from scratch in the Teams Workflows app. Describe what you want to automate, and AI helps create the workflow steps for you to review and refine. GA date: February CY2027"
+   },
+   {
+    "title": "Microsoft Teams: Refresh your deck without resharing",
+    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582951",
+    "published": "2026-12-11T23:02:19+00:00",
+    "categories": [
+     "In development",
+     "General Availability",
+     "Worldwide (Standard Multi-Tenant)",
+     "Microsoft Teams",
+     "Desktop",
+     "Mac"
+    ],
+    "summary": "Keep your presentation on track even when your content evolves on the fly. If a teammate fixes a number or updates a slide while you\u2019re presenting in PowerPoint Live, click Refresh. Your deck updates in place, so you can keep going without resharing it. GA date: January CY2027"
+   },
+   {
+    "title": "Microsoft Purview: Data Loss Prevention-Protect sensitive files in Cowork prompts and web search",
+    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=580459",
+    "published": "2026-12-11T23:02:19+00:00",
+    "categories": [
+     "In development",
+     "General Availability",
+     "Preview",
+     "Worldwide (Standard Multi-Tenant)",
+     "Microsoft Purview",
+     "Web"
+    ],
+    "summary": "Microsoft Purview Data Loss Prevention (DLP) policies for Microsoft Cowork will now evaluate files that users upload, reference, or attach in prompts for sensitive information types (SITs). When a file matches policy, Cowork blocks processing before the file content reaches the model, and files cont"
+   },
+   {
+    "title": "Work IQ: Enterprise profiles in Work IQ",
+    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=579901",
+    "published": "2026-12-11T23:02:19+00:00",
+    "categories": [
+     "In development",
+     "General Availability",
+     "Worldwide (Standard Multi-Tenant)",
+     "Work IQ",
+     "Microsoft Copilot (Microsoft 365)",
+     "Web"
+    ],
+    "summary": "We're introducing new paths in Work IQ to read the rich Microsoft 365 profile for all enterprise users. The paths /people/me, /people/byEmail and /people/byObjectId allows the Work IQ MCP to read the full rich enterprise profile from Microsoft 365 to provide enhanced responses and experiences. GA da"
+   },
    {
     "title": "Outlook: Multiple Intune Account Support for Government Accounts on Mobile",
     "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583170",
@@ -279,6 +335,17 @@
   "status": "ok",
   "window_days": 7,
   "cves": [
+   {
+    "id": "CVE-2026-140097",
+    "score": 9.1,
+    "cvss": "4.0",
+    "published": "2026-11-30T23:17:24.230",
+    "summary": "Vite is a frontend tooling framework for JavaScript. From 4.0.0 until 6.4.6, 7.3.8, 8.1.7, 8.2.5, and 8.3.7 in Vite, and prior to 1.5.1 in vite-plus, a network-exposed development server embeds request-derived module identifiers from the __vite-browser-external: and __vite-optional-peer-dep: virtual modules into trusted generated JavaScript without escaping. A remote unauthenticated attacker can i",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
+    "kev_added": "2026-12-11",
+    "kev_due": "2026-12-14",
+    "kev_name": "Vite Improper Encoding or Escaping of Output Vulnerability"
+   },
    {
     "id": "CVE-2026-136858",
     "score": 9.1,
