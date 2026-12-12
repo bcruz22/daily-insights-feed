@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T09:42:47+00:00",
+ "generated_at": "2026-12-12T12:08:47+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 55,
+  "aqi": 62,
   "pollutant": "PM2.5",
   "category": "Moderate",
-  "observed": "2026-12-12 04:00 EST"
+  "observed": "2026-12-12 06:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -536,6 +536,30 @@
     "published": "2026-12-11T13:17:47.883",
     "summary": "fastify is a fast and low overhead web framework for Node.js. In versions 5.0.0 through 5.12.8, fastify keeps every received request body chunk in memory until the body is complete, while bodyLimit only counts bytes and not chunks, so a client that sends a body in very small pieces, for example one byte per chunk with chunked transfer encoding, makes the server retain about 200 times the body size",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135218"
+   },
+   {
+    "id": "CVE-2026-150603",
+    "score": 7.5,
+    "cvss": "4.0",
+    "published": "2026-12-12T10:19:06.777",
+    "summary": "Node Version Manager (nvm) is a POSIX-compliant shell function for managing multiple node.js versions. In versions 0.2.0 through 0.41.0, nvm downloads each node.js or io.js archive to a fixed path derived from its name, verifies its checksum there, and then uses it. curl opens its output file only when the response body begins, so the download of an earlier, still running `nvm install` of the same",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-150603"
+   },
+   {
+    "id": "CVE-2026-150602",
+    "score": 7.1,
+    "cvss": "4.0",
+    "published": "2026-12-12T10:19:06.563",
+    "summary": "Node Version Manager (nvm) is a POSIX-compliant shell function for managing multiple node.js versions. In versions 0.14.0 through 0.41.0, nvm runs npm in the current directory, where npm applies the `.npmrc` of the project that directory belongs to. A repository or archive that contains an `.npmrc` can therefore configure npm when the user runs nvm commands inside it, without running any of its co",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-150602"
+   },
+   {
+    "id": "CVE-2026-150608",
+    "score": 7.1,
+    "cvss": "4.0",
+    "published": "2026-12-12T10:19:07.790",
+    "summary": "Node Version Manager (nvm) is a POSIX-compliant shell function for managing multiple node.js versions. In versions 0.2.0 through 0.41.0, `install.sh` installs nvm with git into a new directory by running `git clone` with the source URL. git first looks for a clone source as a path relative to the current directory, so when the installer runs in a directory containing a repository or bundle at the ",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-150608"
    }
   ]
  }
