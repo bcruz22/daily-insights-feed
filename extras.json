@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T04:10:43+00:00",
+ "generated_at": "2026-12-14T06:08:44+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 31,
-  "pollutant": "OZONE",
+  "aqi": 34,
+  "pollutant": "PM2.5",
   "category": "Good",
-  "observed": "2026-12-13 22:00 EST"
+  "observed": "2026-12-14 00:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -307,17 +307,6 @@
     "kev_added": "2026-12-09",
     "kev_due": "2026-12-12",
     "kev_name": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability"
-   },
-   {
-    "id": "CVE-2026-145693",
-    "score": 9.3,
-    "cvss": "3.1",
-    "published": "2026-12-07T19:17:39.013",
-    "summary": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693",
-    "kev_added": "2026-12-07",
-    "kev_due": "2026-12-10",
-    "kev_name": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability"
    }
   ]
  },
