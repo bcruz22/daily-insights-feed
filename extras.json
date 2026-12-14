@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T02:10:45+00:00",
+ "generated_at": "2026-12-14T04:10:43+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 29,
+  "aqi": 31,
   "pollutant": "OZONE",
   "category": "Good",
-  "observed": "2026-12-13 20:00 EST"
+  "observed": "2026-12-13 22:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -348,6 +348,14 @@
     "published": "2026-12-12T10:19:07.790",
     "summary": "Node Version Manager (nvm) is a POSIX-compliant shell function for managing multiple node.js versions. In versions 0.2.0 through 0.41.0, `install.sh` installs nvm with git into a new directory by running `git clone` with the source URL. git first looks for a clone source as a path relative to the current directory, so when the installer runs in a directory containing a repository or bundle at the ",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-150608"
+   },
+   {
+    "id": "CVE-2026-151147",
+    "score": 7.1,
+    "cvss": "4.0",
+    "published": "2026-12-14T02:17:44.077",
+    "summary": "Pangolin 1.25.0-rc.0 before 1.28.0 contains an inefficient regular expression complexity vulnerability in matchesPath() that compiles redirect regex matchPath values without backtracking guards. Attackers with createRedirect or updateRedirect privileges can store nested-quantifier patterns and send unauthenticated crafted paths to block the Node.js event loop, stalling request verification for all",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151147"
    }
   ]
  }
