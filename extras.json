@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T18:09:45+00:00",
+ "generated_at": "2026-12-14T20:11:38+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 55,
+  "aqi": 56,
   "pollutant": "PM2.5",
   "category": "Moderate",
-  "observed": "2026-12-14 12:00 EST"
+  "observed": "2026-12-14 14:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -339,12 +339,28 @@
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151517"
    },
    {
+    "id": "CVE-2026-150226",
+    "score": 8.7,
+    "cvss": "4.0",
+    "published": "2026-12-14T19:18:10.890",
+    "summary": "image-size prior to 2.1.0 contains a denial of service vulnerability in the PNM parser, where the header handlers decode the entire input as a string, split it into lines, and consume them with repeated Array.prototype.shift() calls. Because each shift() is linear in the remaining number of lines, a crafted PNM file containing many short comment lines is processed in quadratic time. Attackers who ",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-150226"
+   },
+   {
     "id": "CVE-2026-151513",
     "score": 8.2,
     "cvss": "4.0",
     "published": "2026-12-14T15:18:09.427",
     "summary": "Axios 0.25.0 before 0.35.0 and 1.0.0 before 1.21.0 forwards caller-supplied Authorization and Cookie headers when its Node.js HTTP adapter follows a redirect to a strict subdomain, because the follow-redirects dependency treats subdomains as credential-safe. Attackers who control or observe a subdomain and induce a trusted host to redirect there can capture bearer tokens, API credentials, or cooki",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151513"
+   },
+   {
+    "id": "CVE-2026-150225",
+    "score": 8.2,
+    "cvss": "4.0",
+    "published": "2026-12-14T19:18:10.683",
+    "summary": "image-size prior to 2.1.0 contains a denial of service vulnerability in the JPG parser, where JPG.calculate() advances through the input by calling slice() on the remaining buffer for each skipped byte and block. When the input is a Uint8Array, each slice() copies the rest of the buffer, so parsing a crafted JPG with a long run of non-marker bytes takes time quadratic in the input size. Attackers ",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-150225"
    },
    {
     "id": "CVE-2026-151147",
