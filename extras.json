@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T22:11:14+00:00",
+ "generated_at": "2026-12-15T00:10:12+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 56,
+  "aqi": 57,
   "pollutant": "PM2.5",
   "category": "Moderate",
-  "observed": "2026-12-14 16:00 EST"
+  "observed": "2026-12-14 18:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -124,64 +124,7 @@
  "m365_roadmap": {
   "status": "ok",
   "window_hours": 72,
-  "items": [
-   {
-    "title": "Microsoft Teams: Build workflows from scratch with natural language in Teams Workflows",
-    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583104",
-    "published": "2026-12-11T23:02:19+00:00",
-    "categories": [
-     "In development",
-     "General Availability",
-     "Worldwide (Standard Multi-Tenant)",
-     "Microsoft Teams",
-     "Desktop",
-     "Mac"
-    ],
-    "summary": "Use natural language when building a workflow from scratch in the Teams Workflows app. Describe what you want to automate, and AI helps create the workflow steps for you to review and refine. GA date: February CY2027"
-   },
-   {
-    "title": "Microsoft Teams: Refresh your deck without resharing",
-    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582951",
-    "published": "2026-12-11T23:02:19+00:00",
-    "categories": [
-     "In development",
-     "General Availability",
-     "Worldwide (Standard Multi-Tenant)",
-     "Microsoft Teams",
-     "Desktop",
-     "Mac"
-    ],
-    "summary": "Keep your presentation on track even when your content evolves on the fly. If a teammate fixes a number or updates a slide while you\u2019re presenting in PowerPoint Live, click Refresh. Your deck updates in place, so you can keep going without resharing it. GA date: January CY2027"
-   },
-   {
-    "title": "Microsoft Purview: Data Loss Prevention-Protect sensitive files in Cowork prompts and web search",
-    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=580459",
-    "published": "2026-12-11T23:02:19+00:00",
-    "categories": [
-     "In development",
-     "General Availability",
-     "Preview",
-     "Worldwide (Standard Multi-Tenant)",
-     "Microsoft Purview",
-     "Web"
-    ],
-    "summary": "Microsoft Purview Data Loss Prevention (DLP) policies for Microsoft Cowork will now evaluate files that users upload, reference, or attach in prompts for sensitive information types (SITs). When a file matches policy, Cowork blocks processing before the file content reaches the model, and files cont"
-   },
-   {
-    "title": "Work IQ: Enterprise profiles in Work IQ",
-    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=579901",
-    "published": "2026-12-11T23:02:19+00:00",
-    "categories": [
-     "In development",
-     "General Availability",
-     "Worldwide (Standard Multi-Tenant)",
-     "Work IQ",
-     "Microsoft Copilot (Microsoft 365)",
-     "Web"
-    ],
-    "summary": "We're introducing new paths in Work IQ to read the rich Microsoft 365 profile for all enterprise users. The paths /people/me, /people/byEmail and /people/byObjectId allows the Work IQ MCP to read the full rich enterprise profile from Microsoft 365 to provide enhanced responses and experiences. GA da"
-   }
-  ]
+  "items": []
  },
  "kev": {
   "status": "ok",
