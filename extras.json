@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-15T04:08:11+00:00",
+ "generated_at": "2026-12-15T06:12:32+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
-   "version": "v1.106.5",
-   "published": "2026-12-11T23:34:34Z",
-   "url": "https://github.com/tailscale/tailscale/releases/tag/v1.106.5"
+   "version": "v1.106.6",
+   "published": "2026-12-15T04:29:27Z",
+   "url": "https://github.com/tailscale/tailscale/releases/tag/v1.106.6"
   },
   "pihole_core": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 31,
+  "aqi": 35,
   "pollutant": "OZONE",
   "category": "Good",
-  "observed": "2026-12-14 22:00 EST"
+  "observed": "2026-12-15 00:00 EST"
  },
  "nodejs": {
   "status": "ok",
