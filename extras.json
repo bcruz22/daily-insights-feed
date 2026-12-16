@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T14:12:05+00:00",
+ "generated_at": "2026-12-16T16:12:35+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 21,
+  "aqi": 19,
   "pollutant": "OZONE",
   "category": "Good",
-  "observed": "2026-12-16 08:00 EST"
+  "observed": "2026-12-16 10:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -364,30 +364,6 @@
   "window_hours": 48,
   "cves": [
    {
-    "id": "CVE-2026-151499",
-    "score": 8.7,
-    "cvss": "4.0",
-    "published": "2026-12-14T15:18:06.723",
-    "summary": "Parse Server before 9.12.0-alpha.7 contains a denial of service vulnerability that allows unauthenticated attackers to block the Node.js event loop by sending object writes with many keys. Attackers can submit requests with many dot notation keys during user sign-up or to classes with triggers or LiveQuery, stalling the server for seconds to minutes.",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151499"
-   },
-   {
-    "id": "CVE-2026-151516",
-    "score": 8.7,
-    "cvss": "4.0",
-    "published": "2026-12-14T15:18:10.073",
-    "summary": "Axios 0.27.0 before 0.35.0 and 1.0.0 before 1.21.0 contains an uncontrolled resource consumption vulnerability in the default toFormData visitor and utils.toArray, which trust an unbounded numeric length for values of top-level keys ending in []. Attackers who influence objects an application passes to multipart, URL-encoded, or query serialization can supply a small object such as {length: 500000",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151516"
-   },
-   {
-    "id": "CVE-2026-151517",
-    "score": 8.7,
-    "cvss": "4.0",
-    "published": "2026-12-14T15:18:10.277",
-    "summary": "Axios from 1.0.0 before 1.21.0 contains an event-loop starvation vulnerability in the Node.js HTTP adapter that allows malicious servers to cause denial of service when maxRate is below 2 bytes per second. Attackers can return a response chunk of at least 101 bytes that AxiosTransformStream repeatedly reschedules via process.nextTick, halting timers, signals, and unrelated requests.",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151517"
-   },
-   {
     "id": "CVE-2026-150226",
     "score": 8.7,
     "cvss": "4.0",
@@ -402,14 +378,6 @@
     "published": "2026-12-15T20:21:24.433",
     "summary": "MJML through 5.4.1 contains a regular expression denial of service vulnerability in buildFontsTags() that interpolates unescaped mj-font name attributes into regular expressions. Attackers supplying MJML templates rendered with mjml2html can set nested-quantifier font names to cause catastrophic backtracking, blocking the Node.js event loop and denying service.",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152868"
-   },
-   {
-    "id": "CVE-2026-151513",
-    "score": 8.2,
-    "cvss": "4.0",
-    "published": "2026-12-14T15:18:09.427",
-    "summary": "Axios 0.25.0 before 0.35.0 and 1.0.0 before 1.21.0 forwards caller-supplied Authorization and Cookie headers when its Node.js HTTP adapter follows a redirect to a strict subdomain, because the follow-redirects dependency treats subdomains as credential-safe. Attackers who control or observe a subdomain and induce a trusted host to redirect there can capture bearer tokens, API credentials, or cooki",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151513"
    },
    {
     "id": "CVE-2026-150225",
