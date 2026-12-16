@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T02:08:34+00:00",
+ "generated_at": "2026-12-16T04:12:14+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -50,8 +50,11 @@
   "alert": "0"
  },
  "aqi": {
-  "status": "error",
-  "error": "TimeoutError"
+  "status": "ok",
+  "aqi": 43,
+  "pollutant": "PM2.5",
+  "category": "Good",
+  "observed": "2026-12-15 22:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -403,7 +406,7 @@
     "score": 9.3,
     "cvss": "4.0",
     "published": "2026-12-09T15:56:16.117",
-    "summary": "When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured, undisclosed requests may lead to remote code execution (RCE). Impact: An unauthenticated remote attacker can make the Traffic Management Microkernel (TMM) run attacker-supplied code. There is no control plane exposure; this is a data plane issue only. Note: Software versions which have reached End of T",
+    "summary": "When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured on a virtual server, undisclosed requests may lead to remote code execution (RCE). Impact: An unauthenticated remote attacker can make the Traffic Management Microkernel (TMM) run attacker-supplied code. There is no control plane exposure; this is a data plane issue only. Note: Software versions which h",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
     "kev_added": "2026-12-09",
     "kev_due": "2026-12-12",
@@ -481,14 +484,6 @@
     "published": "2026-12-14T19:18:10.683",
     "summary": "image-size prior to 2.1.0 contains a denial of service vulnerability in the JPG parser, where JPG.calculate() advances through the input by calling slice() on the remaining buffer for each skipped byte and block. When the input is a Uint8Array, each slice() copies the rest of the buffer, so parsing a crafted JPG with a long run of non-marker bytes takes time quadratic in the input size. Attackers ",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-150225"
-   },
-   {
-    "id": "CVE-2026-151147",
-    "score": 7.1,
-    "cvss": "4.0",
-    "published": "2026-12-14T02:17:44.077",
-    "summary": "Pangolin 1.25.0-rc.0 before 1.28.0 contains an inefficient regular expression complexity vulnerability in matchesPath() that compiles redirect regex matchPath values without backtracking guards. Attackers with createRedirect or updateRedirect privileges can store nested-quantifier patterns and send unauthenticated crafted paths to block the Node.js event loop, stalling request verification for all",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151147"
    }
   ]
  }
