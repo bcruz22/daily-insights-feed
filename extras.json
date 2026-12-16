@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-16T20:11:14+00:00",
+ "generated_at": "2026-12-16T22:10:13+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
-   "version": "v1.106.6",
-   "published": "2026-12-15T04:29:27Z",
-   "url": "https://github.com/tailscale/tailscale/releases/tag/v1.106.6"
+   "version": "v1.106.7",
+   "published": "2026-12-16T21:35:46Z",
+   "url": "https://github.com/tailscale/tailscale/releases/tag/v1.106.7"
   },
   "pihole_core": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 18,
+  "aqi": 20,
   "pollutant": "OZONE",
   "category": "Good",
-  "observed": "2026-12-16 14:00 EST"
+  "observed": "2026-12-16 16:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -601,6 +601,30 @@
     "published": "2026-12-15T20:21:24.433",
     "summary": "MJML through 5.4.1 contains a regular expression denial of service vulnerability in buildFontsTags() that interpolates unescaped mj-font name attributes into regular expressions. Attackers supplying MJML templates rendered with mjml2html can set nested-quantifier font names to cause catastrophic backtracking, blocking the Node.js event loop and denying service.",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152868"
+   },
+   {
+    "id": "CVE-2026-154395",
+    "score": 7.5,
+    "cvss": "3.1",
+    "published": "2026-12-16T21:22:26.963",
+    "summary": "An issue was discovered in fastify before 5.12.10. When HTTP/2 is enabled (http2: true), a remote unauthenticated client can reset an HTTP/2 stream (RST_STREAM) while a route is still preparing a stream payload. Fastify writes the stream payload to an HTTP/2 response that is already closed; because Node.js never reports a closed HTTP/2 response as finished, Fastify never releases the stream payloa",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154395"
+   },
+   {
+    "id": "CVE-2026-154195",
+    "score": 7.0,
+    "cvss": "3.1",
+    "published": "2026-12-16T21:22:24.847",
+    "summary": "A flaw was found in cryptsetup. A local attacker could exploit this vulnerability by persuading a user or administrator to open a specially crafted Linux Unified Key Setup (LUKS2) storage volume on a system with OPAL self-encrypting drive support. Processing the oversized key triggers a heap buffer overflow during volume activation, which could allow an attacker to execute arbitrary code or cause ",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154195"
+   },
+   {
+    "id": "CVE-2026-154197",
+    "score": 7.0,
+    "cvss": "3.1",
+    "published": "2026-12-16T21:22:25.157",
+    "summary": "A flaw was found in cryptsetup. An attacker who provides a crafted Linux Unified Key Setup (LUKS) disk image or modifies a disk header can exploit this vulnerability when a user or administrator opens the volume. By inserting unvalidated spaces into the cipher parameter string, the attacker can manipulate disk mapping settings during initialization. This allows the attacker to read or overwrite ar",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154197"
    }
   ]
  }
