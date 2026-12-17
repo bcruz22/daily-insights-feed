@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T00:10:15+00:00",
+ "generated_at": "2026-12-17T02:12:01+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 22,
+  "aqi": 25,
   "pollutant": "OZONE",
   "category": "Good",
-  "observed": "2026-12-16 18:00 EST"
+  "observed": "2026-12-16 20:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -125,6 +125,20 @@
   "status": "ok",
   "window_hours": 72,
   "items": [
+   {
+    "title": "Microsoft Edge: Personalize Microsoft 365 Copilot responses with Edge browsing data",
+    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583238",
+    "published": "2026-12-17T00:15:34+00:00",
+    "categories": [
+     "In development",
+     "General Availability",
+     "Worldwide (Standard Multi-Tenant)",
+     "Microsoft Edge",
+     "Microsoft Copilot (Microsoft 365)",
+     "Web"
+    ],
+    "summary": "Microsoft 365 Copilot can use Microsoft Edge browsing data, including page content, to provide more relevant, personalized responses. For example, users can ask M365 Copilot to find pages they\u2019ve visited in Microsoft Edge, such as an article they read last week or pages they used to troubleshoot an "
+   },
    {
     "title": "Microsoft Agent 365: FinOps - Agent value metrics",
     "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583100",
