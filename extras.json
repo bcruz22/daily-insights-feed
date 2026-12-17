@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T04:10:13+00:00",
+ "generated_at": "2026-12-17T06:08:11+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 29,
+  "aqi": 31,
   "pollutant": "OZONE",
   "category": "Good",
-  "observed": "2026-12-16 22:00 EST"
+  "observed": "2026-12-17 00:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -568,50 +568,6 @@
     "kev_added": "2026-12-11",
     "kev_due": "2026-12-14",
     "kev_name": "Vite Improper Encoding or Escaping of Output Vulnerability"
-   },
-   {
-    "id": "CVE-2026-136858",
-    "score": 9.1,
-    "cvss": "3.1",
-    "published": "2026-12-02T22:18:30.427",
-    "summary": "In JetBrains TeamCity before 2026.3, 2026.2.3, 2026.1.7 authentication bypass during agent registration allowed takeover of authorized build agents",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858",
-    "kev_added": "2026-12-10",
-    "kev_due": "2026-12-13",
-    "kev_name": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability"
-   },
-   {
-    "id": "CVE-2026-147577",
-    "score": 9.8,
-    "cvss": "3.1",
-    "published": "2026-12-09T22:17:53.057",
-    "summary": "An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.1 through 8.0.2, FortiAnalyzer 7.6.8, FortiAnalyzer Cloud 8.0.1 through 8.0.2, FortiAnalyzer Cloud 7.6.8, FortiManager 8.0.1 through 8.0.2, FortiManager 7.6.8, FortiManager Cloud 8.0.1 through 8.0.2, FortiManager Cloud 7.6.8 may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
-    "kev_added": "2026-12-10",
-    "kev_due": "2026-12-13",
-    "kev_name": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability"
-   },
-   {
-    "id": "CVE-2026-0342",
-    "score": 8.3,
-    "cvss": "4.0",
-    "published": "2026-12-09T23:17:06.500",
-    "summary": "An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS\u00ae software allows an unauthenticated user to cause a denial of service (DoS) by sending a specially crafted SAML response or to make unauthorized requests from the firewall to internal services. Repeated attempts to trigger this issue cause the firewall to reboot and enter maintenance mode. This iss",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
-    "kev_added": "2026-12-10",
-    "kev_due": "2026-12-24",
-    "kev_name": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability"
-   },
-   {
-    "id": "CVE-2026-105519",
-    "score": 8.1,
-    "cvss": "3.1",
-    "published": "2026-12-10T20:17:48.760",
-    "summary": "Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network.",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
-    "kev_added": "2026-12-10",
-    "kev_due": "2026-12-13",
-    "kev_name": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability"
    }
   ]
  },
