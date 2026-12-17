@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T18:09:03+00:00",
+ "generated_at": "2026-12-17T20:07:49+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -54,11 +54,16 @@
   "aqi": 31,
   "pollutant": "OZONE",
   "category": "Good",
-  "observed": "2026-12-17 12:00 EST"
+  "observed": "2026-12-17 14:00 EST"
  },
  "nodejs": {
   "status": "ok",
   "posts": [
+   {
+    "title": "Node.js 26.15.1 fixes a critical vulnerability in JSON.parse",
+    "link": "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability",
+    "published": "2026-12-17T00:00:00+00:00"
+   },
    {
     "title": "Wednesday, December 9, 2026 Security Releases",
     "link": "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases",
@@ -68,11 +73,6 @@
     "title": "Wednesday, November 11, 2026 Security Releases",
     "link": "https://nodejs.org/en/blog/vulnerability/november-2026-security-releases",
     "published": "2026-11-11T00:00:00+00:00"
-   },
-   {
-    "title": "Wednesday, October 21, 2026 Security Releases",
-    "link": "https://nodejs.org/en/blog/vulnerability/october-2026-security-releases",
-    "published": "2026-10-21T22:00:00+00:00"
    }
   ]
  },
@@ -294,6 +294,17 @@
   "status": "ok",
   "window_days": 7,
   "cves": [
+   {
+    "id": "CVE-2026-151754",
+    "score": 9.2,
+    "cvss": "4.0",
+    "published": "2026-12-16T21:22:07.210",
+    "summary": "Improper neutralization of special elements used in an OS command in a mail log-related web endpoint in Barracuda Email Security Gateway builds before 9.4.0.033 allows unauthenticated remote attackers to execute operating-system commands with the privileges of the web service via causing crafted mail metadata to appear in a log processed by this endpoint. Exploitation requires the crafted log entr",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
+    "kev_added": "2026-12-17",
+    "kev_due": "2026-12-20",
+    "kev_name": "Barracuda Email Security Gateway OS Command Injection Vulnerability"
+   },
    {
     "id": "CVE-2022-0342",
     "score": 9.8,
@@ -575,6 +586,14 @@
   "status": "ok",
   "window_hours": 48,
   "cves": [
+   {
+    "id": "CVE-2026-143945",
+    "score": 9.8,
+    "cvss": "3.0",
+    "published": "2026-12-17T19:18:16.647",
+    "summary": "A use-after-free in the JSON parser of V8, the JavaScript engine bundled with Node.js, lets malformed input corrupt process memory. When JSON.parse() rejects certain deeply nested, malformed documents, the iterative parser in JsonParser::ParseJsonValue() returns early from several syntax error paths without unwinding its continuation stack, so the per-level HandleScopes are closed out of order and",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-143945"
+   },
    {
     "id": "CVE-2026-149556",
     "score": 9.3,
