@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T20:07:49+00:00",
+ "generated_at": "2026-12-17T22:09:09+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -27,9 +27,9 @@
   },
   "dnscrypt_proxy": {
    "status": "ok",
-   "version": "2.1.21",
-   "published": "2026-11-22T13:58:05Z",
-   "url": "https://github.com/DNSCrypt/dnscrypt-proxy/releases/tag/2.1.21"
+   "version": "2.1.22",
+   "published": "2026-12-17T21:58:50Z",
+   "url": "https://github.com/DNSCrypt/dnscrypt-proxy/releases/tag/2.1.22"
   },
   "home_assistant": {
    "status": "ok",
@@ -54,7 +54,7 @@
   "aqi": 31,
   "pollutant": "OZONE",
   "category": "Good",
-  "observed": "2026-12-17 14:00 EST"
+  "observed": "2026-12-17 16:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -619,6 +619,14 @@
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-149558"
    },
    {
+    "id": "CVE-2026-150239",
+    "score": 9.2,
+    "cvss": "4.0",
+    "published": "2026-12-17T20:18:15.223",
+    "summary": "rsyncwrapper versions prior to 4.0.0 contain an OS command injection vulnerability in lib/rsyncwrapper.js. The library always assembles the rsync invocation as a single command string and executes it through a shell, using /bin/sh -c on POSIX systems and cmd.exe /s /c on Windows. Its only sanitizer, escapeSpaces(), escapes space characters only and is applied only to the src, dest, include, exclud",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-150239"
+   },
+   {
     "id": "CVE-2026-149565",
     "score": 8.8,
     "cvss": "3.1",
@@ -633,14 +641,6 @@
     "published": "2026-12-17T17:20:29.787",
     "summary": "VMware Workstation, Fusion, and Remote Console contain an out-of-bounds write vulnerability. A malicious actor who convinces a user to open a crafted link may be able to execute code on the host. VMware Workstation 26H1: fixed in 26H2 VMware Fusion 26H1: fixed in 26H2 VMware Remote Console 13.x: fixed in 13.1.2",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-149568"
-   },
-   {
-    "id": "CVE-2026-152868",
-    "score": 8.7,
-    "cvss": "4.0",
-    "published": "2026-12-15T20:21:24.433",
-    "summary": "MJML through 5.4.1 contains a regular expression denial of service vulnerability in buildFontsTags() that interpolates unescaped mj-font name attributes into regular expressions. Attackers supplying MJML templates rendered with mjml2html can set nested-quantifier font names to cause catastrophic backtracking, blocking the Node.js event loop and denying service.",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152868"
    },
    {
     "id": "CVE-2026-149559",
