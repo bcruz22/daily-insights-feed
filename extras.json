@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T04:11:12+00:00",
+ "generated_at": "2026-12-18T06:09:32+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 44,
+  "aqi": 54,
   "pollutant": "PM2.5",
-  "category": "Good",
-  "observed": "2026-12-17 22:00 EST"
+  "category": "Moderate",
+  "observed": "2026-12-18 00:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -531,17 +531,6 @@
     "kev_added": "2026-12-15",
     "kev_due": "2026-12-18",
     "kev_name": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability"
-   },
-   {
-    "id": "CVE-2026-140097",
-    "score": 9.1,
-    "cvss": "4.0",
-    "published": "2026-11-30T23:17:24.230",
-    "summary": "Vite is a frontend tooling framework for JavaScript. From 4.0.0 until 6.4.6, 7.3.8, 8.1.7, 8.2.5, and 8.3.7 in Vite, and prior to 1.5.1 in vite-plus, a network-exposed development server embeds request-derived module identifiers from the __vite-browser-external: and __vite-optional-peer-dep: virtual modules into trusted generated JavaScript without escaping. A remote unauthenticated attacker can i",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
-    "kev_added": "2026-12-11",
-    "kev_due": "2026-12-14",
-    "kev_name": "Vite Improper Encoding or Escaping of Output Vulnerability"
    }
   ]
  },
