@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T06:09:32+00:00",
+ "generated_at": "2026-12-18T08:12:00+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 54,
+  "aqi": 59,
   "pollutant": "PM2.5",
   "category": "Moderate",
-  "observed": "2026-12-18 00:00 EST"
+  "observed": "2026-12-18 02:00 EST"
  },
  "nodejs": {
   "status": "ok",
