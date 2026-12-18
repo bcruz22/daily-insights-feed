@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T16:11:29+00:00",
+ "generated_at": "2026-12-18T18:08:51+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 58,
+  "aqi": 61,
   "pollutant": "PM2.5",
   "category": "Moderate",
-  "observed": "2026-12-18 10:00 EST"
+  "observed": "2026-12-18 12:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -651,12 +651,28 @@
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117"
    },
    {
+    "id": "CVE-2026-155116",
+    "score": 7.7,
+    "cvss": "3.1",
+    "published": "2026-12-18T16:18:16.250",
+    "summary": "An improper authentication vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker with prior knowledge of specific system information to gain unauthorized access to subscriber voicemail mailboxes due to improper validation of authentication credentials. A successful exploit could allow an attacker to access ",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155116"
+   },
+   {
     "id": "CVE-2026-154395",
     "score": 7.5,
     "cvss": "3.1",
     "published": "2026-12-16T21:22:26.963",
     "summary": "An issue was discovered in fastify before 5.12.10. When HTTP/2 is enabled (http2: true), a remote unauthenticated client can reset an HTTP/2 stream (RST_STREAM) while a route is still preparing a stream payload. Fastify writes the stream payload to an HTTP/2 response that is already closed; because Node.js never reports a closed HTTP/2 response as finished, Fastify never releases the stream payloa",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154395"
+   },
+   {
+    "id": "CVE-2026-96621",
+    "score": 7.5,
+    "cvss": "3.1",
+    "published": "2026-12-18T16:18:42.523",
+    "summary": "Haraka is a Node.js mail server. Prior to version 1.4.2, Haraka's inbound email header parser uses an unanchored regular expression whose worst-case processing time grows quadratically with header length. An unauthenticated sender can cause a worker's event loop to stall while it parses an email, interrupting service for the entire server in a single-worker deployment. Version 1.4.2 is listed as p",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-96621"
    },
    {
     "id": "CVE-2026-149562",
