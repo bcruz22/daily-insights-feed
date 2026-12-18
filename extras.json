@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T20:09:04+00:00",
+ "generated_at": "2026-12-18T22:10:16+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 60,
+  "aqi": 57,
   "pollutant": "PM2.5",
   "category": "Moderate",
-  "observed": "2026-12-18 14:00 EST"
+  "observed": "2026-12-18 16:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -659,14 +659,6 @@
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155116"
    },
    {
-    "id": "CVE-2026-154395",
-    "score": 7.5,
-    "cvss": "3.1",
-    "published": "2026-12-16T21:22:26.963",
-    "summary": "An issue was discovered in fastify before 5.12.10. When HTTP/2 is enabled (http2: true), a remote unauthenticated client can reset an HTTP/2 stream (RST_STREAM) while a route is still preparing a stream payload. Fastify writes the stream payload to an HTTP/2 response that is already closed; because Node.js never reports a closed HTTP/2 response as finished, Fastify never releases the stream payloa",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154395"
-   },
-   {
     "id": "CVE-2026-96621",
     "score": 7.5,
     "cvss": "3.1",
@@ -697,22 +689,6 @@
     "published": "2026-12-17T17:20:29.617",
     "summary": "VMware vCenter contains a server-side request forgery (SSRF) vulnerability in the API Gateway. A malicious actor with network access to vCenter may be able to reach certain internal services without authentication. VMware vCenter 9.1.x.x: fixed in 9.1.2.0100 VMware vCenter 9.0.x.x: affected (see advisory for remediation) VMware vCenter 8.0: fixed in 8.0 U3n VMware Cloud Foundation (vCenter) 5.x: a",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-149567"
-   },
-   {
-    "id": "CVE-2026-154195",
-    "score": 7.0,
-    "cvss": "3.1",
-    "published": "2026-12-16T21:22:24.847",
-    "summary": "A flaw was found in cryptsetup. A local attacker could exploit this vulnerability by persuading a user or administrator to open a specially crafted Linux Unified Key Setup (LUKS2) storage volume on a system with OPAL self-encrypting drive support. Processing the oversized key triggers a heap buffer overflow during volume activation, which could allow an attacker to execute arbitrary code or cause ",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154195"
-   },
-   {
-    "id": "CVE-2026-154197",
-    "score": 7.0,
-    "cvss": "3.1",
-    "published": "2026-12-16T21:22:25.157",
-    "summary": "A flaw was found in cryptsetup. An attacker who provides a crafted Linux Unified Key Setup (LUKS) disk image or modifies a disk header can exploit this vulnerability when a user or administrator opens the volume. By inserting unvalidated spaces into the cipher parameter string, the attacker can manipulate disk mapping settings during initialization. This allows the attacker to read or overwrite ar",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154197"
    }
   ]
  }
