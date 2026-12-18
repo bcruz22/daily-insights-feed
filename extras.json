@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T22:09:09+00:00",
+ "generated_at": "2026-12-18T00:10:33+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 31,
+  "aqi": 25,
   "pollutant": "OZONE",
   "category": "Good",
-  "observed": "2026-12-17 16:00 EST"
+  "observed": "2026-12-17 18:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -228,65 +228,6 @@
      "Web"
     ],
     "summary": "Get key information at a glance with the new status bar at the bottom of Outlook. View item and unread counts for the current folder, see your reminder count, and quickly adjust your zoom level\u2014all without leaving your inbox. GA date: January CY2027"
-   },
-   {
-    "title": "Microsoft Copilot (Microsoft 365): AI in SharePoint",
-    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583088",
-    "published": "2026-12-15T00:07:57+00:00",
-    "categories": [
-     "In development",
-     "General Availability",
-     "DoD",
-     "SharePoint",
-     "SharePoint Syntex",
-     "Microsoft Copilot (Microsoft 365)",
-     "Web"
-    ],
-    "summary": "AI in SharePoint transforms how teams build solutions, publish content, and organize information using AI. With AI in SharePoint, you start with intent, describe it in natural language, and move directly to working solutions that reflect how your business actually operates. This is a multi\u2011turn, col"
-   },
-   {
-    "title": "Microsoft Teams: Detect third-party applications capturing Teams meeting audio",
-    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582982",
-    "published": "2026-12-15T00:07:57+00:00",
-    "categories": [
-     "In development",
-     "General Availability",
-     "Worldwide (Standard Multi-Tenant)",
-     "GCC",
-     "Microsoft Teams",
-     "Desktop",
-     "Mac"
-    ],
-    "summary": "Teams admins can enable detection of third-party applications capturing Teams meeting audio on participants' devices. This capability helps meeting participants identify potential unauthorized audio capture, improving awareness of meeting privacy risks and helping organizations protect sensitive mee"
-   },
-   {
-    "title": "Microsoft Copilot (Microsoft 365): Choose the AI model and reasoning effort in SharePoint and OneDrive",
-    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582729",
-    "published": "2026-12-15T00:07:57+00:00",
-    "categories": [
-     "In development",
-     "General Availability",
-     "Worldwide (Standard Multi-Tenant)",
-     "OneDrive",
-     "SharePoint",
-     "Microsoft Copilot (Microsoft 365)",
-     "Web"
-    ],
-    "summary": "Users whose organization has enabled Copilot Credits can choose which AI model Copilot in SharePoint and OneDrive uses, and set how much reasoning effort it applies, from Light to Max. Auto remains the default and is included with Microsoft 365 Copilot; choosing a specific model uses Copilot Credits"
-   },
-   {
-    "title": "Microsoft Copilot (Microsoft 365): Create and Update CRM records from Sales Agent",
-    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=579900",
-    "published": "2026-12-15T00:07:57+00:00",
-    "categories": [
-     "In development",
-     "General Availability",
-     "Preview",
-     "Worldwide (Standard Multi-Tenant)",
-     "Microsoft Copilot (Microsoft 365)",
-     "Web"
-    ],
-    "summary": "Sellers can keep CRM up to date while working in Sales Agent. Using natural-language requests, they can create new CRM records, update existing information, and delete records that are no longer needed, without switching away from the conversation to maintain data in a separate application. This hel"
    }
   ]
  },
@@ -304,6 +245,28 @@
     "kev_added": "2026-12-17",
     "kev_due": "2026-12-20",
     "kev_name": "Barracuda Email Security Gateway OS Command Injection Vulnerability"
+   },
+   {
+    "id": "CVE-2026-133146",
+    "score": 9.5,
+    "cvss": "4.0",
+    "published": "2026-12-17T16:18:20.400",
+    "summary": "An improper validation vulnerability exists in default, unhardened self-hosted deployments of PingAM (including standalone PingAM with PingIDM and ForgeOps deployments) when self-service registration journeys are exposed in the top-level realm. Under these conditions, an attacker can register a username that collides with a reserved identity to gain temporary, unintended elevated access.",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
+    "kev_added": "2026-12-17",
+    "kev_due": "2026-12-20",
+    "kev_name": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability"
+   },
+   {
+    "id": "CVE-2026-154269",
+    "score": 5.3,
+    "cvss": "3.1",
+    "published": "2026-12-17T21:18:06.430",
+    "summary": "Incorrect Authorization vulnerability in Drupal Drupal core allows Forceful Browsing. This issue affects Drupal core versions: from 0.0.0 to 10.6.24, from 11.0.0 to 11.4.15, from 11.5.0 to 11.5.1, from 12.0.0 to 12.0.1.",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
+    "kev_added": "2026-12-17",
+    "kev_due": "2026-12-20",
+    "kev_name": "Drupal Core Missing Authorization Vulnerability"
    },
    {
     "id": "CVE-2022-0342",
