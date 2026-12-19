@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T00:10:17+00:00",
+ "generated_at": "2026-12-19T02:08:36+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 51,
+  "aqi": 62,
   "pollutant": "PM2.5",
   "category": "Moderate",
-  "observed": "2026-12-18 18:00 EST"
+  "observed": "2026-12-18 20:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -170,51 +170,6 @@
      "Web"
     ],
     "summary": "Microsoft 365 Copilot can use Microsoft Edge browsing data, including page content, to provide more relevant, personalized responses. For example, users can ask M365 Copilot to find pages they\u2019ve visited in Microsoft Edge, such as an article they read last week or pages they used to troubleshoot an "
-   },
-   {
-    "title": "Microsoft Agent 365: FinOps - Agent value metrics",
-    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583100",
-    "published": "2026-12-16T00:25:33+00:00",
-    "categories": [
-     "In development",
-     "General Availability",
-     "Preview",
-     "Worldwide (Standard Multi-Tenant)",
-     "Microsoft 365 admin center",
-     "Microsoft Copilot (Microsoft 365)",
-     "Microsoft Copilot Studio",
-     "Microsoft Agent 365",
-     "Web"
-    ],
-    "summary": "Admins can view AI value and task completion rate metrics for agents in the Microsoft 365 admin center. The metrics appear in the agent registry and in a new Cost tab in agent details, allowing admins to compare what an agent costs with the work it completes. GA date: April CY2027 Preview date: Febr"
-   },
-   {
-    "title": "SharePoint: Prompt Gallery in Copilot",
-    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583101",
-    "published": "2026-12-16T00:15:09+00:00",
-    "categories": [
-     "In development",
-     "General Availability",
-     "Worldwide (Standard Multi-Tenant)",
-     "SharePoint",
-     "Microsoft Copilot (Microsoft 365)",
-     "Web"
-    ],
-    "summary": "The Prompt Gallery in Copilot in SharePoint offers ready-to-use prompts for common SharePoint tasks. It helps users get started quickly, discover what Copilot can do across sites, pages, lists, and libraries, and customize prompts to fit their needs. Users can open the Prompt Gallery from the Copilo"
-   },
-   {
-    "title": "Microsoft Copilot (Microsoft 365): Learning Agent personalization updates",
-    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=579904",
-    "published": "2026-12-16T00:11:17+00:00",
-    "categories": [
-     "In development",
-     "General Availability",
-     "Preview",
-     "Worldwide (Standard Multi-Tenant)",
-     "Microsoft Copilot (Microsoft 365)",
-     "Web"
-    ],
-    "summary": "Learning Agent now personalizes learning for each user. Based on the memory across Teams, chats, emails, meeting transcripts, it provides a personalized homepage and learning experience in the agent. GA date: December CY2026 Preview date: November CY2026"
    }
   ]
  },
