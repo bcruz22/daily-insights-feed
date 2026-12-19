@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T06:10:02+00:00",
+ "generated_at": "2026-12-19T08:10:14+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 45,
+  "aqi": 37,
   "pollutant": "PM2.5",
   "category": "Good",
-  "observed": "2026-12-19 00:00 EST"
+  "observed": "2026-12-19 02:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -621,6 +621,14 @@
     "published": "2026-12-18T15:18:32.330",
     "summary": "A command injection vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization in a user-directory search function. A successful exploit could allow the attacker to achieve remote code execution, with impact",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155119"
+   },
+   {
+    "id": "CVE-2026-152009",
+    "score": 9.4,
+    "cvss": "4.0",
+    "published": "2026-12-19T06:38:47.637",
+    "summary": "Budibase is an open-source low-code platform. In affected versions before 4.0.0, the datasource plugin loader in packages/server/src/utilities/fileSystem/plugin.ts uses Node.js require() to load a plugin in the main server process after upload. An authenticated builder able to install a datasource plugin can cause its code to run with the server process's privileges, which may be root in the defau",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152009"
    },
    {
     "id": "CVE-2026-149556",
