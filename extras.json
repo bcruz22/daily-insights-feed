@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T20:11:04+00:00",
+ "generated_at": "2026-12-19T22:10:34+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -33,9 +33,9 @@
   },
   "home_assistant": {
    "status": "ok",
-   "version": "2026.12.2",
-   "published": "2026-12-10T20:30:43Z",
-   "url": "https://github.com/home-assistant/core/releases/tag/2026.12.2"
+   "version": "2026.12.3",
+   "published": "2026-12-19T21:13:25Z",
+   "url": "https://github.com/home-assistant/core/releases/tag/2026.12.3"
   },
   "plex": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 27,
+  "aqi": 26,
   "pollutant": "OZONE",
   "category": "Good",
-  "observed": "2026-12-19 14:00 EST"
+  "observed": "2026-12-19 16:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -621,14 +621,6 @@
     "published": "2026-12-19T06:38:47.637",
     "summary": "Budibase is an open-source low-code platform. In affected versions before 4.0.0, the datasource plugin loader in packages/server/src/utilities/fileSystem/plugin.ts uses Node.js require() to load a plugin in the main server process after upload. An authenticated builder able to install a datasource plugin can cause its code to run with the server process's privileges, which may be root in the defau",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152009"
-   },
-   {
-    "id": "CVE-2026-150239",
-    "score": 9.2,
-    "cvss": "4.0",
-    "published": "2026-12-17T20:18:15.223",
-    "summary": "rsyncwrapper versions prior to 4.0.0 contain an OS command injection vulnerability in lib/rsyncwrapper.js. The library always assembles the rsync invocation as a single command string and executes it through a shell, using /bin/sh -c on POSIX systems and cmd.exe /s /c on Windows. Its only sanitizer, escapeSpaces(), escapes space characters only and is applied only to the src, dest, include, exclud",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-150239"
    },
    {
     "id": "CVE-2026-155117",
