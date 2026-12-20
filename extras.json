@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T16:10:15+00:00",
+ "generated_at": "2026-12-20T18:09:36+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 30,
-  "pollutant": "PM2.5",
+  "aqi": 22,
+  "pollutant": "OZONE",
   "category": "Good",
-  "observed": "2026-12-20 10:00 EST"
+  "observed": "2026-12-20 12:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -583,22 +583,6 @@
     "published": "2026-12-19T06:38:47.637",
     "summary": "Budibase is an open-source low-code platform. In affected versions before 4.0.0, the datasource plugin loader in packages/server/src/utilities/fileSystem/plugin.ts uses Node.js require() to load a plugin in the main server process after upload. An authenticated builder able to install a datasource plugin can cause its code to run with the server process's privileges, which may be root in the defau",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152009"
-   },
-   {
-    "id": "CVE-2026-155116",
-    "score": 7.7,
-    "cvss": "3.1",
-    "published": "2026-12-18T16:18:16.250",
-    "summary": "An improper authentication vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker with prior knowledge of specific system information to gain unauthorized access to subscriber voicemail mailboxes due to improper validation of authentication credentials. A successful exploit could allow an attacker to access ",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155116"
-   },
-   {
-    "id": "CVE-2026-96621",
-    "score": 7.5,
-    "cvss": "3.1",
-    "published": "2026-12-18T16:18:42.523",
-    "summary": "Haraka is a Node.js mail server. Prior to version 1.4.2, Haraka's inbound email header parser uses an unanchored regular expression whose worst-case processing time grows quadratically with header length. An unauthenticated sender can cause a worker's event loop to stall while it parses an email, interrupting service for the entire server in a single-worker deployment. Version 1.4.2 is listed as p",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-96621"
    }
   ]
  }
