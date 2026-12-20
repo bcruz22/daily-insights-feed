@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T14:08:36+00:00",
+ "generated_at": "2026-12-20T16:10:15+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -9,21 +9,21 @@
   },
   "pihole_core": {
    "status": "ok",
-   "version": "v6.6",
-   "published": "2026-11-11T19:20:58Z",
-   "url": "https://github.com/pi-hole/pi-hole/releases/tag/v6.6"
+   "version": "v6.7",
+   "published": "2026-12-20T15:51:07Z",
+   "url": "https://github.com/pi-hole/pi-hole/releases/tag/v6.7"
   },
   "pihole_ftl": {
    "status": "ok",
-   "version": "v6.9",
-   "published": "2026-11-11T18:50:30Z",
-   "url": "https://github.com/pi-hole/FTL/releases/tag/v6.9"
+   "version": "v6.9.1",
+   "published": "2026-12-20T15:18:09Z",
+   "url": "https://github.com/pi-hole/FTL/releases/tag/v6.9.1"
   },
   "pihole_web": {
    "status": "ok",
-   "version": "v6.6.1",
-   "published": "2026-10-17T11:28:14Z",
-   "url": "https://github.com/pi-hole/web/releases/tag/v6.6.1"
+   "version": "v6.6.2",
+   "published": "2026-12-20T15:51:09Z",
+   "url": "https://github.com/pi-hole/web/releases/tag/v6.6.2"
   },
   "dnscrypt_proxy": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 21,
+  "aqi": 30,
   "pollutant": "PM2.5",
   "category": "Good",
-  "observed": "2026-12-20 08:00 EST"
+  "observed": "2026-12-20 10:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -577,47 +577,12 @@
   "window_hours": 48,
   "cves": [
    {
-    "id": "CVE-2026-155120",
-    "score": 10.0,
-    "cvss": "3.1",
-    "published": "2026-12-18T15:18:32.517",
-    "summary": "A command injection vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the integrity and availability ",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155120"
-   },
-   {
-    "id": "CVE-2026-155121",
-    "score": 10.0,
-    "cvss": "3.1",
-    "published": "2026-12-18T15:18:32.687",
-    "summary": "A command injection vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization in user and mailbox management functions. A successful exploit could allow the attacker to achieve remote code execution, with i",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155121"
-   },
-   {
-    "id": "CVE-2026-155119",
-    "score": 9.8,
-    "cvss": "3.1",
-    "published": "2026-12-18T15:18:32.330",
-    "summary": "A command injection vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization in a user-directory search function. A successful exploit could allow the attacker to achieve remote code execution, with impact",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155119"
-   },
-   {
     "id": "CVE-2026-152009",
     "score": 9.4,
     "cvss": "4.0",
     "published": "2026-12-19T06:38:47.637",
     "summary": "Budibase is an open-source low-code platform. In affected versions before 4.0.0, the datasource plugin loader in packages/server/src/utilities/fileSystem/plugin.ts uses Node.js require() to load a plugin in the main server process after upload. An authenticated builder able to install a datasource plugin can cause its code to run with the server process's privileges, which may be root in the defau",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152009"
-   },
-   {
-    "id": "CVE-2026-155117",
-    "score": 7.8,
-    "cvss": "3.1",
-    "published": "2026-12-18T15:18:32.153",
-    "summary": "A vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with local access to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files. A successful exploit could allow the attacker to access sensitive information, modify system configuration and",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117",
-    "kev_added": "2026-12-18",
-    "kev_due": "2026-12-21",
-    "kev_name": "Mitel MiCollab Untrusted Search Path Vulnerability"
    },
    {
     "id": "CVE-2026-155116",
