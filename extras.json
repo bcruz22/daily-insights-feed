@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T00:10:14+00:00",
+ "generated_at": "2026-12-20T02:11:14+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -54,7 +54,7 @@
   "aqi": 25,
   "pollutant": "OZONE",
   "category": "Good",
-  "observed": "2026-12-19 18:00 EST"
+  "observed": "2026-12-19 20:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -156,20 +156,6 @@
      "Web"
     ],
     "summary": "Copilot in Edge will support separate conversations across browser tabs, so users can keep multiple conversations open at the same time. When users switch tabs, Edge displays the conversation associated with that tab. Tabs opened from an existing tab or a Copilot conversation retain that conversatio"
-   },
-   {
-    "title": "Microsoft Edge: Personalize Microsoft 365 Copilot responses with Edge browsing data",
-    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583238",
-    "published": "2026-12-17T00:15:34+00:00",
-    "categories": [
-     "In development",
-     "General Availability",
-     "Worldwide (Standard Multi-Tenant)",
-     "Microsoft Edge",
-     "Microsoft Copilot (Microsoft 365)",
-     "Web"
-    ],
-    "summary": "Microsoft 365 Copilot can use Microsoft Edge browsing data, including page content, to provide more relevant, personalized responses. For example, users can ask M365 Copilot to find pages they\u2019ve visited in Microsoft Edge, such as an article they read last week or pages they used to troubleshoot an "
    }
   ]
  },
