@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T06:08:51+00:00",
+ "generated_at": "2026-12-21T08:10:37+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 63,
+  "aqi": 66,
   "pollutant": "PM2.5",
   "category": "Moderate",
-  "observed": "2026-12-21 00:00 EST"
+  "observed": "2026-12-21 02:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -576,14 +576,6 @@
   "status": "ok",
   "window_hours": 48,
   "cves": [
-   {
-    "id": "CVE-2026-152009",
-    "score": 9.4,
-    "cvss": "4.0",
-    "published": "2026-12-19T06:38:47.637",
-    "summary": "Budibase is an open-source low-code platform. In affected versions before 4.0.0, the datasource plugin loader in packages/server/src/utilities/fileSystem/plugin.ts uses Node.js require() to load a plugin in the main server process after upload. An authenticated builder able to install a datasource plugin can cause its code to run with the server process's privileges, which may be root in the defau",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152009"
-   },
    {
     "id": "CVE-2026-156006",
     "score": 8.7,
