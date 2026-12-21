@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T14:08:33+00:00",
+ "generated_at": "2026-12-21T16:12:04+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 58,
+  "aqi": 54,
   "pollutant": "PM2.5",
   "category": "Moderate",
-  "observed": "2026-12-21 08:00 EST"
+  "observed": "2026-12-21 10:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -79,6 +79,11 @@
  "igel_isn": {
   "status": "ok",
   "notices": [
+   {
+    "isn": "2026-54",
+    "title": "ISN 2026-54: \u201cDirty Wrap\u201d IGEL OS Vulnerability",
+    "link": "https://kb.igel.com/en/security-safety/current/isn-2026-54-dirty-wrap-igel-os-vulnerability"
+   },
    {
     "isn": "2026-53",
     "title": "ISN 2026-53: USB2Shell IGEL OS Vulnerability",
@@ -113,11 +118,6 @@
     "isn": "2026-47",
     "title": "ISN 2026-47: Firefox ESR Vulnerabilities",
     "link": "https://kb.igel.com/en/security-safety/current/isn-2026-47-firefox-esr-vulnerabilities"
-   },
-   {
-    "isn": "2026-46",
-    "title": "ISN 2026-46: Critical Linux Kernel Issue in IGEL OS",
-    "link": "https://kb.igel.com/en/security-safety/current/isn-2026-46-critical-linux-kernel-issue-in-igel-os"
    }
   ]
  },
@@ -599,6 +599,14 @@
     "published": "2026-12-20T21:16:52.090",
     "summary": "Parse Server from 9.12.0-alpha.9 before 9.12.0-alpha.10 contains an inefficient algorithmic complexity flaw in query condition processing, which records every searched object and array and becomes very slow when conditions contain a very large number of nested objects or arrays. Unauthenticated attackers can send a multi-megabyte REST API query below the default request size limit to block the Nod",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156059"
+   },
+   {
+    "id": "CVE-2026-135064",
+    "score": 7.2,
+    "cvss": "3.1",
+    "published": "2026-12-21T15:35:53.507",
+    "summary": "Improper isolation or compartmentalization, Improper neutralization of special elements used in an expression language statement ('expression language injection') vulnerability in Apache Syncope. Flowable-based workflow module did not restrict the Unified Expression Language (UEL) expressions embedded in BPMN 2.0 process definitions. An administrator with adequate entitlements could place arbitrar",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135064"
    }
   ]
  }
