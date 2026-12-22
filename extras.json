@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T04:09:35+00:00",
+ "generated_at": "2026-12-22T06:11:34+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 31,
+  "aqi": 30,
   "pollutant": "OZONE",
   "category": "Good",
-  "observed": "2026-12-21 22:00 EST"
+  "observed": "2026-12-22 00:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -530,28 +530,6 @@
     "kev_added": "2026-12-16",
     "kev_due": "2026-12-19",
     "kev_name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability"
-   },
-   {
-    "id": "CVE-2026-123903",
-    "score": 9.8,
-    "cvss": "3.1",
-    "published": "2026-11-26T11:17:00.283",
-    "summary": "VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service. Broadcom has evaluated the severity of this issue to be in the Critical severity range with a maximum CVSSv3 base score of 9.8. Affected versions: VMware vCenter Server 9.1.x.x: fixed in 9.1.2 VMware vCenter Server 9.0.x.x: fixed in 9.0.2.0300 VMware vCenter Server 8.0: fixed in 8.0 U3m VMware Cloud Fou",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
-    "kev_added": "2026-12-15",
-    "kev_due": "2026-12-18",
-    "kev_name": "Broadcom VMware vCenter Server Improper Authentication Vulnerability"
-   },
-   {
-    "id": "CVE-2026-142119",
-    "score": 9.8,
-    "cvss": "3.1",
-    "published": "2026-12-07T09:18:45.063",
-    "summary": "ONLYOFFICE Workspace versions 12.8 and earlier running on Mono do not validate the integrity of ViewState data on the affected authentication page. An unauthenticated remote attacker can exploit this weakness to execute arbitrary commands with the privileges of the ONLYOFFICE service account.",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
-    "kev_added": "2026-12-15",
-    "kev_due": "2026-12-18",
-    "kev_name": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability"
    }
   ]
  },
