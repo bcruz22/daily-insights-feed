@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T20:09:47+00:00",
+ "generated_at": "2026-12-22T22:12:41+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 29,
+  "aqi": 28,
   "pollutant": "OZONE",
   "category": "Good",
-  "observed": "2026-12-22 14:00 EST"
+  "observed": "2026-12-22 16:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -614,30 +614,6 @@
     "published": "2026-12-22T11:18:28.120",
     "summary": "find-process 1.0.1 before 1.4.5 contains an OS command injection vulnerability in lib/find_process.js that allows attackers to execute shell commands through an unvalidated pid value. Attackers controlling the pid passed to find('pid', value) can inject shell metacharacters like semicolons, backticks or $() into the ps command to run commands with Node.js process privileges.",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2021-48010"
-   },
-   {
-    "id": "CVE-2026-156006",
-    "score": 8.7,
-    "cvss": "4.0",
-    "published": "2026-12-20T21:16:32.793",
-    "summary": "openGraphScraper through 6.14.1 contains an allocation of resources without limits vulnerability in requestAndResultsFormatter() in lib/request.ts that buffers entire fetched response bodies without size checks. Attackers controlling a URL passed to ogs() can serve a response of hundreds of megabytes, exhausting Node.js process memory and crashing the application.",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156006"
-   },
-   {
-    "id": "CVE-2026-156024",
-    "score": 8.7,
-    "cvss": "4.0",
-    "published": "2026-12-20T21:16:36.463",
-    "summary": "svgpath before 2.7.3 contains a regular expression denial of service vulnerability in the CMD_SPLIT_RE pattern of lib/transform_parse.js, reached through SvgPath.prototype.transform(). Attackers can supply a transform string with a command name and long whitespace run lacking a closing parenthesis to block the Node.js event loop for seconds.",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156024"
-   },
-   {
-    "id": "CVE-2026-156059",
-    "score": 8.7,
-    "cvss": "4.0",
-    "published": "2026-12-20T21:16:52.090",
-    "summary": "Parse Server from 9.12.0-alpha.9 before 9.12.0-alpha.10 contains an inefficient algorithmic complexity flaw in query condition processing, which records every searched object and array and becomes very slow when conditions contain a very large number of nested objects or arrays. Unauthenticated attackers can send a multi-megabyte REST API query below the default request size limit to block the Nod",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156059"
    },
    {
     "id": "CVE-2026-156956",
