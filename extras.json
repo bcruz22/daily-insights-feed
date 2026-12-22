@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T16:11:47+00:00",
+ "generated_at": "2026-12-22T20:09:47+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 24,
+  "aqi": 29,
   "pollutant": "OZONE",
   "category": "Good",
-  "observed": "2026-12-22 10:00 EST"
+  "observed": "2026-12-22 14:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -146,6 +146,28 @@
   "status": "ok",
   "window_days": 7,
   "cves": [
+   {
+    "id": "CVE-2026-138442",
+    "score": 9.3,
+    "cvss": "4.0",
+    "published": "2026-12-17T20:18:10.357",
+    "summary": "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. ServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. ServiceNow detected limited exploi",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
+    "kev_added": "2026-12-22",
+    "kev_due": "2026-12-25",
+    "kev_name": "ServiceNow AI Platform Unsafe Reflection Vulnerability"
+   },
+   {
+    "id": "CVE-2026-145459",
+    "score": 7.0,
+    "cvss": "3.1",
+    "published": "2026-12-21T21:18:02.827",
+    "summary": "The issue was addressed by restricting folders where SQLite databases are processed during backup. This issue is fixed in iOS 27.3.1 and iPadOS 27.3.1. Processing a maliciously crafted SQLite database may lead to arbitrary code execution. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS ",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
+    "kev_added": "2026-12-22",
+    "kev_due": "2026-12-25",
+    "kev_name": "Apple iOS and iPadOS SQL Injection Vulnerability"
+   },
    {
     "id": "CVE-2026-152070",
     "score": 8.8,
@@ -656,6 +678,14 @@
     "published": "2026-12-22T14:20:24.873",
     "summary": "Proxmox VE spiceterm before 3.4.3 contains an out-of-bounds write vulnerability in its CSI escape sequence parser that allows guest or console users to corrupt heap memory via unbounded parameters. Attackers can print crafted DCH or ICH escape sequences to a VM or container console to read and write heap memory of the root-owned spiceterm process, crashing or corrupting it.",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-157311"
+   },
+   {
+    "id": "CVE-2026-157213",
+    "score": 8.1,
+    "cvss": "3.1",
+    "published": "2026-12-22T16:23:38.637",
+    "summary": "Impact: @fastify/jwt lets the verification key be a function that accepts a Node style callback or returns a promise, which is the usual setup for JWKS or kid lookups. When such a key is combined with the callback form of fastify.jwt.verify(token, [options,] callback), the plugin does not wait for the verification to complete: the callback is invoked with err set to null and a pending Promise as t",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-157213"
    },
    {
     "id": "CVE-2026-135064",
