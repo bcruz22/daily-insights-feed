@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T22:12:41+00:00",
+ "generated_at": "2026-12-22T00:11:34+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -54,7 +54,7 @@
   "aqi": 32,
   "pollutant": "OZONE",
   "category": "Good",
-  "observed": "2026-12-21 16:00 EST"
+  "observed": "2026-12-21 18:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -124,40 +124,7 @@
  "m365_roadmap": {
   "status": "ok",
   "window_hours": 72,
-  "items": [
-   {
-    "title": "SharePoint: Target news notifications to a specific audience",
-    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583626",
-    "published": "2026-12-18T23:15:16+00:00",
-    "categories": [
-     "In development",
-     "General Availability",
-     "Worldwide (Standard Multi-Tenant)",
-     "GCC",
-     "GCC High",
-     "DoD",
-     "SharePoint",
-     "Microsoft Viva",
-     "Desktop",
-     "Web"
-    ],
-    "summary": "Authors of news posts in organizational news sites, including home sites, can choose to notify only the intended audience of a news post instead of using SharePoint's automatic notifications. This gives corporate communicators a predictable way to reach the colleagues a post is meant for, and reader"
-   },
-   {
-    "title": "Microsoft Edge: Separate Copilot conversations across browser tabs",
-    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583361",
-    "published": "2026-12-18T23:15:16+00:00",
-    "categories": [
-     "In development",
-     "General Availability",
-     "Worldwide (Standard Multi-Tenant)",
-     "Microsoft Edge",
-     "Microsoft Copilot (Microsoft 365)",
-     "Web"
-    ],
-    "summary": "Copilot in Edge will support separate conversations across browser tabs, so users can keep multiple conversations open at the same time. When users switch tabs, Edge displays the conversation associated with that tab. Tabs opened from an existing tab or a Copilot conversation retain that conversatio"
-   }
-  ]
+  "items": []
  },
  "kev": {
   "status": "ok",
@@ -599,6 +566,14 @@
     "published": "2026-12-20T21:16:52.090",
     "summary": "Parse Server from 9.12.0-alpha.9 before 9.12.0-alpha.10 contains an inefficient algorithmic complexity flaw in query condition processing, which records every searched object and array and becomes very slow when conditions contain a very large number of nested objects or arrays. Unauthenticated attackers can send a multi-megabyte REST API query below the default request size limit to block the Nod",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156059"
+   },
+   {
+    "id": "CVE-2026-156956",
+    "score": 8.7,
+    "cvss": "4.0",
+    "published": "2026-12-21T23:19:09.707",
+    "summary": "Bowser 2.8.0 before 2.15.0 contains an inefficient regular expression complexity vulnerability in the Firefox on iPad rules of src/parser-os.js and src/parser-platforms.js. Unauthenticated attackers can send a User-Agent with Macintosh followed by many FxiOS tokens to Bowser.getParser() or Bowser.parse(), blocking the Node.js event loop for seconds.",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156956"
    },
    {
     "id": "CVE-2026-135064",
