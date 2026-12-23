@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T18:11:01+00:00",
+ "generated_at": "2026-12-23T20:08:23+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 42,
+  "aqi": 39,
   "pollutant": "PM2.5",
   "category": "Good",
-  "observed": "2026-12-23 12:00 EST"
+  "observed": "2026-12-23 14:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -200,6 +200,50 @@
   "status": "ok",
   "window_days": 7,
   "cves": [
+   {
+    "id": "CVE-2026-125615",
+    "score": 9.3,
+    "cvss": "4.0",
+    "published": "2026-12-01T08:17:13.447",
+    "summary": "Movable Type and PowerCMS contain an OS command injection vulnerability. If a remote unauthenticated attacker sends a specially crafted request to mt-wizard.cgi, an arbitrary OS command may be executed.",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
+    "kev_added": "2026-12-23",
+    "kev_due": "2026-12-26",
+    "kev_name": "Six Apart Movable Type OS Command Injection Vulnerability"
+   },
+   {
+    "id": "CVE-2026-156441",
+    "score": 9.1,
+    "cvss": "3.1",
+    "published": "2026-12-21T15:38:26.247",
+    "summary": "Quantum CatDV Server before 10.8.1 does not properly restrict creation of user accounts. A remote attacker can create an account (e.g., an administrator user account) and use it to obtain authenticated access to the application, as exploited in the wild in December 2026. This product was formerly named Square Box (aka Squarebox) CatDV.",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
+    "kev_added": "2026-12-23",
+    "kev_due": "2026-12-26",
+    "kev_name": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability"
+   },
+   {
+    "id": "CVE-2026-156442",
+    "score": 7.7,
+    "cvss": "3.1",
+    "published": "2026-12-21T15:38:27.427",
+    "summary": "Quantum CatDV Server before 10.8.1 allows authenticated users to degrade confidentiality and integrity via the network, as exploited in the wild in December 2026. This product was formerly named Square Box (aka Squarebox) CatDV.",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
+    "kev_added": "2026-12-23",
+    "kev_due": "2026-12-26",
+    "kev_name": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability"
+   },
+   {
+    "id": "CVE-2026-144980",
+    "score": 8.7,
+    "cvss": "4.0",
+    "published": "2026-12-23T06:18:08.963",
+    "summary": "Movable Type contains an observable discrepancy vulnerability, which may allow a remote unauthenticated attacker to obtain sensitive information.",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
+    "kev_added": "2026-12-23",
+    "kev_due": "2026-12-26",
+    "kev_name": "Six Apart Movable Type Observable Discrepancy Vulnerability"
+   },
    {
     "id": "CVE-2026-138442",
     "score": 9.3,
@@ -506,38 +550,6 @@
     "published": "2026-12-22T16:23:38.637",
     "summary": "Impact: @fastify/jwt lets the verification key be a function that accepts a Node style callback or returns a promise, which is the usual setup for JWKS or kid lookups. When such a key is combined with the callback form of fastify.jwt.verify(token, [options,] callback), the plugin does not wait for the verification to complete: the callback is invoked with err set to null and a pending Promise as t",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-157213"
-   },
-   {
-    "id": "CVE-2026-156816",
-    "score": 7.2,
-    "cvss": "3.1",
-    "published": "2026-12-21T19:19:04.070",
-    "summary": "A malicious actor with access to the network and high privileges could exploit a Command Injection vulnerability found in UniFi Mobile Routers to escalate privileges on the device.",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156816"
-   },
-   {
-    "id": "CVE-2026-156817",
-    "score": 7.2,
-    "cvss": "3.1",
-    "published": "2026-12-21T19:19:04.433",
-    "summary": "A malicious actor with access to the network and high privileges could exploit a Command Injection vulnerability found in UniFi Mobile Routers to escalate privileges on the device.",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156817"
-   },
-   {
-    "id": "CVE-2026-156818",
-    "score": 7.2,
-    "cvss": "3.1",
-    "published": "2026-12-21T19:19:04.627",
-    "summary": "A malicious actor with access to the network and high privileges could exploit a Command Injection vulnerability found in UniFi Mobile Routers to escalate privileges on the device.",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156818"
-   },
-   {
-    "id": "CVE-2026-156819",
-    "score": 7.2,
-    "cvss": "3.1",
-    "published": "2026-12-21T19:19:04.897",
-    "summary": "A malicious actor with access to the network and high privileges could exploit a Command Injection vulnerability found in UniFi Mobile Routers to escalate privileges on the device.",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156819"
    },
    {
     "id": "CVE-2026-158285",
