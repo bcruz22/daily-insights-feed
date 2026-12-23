@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T14:11:29+00:00",
+ "generated_at": "2026-12-23T16:09:30+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 44,
+  "aqi": 41,
   "pollutant": "PM2.5",
   "category": "Good",
-  "observed": "2026-12-23 08:00 EST"
+  "observed": "2026-12-23 10:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -468,6 +468,14 @@
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-158338"
    },
    {
+    "id": "CVE-2026-158807",
+    "score": 8.7,
+    "cvss": "4.0",
+    "published": "2026-12-23T15:18:48.550",
+    "summary": "Outline before 1.14.0 contains an inefficient algorithmic complexity vulnerability in the Postgres search provider that removes URLs with repeated String.replace calls before truncating queries. Unauthenticated attackers holding a public share link can send documents.search queries containing many URLs to block the Node.js event loop and stall the server for all users.",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-158807"
+   },
+   {
     "id": "CVE-2026-157310",
     "score": 8.5,
     "cvss": "4.0",
@@ -490,14 +498,6 @@
     "published": "2026-12-22T16:23:38.637",
     "summary": "Impact: @fastify/jwt lets the verification key be a function that accepts a Node style callback or returns a promise, which is the usual setup for JWKS or kid lookups. When such a key is combined with the callback form of fastify.jwt.verify(token, [options,] callback), the plugin does not wait for the verification to complete: the callback is invoked with err set to null and a pending Promise as t",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-157213"
-   },
-   {
-    "id": "CVE-2026-135064",
-    "score": 7.2,
-    "cvss": "3.1",
-    "published": "2026-12-21T15:35:53.507",
-    "summary": "Improper isolation or compartmentalization, Improper neutralization of special elements used in an expression language statement ('expression language injection') vulnerability in Apache Syncope. Flowable-based workflow module did not restrict the Unified Expression Language (UEL) expressions embedded in BPMN 2.0 process definitions. An administrator with adequate entitlements could place arbitrar",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135064"
    },
    {
     "id": "CVE-2026-156816",
