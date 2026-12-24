@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T00:08:36+00:00",
+ "generated_at": "2026-12-24T02:10:16+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -50,11 +50,8 @@
   "alert": "0"
  },
  "aqi": {
-  "status": "ok",
-  "aqi": 41,
-  "pollutant": "PM2.5",
-  "category": "Good",
-  "observed": "2026-12-23 18:00 EST"
+  "status": "error",
+  "error": "TimeoutError"
  },
  "nodejs": {
   "status": "ok",
@@ -77,8 +74,49 @@
   ]
  },
  "igel_isn": {
-  "status": "error",
-  "error": "URLError"
+  "status": "ok",
+  "notices": [
+   {
+    "isn": "2026-54",
+    "title": "ISN 2026-54: \u201cDirty Wrap\u201d IGEL OS Vulnerability",
+    "link": "https://kb.igel.com/en/security-safety/current/isn-2026-54-dirty-wrap-igel-os-vulnerability"
+   },
+   {
+    "isn": "2026-53",
+    "title": "ISN 2026-53: USB2Shell IGEL OS Vulnerability",
+    "link": "https://kb.igel.com/en/security-safety/current/isn-2026-53-usb2shell-igel-os-vulnerability"
+   },
+   {
+    "isn": "2026-52",
+    "title": "ISN 2026-52: Critical Webkit Vulnerability",
+    "link": "https://kb.igel.com/en/security-safety/current/isn-2026-52-critical-webkit-vulnerability"
+   },
+   {
+    "isn": "2026-51",
+    "title": "ISN 2026-51: Java4Shell",
+    "link": "https://kb.igel.com/en/security-safety/current/isn-2026-51-java4shell"
+   },
+   {
+    "isn": "2026-50",
+    "title": "ISN 2026-50: ZipSlip Vulnerability in UMS",
+    "link": "https://kb.igel.com/en/security-safety/current/isn-2026-50-zipslip-vulnerability-in-ums"
+   },
+   {
+    "isn": "2026-49",
+    "title": "ISN 2026-49: \u201cNoisyTCP\u201d Kernel Issue in IGEL OS",
+    "link": "https://kb.igel.com/en/security-safety/current/isn-2026-49-noisytcp-kernel-issue-in-igel-os"
+   },
+   {
+    "isn": "2026-48",
+    "title": "ISN 2026-48: Chromium Vulnerabilities",
+    "link": "https://kb.igel.com/en/security-safety/current/isn-2026-48-chromium-vulnerabilities"
+   },
+   {
+    "isn": "2026-47",
+    "title": "ISN 2026-47: Firefox ESR Vulnerabilities",
+    "link": "https://kb.igel.com/en/security-safety/current/isn-2026-47-firefox-esr-vulnerabilities"
+   }
+  ]
  },
  "m365_roadmap": {
   "status": "ok",
@@ -477,6 +515,14 @@
     "published": "2026-12-23T15:18:48.550",
     "summary": "Outline before 1.14.0 contains an inefficient algorithmic complexity vulnerability in the Postgres search provider that removes URLs with repeated String.replace calls before truncating queries. Unauthenticated attackers holding a public share link can send documents.search queries containing many URLs to block the Node.js event loop and stall the server for all users.",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-158807"
+   },
+   {
+    "id": "CVE-2026-159169",
+    "score": 8.7,
+    "cvss": "4.0",
+    "published": "2026-12-24T00:19:24.310",
+    "summary": "Directus before 12.8.0 contains a denial of service vulnerability in convertWildcards() that allows attackers with collection read access to exhaust memory by supplying a wildcard alias key. Attackers can send a single request combining fields=* with alias[*] to repeatedly re-insert wildcards, exhausting the Node.js heap and crashing the API.",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159169"
    },
    {
     "id": "CVE-2026-157310",
