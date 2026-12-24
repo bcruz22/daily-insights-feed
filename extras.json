@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T09:43:38+00:00",
+ "generated_at": "2026-12-24T12:12:37+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 39,
-  "pollutant": "PM2.5",
+  "aqi": 37,
+  "pollutant": "OZONE",
   "category": "Good",
-  "observed": "2026-12-24 04:00 EST"
+  "observed": "2026-12-24 06:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -405,62 +405,6 @@
     "published": "2026-12-22T23:18:32.437",
     "summary": "Proxmox VE libpve-network-api-perl before 1.6.16 contains an OS command injection vulnerability that allows SDN administrators to execute root commands by abusing inconsistent subnet identifier parsing. Attackers holding the PVESDNAdmin role can create a subnet with shell metacharacters interpolated into ifupdown2 route or SNAT lines, executing commands as root on every cluster node.",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-158251"
-   },
-   {
-    "id": "CVE-2017-20293",
-    "score": 9.3,
-    "cvss": "4.0",
-    "published": "2026-12-22T11:18:21.043",
-    "summary": "localeval before 15.3.0 contains a sandbox escape vulnerability in localeval() and the child.js message handler that allows attackers supplying evaluated code to break out of vm.runInNewContext(). Attackers can reach the host Function constructor through this.constructor.constructor, obtain the process object, and load child_process to execute operating system commands with Node.js process privile",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2017-20293"
-   },
-   {
-    "id": "CVE-2019-25787",
-    "score": 9.3,
-    "cvss": "4.0",
-    "published": "2026-12-22T11:18:24.487",
-    "summary": "require-node 1.1.5 before 1.3.4 and 2.0.0 before 2.0.4 contains a path traversal vulnerability in getModuleInstance() in index.js that allows unauthenticated attackers to load arbitrary modules. Attackers can send ../ sequences in the POST body module name to invoke exported functions with controlled arguments, executing commands as the Node.js process.",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2019-25787"
-   },
-   {
-    "id": "CVE-2019-25789",
-    "score": 9.3,
-    "cvss": "4.0",
-    "published": "2026-12-22T11:18:25.317",
-    "summary": "node-wifi before 2.0.12 contains an OS command injection vulnerability that allows attackers to execute operating system commands by supplying crafted ssid or password values to connect() or deleteConnection(). Attackers can close the quoted argument in nmcli, networksetup or netsh command strings run via child_process.exec() and append shell metacharacters to execute commands with Node.js process",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2019-25789"
-   },
-   {
-    "id": "CVE-2020-37292",
-    "score": 9.3,
-    "cvss": "4.0",
-    "published": "2026-12-22T11:18:27.370",
-    "summary": "git-tags-remote before 1.0.4 contains an OS command injection vulnerability in the lsRemoteTags() helper that allows attackers to execute commands by supplying a crafted repository argument to get() or latest(). Attackers can include shell metacharacters such as semicolons, backticks, or $() in the repository string passed to child_process.exec() to run operating system commands with Node.js proce",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2020-37292"
-   },
-   {
-    "id": "CVE-2020-37293",
-    "score": 9.3,
-    "cvss": "4.0",
-    "published": "2026-12-22T11:18:27.770",
-    "summary": "Keymetrics vizion before 2.1.0 contains an OS command injection vulnerability in git.revert() that concatenates the revertTo() revision value into a git reset command. Attackers controlling the revision argument can inject shell metacharacters like semicolons, backticks, or $() to execute operating system commands with Node.js process privileges.",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2020-37293"
-   },
-   {
-    "id": "CVE-2021-48010",
-    "score": 9.3,
-    "cvss": "4.0",
-    "published": "2026-12-22T11:18:28.120",
-    "summary": "find-process 1.0.1 before 1.4.5 contains an OS command injection vulnerability in lib/find_process.js that allows attackers to execute shell commands through an unvalidated pid value. Attackers controlling the pid passed to find('pid', value) can inject shell metacharacters like semicolons, backticks or $() into the ps command to run commands with Node.js process privileges.",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2021-48010"
-   },
-   {
-    "id": "CVE-2018-25446",
-    "score": 8.7,
-    "cvss": "4.0",
-    "published": "2026-12-22T11:18:24.147",
-    "summary": "Servedir before 1.0.1 contains a path traversal vulnerability in lib/servedir.js that allows unauthenticated remote attackers to read files outside the served root directory. Attackers can send requests with plain or URL-encoded dot-dot-slash sequences, which are decoded and joined without validation, to read any file readable by the Node.js process.",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2018-25446"
    },
    {
     "id": "CVE-2026-157314",
