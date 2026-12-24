@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T22:10:32+00:00",
+ "generated_at": "2026-12-24T00:08:36+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 39,
+  "aqi": 41,
   "pollutant": "PM2.5",
   "category": "Good",
-  "observed": "2026-12-23 16:00 EST"
+  "observed": "2026-12-23 18:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -77,49 +77,8 @@
   ]
  },
  "igel_isn": {
-  "status": "ok",
-  "notices": [
-   {
-    "isn": "2026-54",
-    "title": "ISN 2026-54: \u201cDirty Wrap\u201d IGEL OS Vulnerability",
-    "link": "https://kb.igel.com/en/security-safety/current/isn-2026-54-dirty-wrap-igel-os-vulnerability"
-   },
-   {
-    "isn": "2026-53",
-    "title": "ISN 2026-53: USB2Shell IGEL OS Vulnerability",
-    "link": "https://kb.igel.com/en/security-safety/current/isn-2026-53-usb2shell-igel-os-vulnerability"
-   },
-   {
-    "isn": "2026-52",
-    "title": "ISN 2026-52: Critical Webkit Vulnerability",
-    "link": "https://kb.igel.com/en/security-safety/current/isn-2026-52-critical-webkit-vulnerability"
-   },
-   {
-    "isn": "2026-51",
-    "title": "ISN 2026-51: Java4Shell",
-    "link": "https://kb.igel.com/en/security-safety/current/isn-2026-51-java4shell"
-   },
-   {
-    "isn": "2026-50",
-    "title": "ISN 2026-50: ZipSlip Vulnerability in UMS",
-    "link": "https://kb.igel.com/en/security-safety/current/isn-2026-50-zipslip-vulnerability-in-ums"
-   },
-   {
-    "isn": "2026-49",
-    "title": "ISN 2026-49: \u201cNoisyTCP\u201d Kernel Issue in IGEL OS",
-    "link": "https://kb.igel.com/en/security-safety/current/isn-2026-49-noisytcp-kernel-issue-in-igel-os"
-   },
-   {
-    "isn": "2026-48",
-    "title": "ISN 2026-48: Chromium Vulnerabilities",
-    "link": "https://kb.igel.com/en/security-safety/current/isn-2026-48-chromium-vulnerabilities"
-   },
-   {
-    "isn": "2026-47",
-    "title": "ISN 2026-47: Firefox ESR Vulnerabilities",
-    "link": "https://kb.igel.com/en/security-safety/current/isn-2026-47-firefox-esr-vulnerabilities"
-   }
-  ]
+  "status": "error",
+  "error": "URLError"
  },
  "m365_roadmap": {
   "status": "ok",
@@ -486,14 +445,6 @@
     "published": "2026-12-22T11:18:28.120",
     "summary": "find-process 1.0.1 before 1.4.5 contains an OS command injection vulnerability in lib/find_process.js that allows attackers to execute shell commands through an unvalidated pid value. Attackers controlling the pid passed to find('pid', value) can inject shell metacharacters like semicolons, backticks or $() into the ps command to run commands with Node.js process privileges.",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2021-48010"
-   },
-   {
-    "id": "CVE-2026-156956",
-    "score": 8.7,
-    "cvss": "4.0",
-    "published": "2026-12-21T23:19:09.707",
-    "summary": "Bowser 2.8.0 before 2.15.0 contains an inefficient regular expression complexity vulnerability in the Firefox on iPad rules of src/parser-os.js and src/parser-platforms.js. Unauthenticated attackers can send a User-Agent with Macintosh followed by many FxiOS tokens to Bowser.getParser() or Bowser.parse(), blocking the Node.js event loop for seconds.",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156956"
    },
    {
     "id": "CVE-2018-25446",
