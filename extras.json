@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T14:09:32+00:00",
+ "generated_at": "2026-12-25T16:09:36+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 24,
+  "aqi": 25,
   "pollutant": "OZONE",
   "category": "Good",
-  "observed": "2026-12-25 08:00 EST"
+  "observed": "2026-12-25 10:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -272,14 +272,6 @@
     "published": "2026-12-24T14:19:32.363",
     "summary": "node-git-lib through 1.6.0 contains an OS command injection vulnerability in the add() function in git.js that concatenates the files argument into a git add command. Attackers who control the value passed to add() can inject shell metacharacters such as semicolons to execute operating system commands with Node.js process privileges.",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2020-37295"
-   },
-   {
-    "id": "CVE-2026-158807",
-    "score": 8.7,
-    "cvss": "4.0",
-    "published": "2026-12-23T15:18:48.550",
-    "summary": "Outline before 1.14.0 contains an inefficient algorithmic complexity vulnerability in the Postgres search provider that removes URLs with repeated String.replace calls before truncating queries. Unauthenticated attackers holding a public share link can send documents.search queries containing many URLs to block the Node.js event loop and stall the server for all users.",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-158807"
    },
    {
     "id": "CVE-2026-159169",
