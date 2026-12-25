@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T16:09:36+00:00",
+ "generated_at": "2026-12-25T18:08:35+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 25,
+  "aqi": 24,
   "pollutant": "OZONE",
   "category": "Good",
-  "observed": "2026-12-25 10:00 EST"
+  "observed": "2026-12-25 12:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -257,14 +257,6 @@
   "status": "ok",
   "window_hours": 48,
   "cves": [
-   {
-    "id": "CVE-2026-158912",
-    "score": 10.0,
-    "cvss": "3.1",
-    "published": "2026-12-23T16:19:50.097",
-    "summary": "A command injection vulnerability, MTLVULN-1631, has been identified in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab which, if successfully exploited, could allow an unauthenticated attacker to conduct a command injection attack due to insufficient parameter sanitization. A successful exploit of this vulnerability could allow an attacker to execute arbitrary commands within the ",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-158912"
-   },
    {
     "id": "CVE-2020-37295",
     "score": 9.3,
