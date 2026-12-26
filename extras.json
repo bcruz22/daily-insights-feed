@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T22:12:38+00:00",
+ "generated_at": "2026-12-26T00:11:24+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 27,
+  "aqi": 29,
   "pollutant": "OZONE",
   "category": "Good",
-  "observed": "2026-12-25 16:00 EST"
+  "observed": "2026-12-25 18:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -165,19 +165,6 @@
      "Web"
     ],
     "summary": "Microsoft Purview Data Loss Prevention and Auto-labeling capabilities extend to non-Microsoft connected app ie Google Workspace, Box, Dropbox, Salesforce, ServiceNow, AWS, Cisco Webex. The conditions and applications supported for each of these applications vary. GA date: March CY2027"
-   },
-   {
-    "title": "Microsoft Teams: My Teams chat files is now a special folder in OneDrive",
-    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582563",
-    "published": "2026-12-23T00:11:16+00:00",
-    "categories": [
-     "In development",
-     "General Availability",
-     "Worldwide (Standard Multi-Tenant)",
-     "Microsoft Teams",
-     "Desktop"
-    ],
-    "summary": "Files shared by users in Teams chats are stored in the Microsoft Teams chat files folder under My Files in OneDrive. This is now a special folder in OneDrive, which means users can rename the folder as they want. GA date: February CY2027"
    }
   ]
  },
