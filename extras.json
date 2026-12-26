@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T14:11:37+00:00",
+ "generated_at": "2026-12-26T16:09:34+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -54,7 +54,7 @@
   "aqi": 26,
   "pollutant": "OZONE",
   "category": "Good",
-  "observed": "2026-12-26 08:00 EST"
+  "observed": "2026-12-26 10:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -203,36 +203,12 @@
   "window_hours": 48,
   "cves": [
    {
-    "id": "CVE-2020-37295",
-    "score": 9.3,
-    "cvss": "4.0",
-    "published": "2026-12-24T14:19:32.363",
-    "summary": "node-git-lib through 1.6.0 contains an OS command injection vulnerability in the add() function in git.js that concatenates the files argument into a git add command. Attackers who control the value passed to add() can inject shell metacharacters such as semicolons to execute operating system commands with Node.js process privileges.",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2020-37295"
-   },
-   {
     "id": "CVE-2026-160131",
     "score": 9.3,
     "cvss": "4.0",
     "published": "2026-12-26T04:18:14.210",
     "summary": "@smenikdov/libreoffice-convert before 1.0.6 contains an OS command injection vulnerability in convertWordFiles() that allows attackers to execute commands via unquoted outputDir and weakly validated extOutput arguments. Attackers who influence the output directory or format can inject shell metacharacters such as semicolons into the soffice command run by execSync(), executing commands as the Node",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160131"
-   },
-   {
-    "id": "CVE-2026-159427",
-    "score": 8.7,
-    "cvss": "4.0",
-    "published": "2026-12-24T14:19:38.003",
-    "summary": "rpc-websockets before 10.0.5 contains an uncaught exception vulnerability in Server._runMethod() that allows unauthenticated WebSocket clients to crash the server via non-iterable params. Attackers can send rpc.on or rpc.off with a number or object as params, triggering an unhandled TypeError that terminates the Node.js process and disconnects all clients.",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159427"
-   },
-   {
-    "id": "CVE-2026-159428",
-    "score": 8.7,
-    "cvss": "4.0",
-    "published": "2026-12-24T14:19:38.200",
-    "summary": "JsSIP before 3.14.2 contains an improperly controlled prototype attribute modification vulnerability in UA._findDialog() and UA._findSession() that allows remote unauthenticated attackers to crash hosting processes by resolving lookup keys to Object.prototype members. Attackers can send an in-dialog request or CANCEL whose Call-ID and From/To tags concatenate to a name like constructor, triggering",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159428"
    },
    {
     "id": "CVE-2022-51037",
@@ -273,6 +249,22 @@
     "published": "2026-12-26T04:18:14.387",
     "summary": "css-select through 7.0.0 contains an inefficient algorithmic complexity vulnerability in the sibling() matcher in src/general.ts that re-evaluates preceding siblings without caching results. Attackers supplying HTML to applications using selectAll or selectOne with chained general sibling selectors can send flat element lists, causing cubic matching work that blocks the Node.js event loop.",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160132"
+   },
+   {
+    "id": "CVE-2026-160211",
+    "score": 8.7,
+    "cvss": "4.0",
+    "published": "2026-12-26T14:19:07.883",
+    "summary": "Engine.IO before 3.6.3 and 4.0.0 through 6.6.13 contains an uncaught exception vulnerability in Server.handleUpgrade() because no error listener is attached during asynchronous upgrade verification. Remote unauthenticated attackers can send a WebSocket upgrade request and reset the connection during asynchronous middlewares or allowRequest to crash the Node.js process for all clients.",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160211"
+   },
+   {
+    "id": "CVE-2026-160214",
+    "score": 8.7,
+    "cvss": "4.0",
+    "published": "2026-12-26T14:19:08.603",
+    "summary": "@inverz/shield 0.3.0 before 0.4.2 contains an inefficient algorithmic complexity vulnerability in setNested() in src/body.js that allows remote unauthenticated attackers to cause denial of service via repeated array keys. Attackers can send an application/x-www-form-urlencoded body of about 200 KB with repeated a[]= pairs to block the Node.js event loop for seconds per request.",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160214"
    },
    {
     "id": "CVE-2026-160103",
