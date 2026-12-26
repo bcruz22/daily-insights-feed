@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T00:11:24+00:00",
+ "generated_at": "2026-12-26T02:11:38+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 29,
+  "aqi": 30,
   "pollutant": "OZONE",
   "category": "Good",
-  "observed": "2026-12-25 18:00 EST"
+  "observed": "2026-12-25 20:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -124,49 +124,7 @@
  "m365_roadmap": {
   "status": "ok",
   "window_hours": 72,
-  "items": [
-   {
-    "title": "SharePoint: AI-powered workflows",
-    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583886",
-    "published": "2026-12-23T00:15:15+00:00",
-    "categories": [
-     "In development",
-     "General Availability",
-     "Worldwide (Standard Multi-Tenant)",
-     "SharePoint",
-     "Web"
-    ],
-    "summary": "Users can create workflows using natural language and combine AI capabilities with existing workflow actions to automate business processes. AI steps can analyze and reason over SharePoint content, and workflows can run automatically based on triggers or schedules. For example, when a new document i"
-   },
-   {
-    "title": "Microsoft Purview: Data Loss Prevention for Microsoft Cowork",
-    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583635",
-    "published": "2026-12-23T00:15:15+00:00",
-    "categories": [
-     "In development",
-     "General Availability",
-     "GCC High",
-     "Microsoft Purview",
-     "Web"
-    ],
-    "summary": "Microsoft Purview Data Loss Prevention (DLP) is expanding to Microsoft Cowork, allowing data security admins to use a single policy across Microsoft 365 Copilot and Cowork. This integration helps protect sensitive AI interactions by: Preventing the use of labeled knowledge sources Blocking prompts t"
-   },
-   {
-    "title": "Microsoft Purview: Data Loss Prevention-Data Security for non-Microsoft connected apps",
-    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=575286",
-    "published": "2026-12-23T00:13:34+00:00",
-    "categories": [
-     "In development",
-     "General Availability",
-     "GCC",
-     "GCC High",
-     "DoD",
-     "Microsoft Purview",
-     "Web"
-    ],
-    "summary": "Microsoft Purview Data Loss Prevention and Auto-labeling capabilities extend to non-Microsoft connected app ie Google Workspace, Box, Dropbox, Salesforce, ServiceNow, AWS, Cisco Webex. The conditions and applications supported for each of these applications vary. GA date: March CY2027"
-   }
-  ]
+  "items": []
  },
  "kev": {
   "status": "ok",
@@ -251,14 +209,6 @@
     "published": "2026-12-24T14:19:32.363",
     "summary": "node-git-lib through 1.6.0 contains an OS command injection vulnerability in the add() function in git.js that concatenates the files argument into a git add command. Attackers who control the value passed to add() can inject shell metacharacters such as semicolons to execute operating system commands with Node.js process privileges.",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2020-37295"
-   },
-   {
-    "id": "CVE-2026-159169",
-    "score": 8.7,
-    "cvss": "4.0",
-    "published": "2026-12-24T00:19:24.310",
-    "summary": "Directus before 12.8.0 contains a denial of service vulnerability in convertWildcards() that allows attackers with collection read access to exhaust memory by supplying a wildcard alias key. Attackers can send a single request combining fields=* with alias[*] to repeatedly re-insert wildcards, exhausting the Node.js heap and crashing the API.",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159169"
    },
    {
     "id": "CVE-2026-159427",
