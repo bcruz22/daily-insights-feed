@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T02:11:38+00:00",
+ "generated_at": "2026-12-26T04:08:24+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -54,7 +54,7 @@
   "aqi": 30,
   "pollutant": "OZONE",
   "category": "Good",
-  "observed": "2026-12-25 20:00 EST"
+  "observed": "2026-12-25 22:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -241,6 +241,30 @@
     "published": "2026-12-25T11:18:00.973",
     "summary": "http-proxy 0.5.10 through 1.18.1 contains an uncaught exception vulnerability in setupOutgoing() in lib/http-proxy/common.js that copies the Trailer header into non-chunked outgoing requests. Remote unauthenticated attackers can send one HTTP request with a Trailer header to trigger ERR_HTTP_TRAILER_INVALID and crash the proxying Node.js process.",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2023-54429"
+   },
+   {
+    "id": "CVE-2026-160125",
+    "score": 8.7,
+    "cvss": "4.0",
+    "published": "2026-12-26T02:19:02.380",
+    "summary": "@inverz/shield 0.2.0 before 0.4.1 contains an inefficient regular expression complexity vulnerability in the CRLF header injection signature in src/detectors/payload.js. Remote unauthenticated attackers can send a large body of CRLF pairs to any route behind shield.middleware() to cause quadratic backtracking that blocks the Node.js event loop.",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160125"
+   },
+   {
+    "id": "CVE-2026-160126",
+    "score": 8.7,
+    "cvss": "4.0",
+    "published": "2026-12-26T02:19:02.563",
+    "summary": "@inverz/shield 0.2.0 before 0.4.1 contains an inefficient regular expression complexity vulnerability in the ENTITY check of the libxmljs hook in src/hooks/xml.js. Remote unauthenticated attackers can submit XML containing \"<!ENTITY\" followed by many spaces to cause cubic backtracking, blocking the Node.js event loop.",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160126"
+   },
+   {
+    "id": "CVE-2026-160103",
+    "score": 7.1,
+    "cvss": "4.0",
+    "published": "2026-12-26T02:18:57.480",
+    "summary": "Homelable before 4.0.0 contains an information disclosure vulnerability in _resolve_credentials() that falls back to configured UNIFI_USERNAME and UNIFI_PASSWORD for any requested host. Authenticated attackers can name a controlled host in /api/v1/unifi/test-connection or /api/v1/unifi/import-pending requests to capture the configured UniFi controller credentials.",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160103"
    }
   ]
  }
