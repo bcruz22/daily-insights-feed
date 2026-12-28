@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T02:09:40+00:00",
+ "generated_at": "2026-12-28T04:09:36+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 68,
+  "aqi": 65,
   "pollutant": "PM2.5",
   "category": "Moderate",
-  "observed": "2026-12-27 20:00 EST"
+  "observed": "2026-12-27 22:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -211,22 +211,6 @@
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160131"
    },
    {
-    "id": "CVE-2026-160125",
-    "score": 8.7,
-    "cvss": "4.0",
-    "published": "2026-12-26T02:19:02.380",
-    "summary": "@inverz/shield 0.2.0 before 0.4.1 contains an inefficient regular expression complexity vulnerability in the CRLF header injection signature in src/detectors/payload.js. Remote unauthenticated attackers can send a large body of CRLF pairs to any route behind shield.middleware() to cause quadratic backtracking that blocks the Node.js event loop.",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160125"
-   },
-   {
-    "id": "CVE-2026-160126",
-    "score": 8.7,
-    "cvss": "4.0",
-    "published": "2026-12-26T02:19:02.563",
-    "summary": "@inverz/shield 0.2.0 before 0.4.1 contains an inefficient regular expression complexity vulnerability in the ENTITY check of the libxmljs hook in src/hooks/xml.js. Remote unauthenticated attackers can submit XML containing \"<!ENTITY\" followed by many spaces to cause cubic backtracking, blocking the Node.js event loop.",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160126"
-   },
-   {
     "id": "CVE-2026-160132",
     "score": 8.7,
     "cvss": "4.0",
@@ -251,20 +235,20 @@
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160214"
    },
    {
+    "id": "CVE-2026-160654",
+    "score": 8.5,
+    "cvss": "4.0",
+    "published": "2026-12-28T02:19:20.380",
+    "summary": "Semantic Notes Vault MCP (obsidian-mcp-plugin) before 0.13.4 contains a code injection vulnerability in ExpressionEvaluator.evaluate() that allows attackers to bypass assertNoForbiddenAccess() using non-literal computed property keys. Attackers can place a crafted .base file in a shared or synced vault to execute JavaScript with Node.js access when an MCP client queries it through the bases tool.",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160654"
+   },
+   {
     "id": "CVE-2026-145734",
     "score": 7.5,
     "cvss": "3.1",
     "published": "2026-12-27T23:18:01.610",
     "summary": "In HAProxy before 3.4.9, a reachable assertion in the HTTP/3 implementation of allows a remote, unauthenticated attacker to crash the entire HAProxy process by sending a crafted HTTP/3 stream ending in an incomplete DATA frame, resulting in a denial of service. Only deployments with a QUIC/HTTP/3 listener are affected. The issue affects HAProxy Community Edition 2.8.x through 3.4.x, as well as HAP",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145734"
-   },
-   {
-    "id": "CVE-2026-160103",
-    "score": 7.1,
-    "cvss": "4.0",
-    "published": "2026-12-26T02:18:57.480",
-    "summary": "Homelable before 4.0.0 contains an information disclosure vulnerability in _resolve_credentials() that falls back to configured UNIFI_USERNAME and UNIFI_PASSWORD for any requested host. Authenticated attackers can name a controlled host in /api/v1/unifi/test-connection or /api/v1/unifi/import-pending requests to capture the configured UniFi controller credentials.",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160103"
    }
   ]
  }
