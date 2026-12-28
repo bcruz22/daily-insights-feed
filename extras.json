@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T18:12:07+00:00",
+ "generated_at": "2026-12-28T20:11:26+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -33,9 +33,9 @@
   },
   "home_assistant": {
    "status": "ok",
-   "version": "2026.12.3",
-   "published": "2026-12-19T21:13:25Z",
-   "url": "https://github.com/home-assistant/core/releases/tag/2026.12.3"
+   "version": "2026.12.4",
+   "published": "2026-12-28T19:50:05Z",
+   "url": "https://github.com/home-assistant/core/releases/tag/2026.12.4"
   },
   "plex": {
    "status": "ok",
@@ -54,7 +54,7 @@
   "aqi": 30,
   "pollutant": "OZONE",
   "category": "Good",
-  "observed": "2026-12-28 12:00 EST"
+  "observed": "2026-12-28 14:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -130,6 +130,39 @@
   "status": "ok",
   "window_days": 7,
   "cves": [
+   {
+    "id": "CVE-2026-152654",
+    "score": 9.8,
+    "cvss": "3.1",
+    "published": "2026-12-17T20:18:28.637",
+    "summary": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the under",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
+    "kev_added": "2026-12-28",
+    "kev_due": "2026-12-31",
+    "kev_name": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability"
+   },
+   {
+    "id": "CVE-2026-155261",
+    "score": 6.9,
+    "cvss": "4.0",
+    "published": "2026-12-18T17:18:19.860",
+    "summary": "Rocket Terminal Emulator Web Edition (RTE Web) allow a remote, unauthenticated attacker to make WebSocket TCP connections to any addresses accessible by a vulnerable RTE Web application. An attacker could enumerate and make TCP connections to otherwise unreachable networks and hosts. All 10.* versions of RTE Web are affected.",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261",
+    "kev_added": "2026-12-28",
+    "kev_due": "2026-12-31",
+    "kev_name": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability"
+   },
+   {
+    "id": "CVE-2026-139968",
+    "score": 9.3,
+    "cvss": "4.0",
+    "published": "2026-12-23T06:18:08.570",
+    "summary": "Movable Type contains a code injection vulnerability, which may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968",
+    "kev_added": "2026-12-28",
+    "kev_due": "2026-12-31",
+    "kev_name": "Six Apart Movable Type Code Injection Vulnerability"
+   },
    {
     "id": "CVE-2026-125615",
     "score": 9.3,
