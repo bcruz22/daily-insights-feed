@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T22:07:45+00:00",
+ "generated_at": "2026-12-28T00:12:22+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 53,
+  "aqi": 59,
   "pollutant": "PM2.5",
   "category": "Moderate",
-  "observed": "2026-12-27 16:00 EST"
+  "observed": "2026-12-27 18:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -249,6 +249,14 @@
     "published": "2026-12-26T14:19:08.603",
     "summary": "@inverz/shield 0.3.0 before 0.4.2 contains an inefficient algorithmic complexity vulnerability in setNested() in src/body.js that allows remote unauthenticated attackers to cause denial of service via repeated array keys. Attackers can send an application/x-www-form-urlencoded body of about 200 KB with repeated a[]= pairs to block the Node.js event loop for seconds per request.",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160214"
+   },
+   {
+    "id": "CVE-2026-145734",
+    "score": 7.5,
+    "cvss": "3.1",
+    "published": "2026-12-27T23:18:01.610",
+    "summary": "In HAProxy before 3.4.9, a reachable assertion in the HTTP/3 implementation of allows a remote, unauthenticated attacker to crash the entire HAProxy process by sending a crafted HTTP/3 stream ending in an incomplete DATA frame, resulting in a denial of service. Only deployments with a QUIC/HTTP/3 listener are affected. The issue affects HAProxy Community Edition 2.8.x through 3.4.x, as well as HAP",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145734"
    },
    {
     "id": "CVE-2026-160103",
