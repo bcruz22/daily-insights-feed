@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T16:11:25+00:00",
+ "generated_at": "2026-12-29T18:12:34+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 25,
+  "aqi": 26,
   "pollutant": "OZONE",
   "category": "Good",
-  "observed": "2026-12-29 10:00 EST"
+  "observed": "2026-12-29 12:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -192,7 +192,7 @@
     "score": 6.9,
     "cvss": "4.0",
     "published": "2026-12-18T17:18:19.860",
-    "summary": "Rocket Terminal Emulator Web Edition (RTE Web) allow a remote, unauthenticated attacker to make WebSocket TCP connections to any addresses accessible by a vulnerable RTE Web application. An attacker could enumerate and make TCP connections to otherwise unreachable networks and hosts. All 10.* versions of RTE Web are affected.",
+    "summary": "Rocket Terminal Emulator Web Edition (RTE Web) and Rocket Web Deployment Manager (WDM) allow a remote, unauthenticated attacker to proxy WebSocket TCP connections to any addresses and ports accessible by a vulnerable system. In 10.3.x, addresses and ports are restricted to pre-existing connection profiles, however, an attacker may be able to modify these profiles by exploiting other vulnerabilitie",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261",
     "kev_added": "2026-12-28",
     "kev_due": "2026-12-31",
@@ -266,6 +266,14 @@
     "published": "2026-12-29T02:25:34.220",
     "summary": "Tunarr before 2026.12.1 contains an insufficiently protected credentials vulnerability that allows unauthenticated attackers to change a media source uri without supplying a new accessToken. Attackers can send PUT requests to /api/media-sources/:id to rebind Plex, Jellyfin or Emby sources to their server, capturing the stored access token.",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-161355"
+   },
+   {
+    "id": "CVE-2026-161956",
+    "score": 8.9,
+    "cvss": "4.0",
+    "published": "2026-12-29T16:20:26.033",
+    "summary": "safehttpx before 0.1.8 and 0.2.0 before 0.2.1 contains a server-side request forgery vulnerability in is_public_ip() that fails to block the 100.64.0.0/10 shared address space. Attackers can supply URLs to applications fetching through safehttpx to reach internal services like cloud metadata endpoints or Tailscale hosts and read responses.",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-161956"
    },
    {
     "id": "CVE-2026-155828",
