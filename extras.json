@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T04:12:34+00:00",
+ "generated_at": "2026-12-29T06:11:22+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 29,
+  "aqi": 31,
   "pollutant": "OZONE",
   "category": "Good",
-  "observed": "2026-12-28 22:00 EST"
+  "observed": "2026-12-29 00:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -252,28 +252,6 @@
     "kev_added": "2026-12-23",
     "kev_due": "2026-12-26",
     "kev_name": "Six Apart Movable Type Observable Discrepancy Vulnerability"
-   },
-   {
-    "id": "CVE-2026-138442",
-    "score": 9.3,
-    "cvss": "4.0",
-    "published": "2026-12-17T20:18:10.357",
-    "summary": "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. ServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. ServiceNow detected limited exploi",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
-    "kev_added": "2026-12-22",
-    "kev_due": "2026-12-25",
-    "kev_name": "ServiceNow AI Platform Unsafe Reflection Vulnerability"
-   },
-   {
-    "id": "CVE-2026-145459",
-    "score": 7.0,
-    "cvss": "3.1",
-    "published": "2026-12-21T21:18:02.827",
-    "summary": "The issue was addressed by restricting folders where SQLite databases are processed during backup. This issue is fixed in iOS 27.3.1 and iPadOS 27.3.1. Processing a maliciously crafted SQLite database may lead to arbitrary code execution. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS ",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
-    "kev_added": "2026-12-22",
-    "kev_due": "2026-12-25",
-    "kev_name": "Apple iOS and iPadOS SQL Injection Vulnerability"
    }
   ]
  },
