@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T02:10:34+00:00",
+ "generated_at": "2026-12-29T04:12:34+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 28,
+  "aqi": 29,
   "pollutant": "OZONE",
   "category": "Good",
-  "observed": "2026-12-28 20:00 EST"
+  "observed": "2026-12-28 22:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -282,6 +282,14 @@
   "window_hours": 48,
   "cves": [
    {
+    "id": "CVE-2026-161355",
+    "score": 9.2,
+    "cvss": "4.0",
+    "published": "2026-12-29T02:25:34.220",
+    "summary": "Tunarr before 2026.12.1 contains an insufficiently protected credentials vulnerability that allows unauthenticated attackers to change a media source uri without supplying a new accessToken. Attackers can send PUT requests to /api/media-sources/:id to rebind Plex, Jellyfin or Emby sources to their server, capturing the stored access token.",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-161355"
+   },
+   {
     "id": "CVE-2026-155828",
     "score": 8.7,
     "cvss": "4.0",
@@ -312,6 +320,14 @@
     "published": "2026-12-27T23:18:01.610",
     "summary": "In HAProxy before 3.4.9, a reachable assertion in the HTTP/3 implementation of allows a remote, unauthenticated attacker to crash the entire HAProxy process by sending a crafted HTTP/3 stream ending in an incomplete DATA frame, resulting in a denial of service. Only deployments with a QUIC/HTTP/3 listener are affected. The issue affects HAProxy Community Edition 2.8.x through 3.4.x, as well as HAP",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145734"
+   },
+   {
+    "id": "CVE-2026-161344",
+    "score": 7.1,
+    "cvss": "4.0",
+    "published": "2026-12-29T02:25:31.913",
+    "summary": "CloudTAK 13.71.0 before 14.20.1 contains an inefficient regular expression complexity vulnerability in FormControl.ensureValidSchema() and FormControl.validateResponse() that allows authenticated non-admin users to supply catastrophic regex patterns. Attackers can create a Core Form whose JSON Schema pattern triggers backtracking, then submit a non-matching response to block the Node.js API event ",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-161344"
    }
   ]
  }
