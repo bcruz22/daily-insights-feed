@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T20:10:28+00:00",
+ "generated_at": "2026-12-29T22:12:46+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 26,
+  "aqi": 28,
   "pollutant": "OZONE",
   "category": "Good",
-  "observed": "2026-12-29 14:00 EST"
+  "observed": "2026-12-29 16:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -293,6 +293,14 @@
   "window_hours": 48,
   "cves": [
    {
+    "id": "CVE-2026-61522",
+    "score": 9.3,
+    "cvss": "4.0",
+    "published": "2026-12-29T21:18:49.303",
+    "summary": "cohere-terrarium through 1.0.1 contains a sandbox escape vulnerability in its Pyodide-based Python sandbox that allows attackers who can submit code for execution to run arbitrary code on the host. The ctypes module is not blocked, so sandboxed code can call ctypes.CDLL(None) to load the main program's symbol table and invoke emscripten_run_script and related functions, which execute arbitrary Jav",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-61522"
+   },
+   {
     "id": "CVE-2026-161355",
     "score": 9.2,
     "cvss": "4.0",
@@ -333,6 +341,38 @@
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160654"
    },
    {
+    "id": "CVE-2026-162119",
+    "score": 7.8,
+    "cvss": "3.1",
+    "published": "2026-12-29T21:18:45.330",
+    "summary": "Vite+ is a unified toolchain and entry point for web development. From 0.2.2 until 1.11.1, detectPackageMetadata() in packages/cli/src/utils/package.ts searched the project directory and its ancestors for .pnp.cjs when Node package resolution failed, then loaded the discovered file through createRequire() before verifying that the project used Yarn Plug'n'Play or that the file belonged to the repo",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-162119"
+   },
+   {
+    "id": "CVE-2026-162142",
+    "score": 7.8,
+    "cvss": "3.1",
+    "published": "2026-12-29T21:18:45.507",
+    "summary": "Vite+ is a unified toolchain and entry point for web development. From 0.1.0 until 1.11.1, Vite+ stored package-manager installations without a pinned version in a shared directory keyed only by version, without binding the cache key to the registry the package came from. A malicious repository could use its .npmrc to make the global pnpm shim download an attacker-controlled binary. Unrelated dire",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-162142"
+   },
+   {
+    "id": "CVE-2026-162169",
+    "score": 7.8,
+    "cvss": "3.1",
+    "published": "2026-12-29T21:18:45.870",
+    "summary": "Vite+ is a unified toolchain and entry point for web development. From 0.1.15 until 1.11.1, dynamic completion for vp run and vpr launched the project-local vite-plus CLI to obtain task names. An attacker-controlled repository could include node_modules/vite-plus/package.json and node_modules/vite-plus/dist/bin.js, causing arbitrary JavaScript to execute with the developer's permissions when the u",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-162169"
+   },
+   {
+    "id": "CVE-2026-162180",
+    "score": 7.8,
+    "cvss": "3.1",
+    "published": "2026-12-29T21:18:46.030",
+    "summary": "Vite+ is a unified toolchain and entry point for web development. From 1.2.0 until 1.11.1, the global vp CLI used a project's .npmrc registry while resolving and downloading the package manager named by the project's packageManager field. Because both an optional integrity suffix and registry metadata could be supplied through the untrusted repository or its selected registry, the verification did",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-162180"
+   },
+   {
     "id": "CVE-2026-159083",
     "score": 7.5,
     "cvss": "3.1",
@@ -347,6 +387,14 @@
     "published": "2026-12-29T18:19:23.053",
     "summary": "node-tar is a tar archive manipulation library for Node.js. From 8.0.0 until 8.1.5, codecStream in src/server/codecs.ts can receive a zlib data event in its 'data' handler after an input error has closed the output controller and destroyed the zlib stream. The handler calls enqueue() without checking the done state, causing ERR_INVALID_STATE to escape the extract() promise and terminate a service ",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-162048"
+   },
+   {
+    "id": "CVE-2026-162110",
+    "score": 7.5,
+    "cvss": "3.1",
+    "published": "2026-12-29T20:19:20.680",
+    "summary": "HTML Minifier is a highly effective, configurable, and well-tested web page minifier. Prior to 5.6.1, HTML Minifier uses regular expressions and processing steps whose running time grows quadratically with the length of crafted input. With default options, affected inputs include long whitespace runs in srcset attributes, style values, comments, and script type values, digits in viewport meta cont",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-162110"
    },
    {
     "id": "CVE-2026-145734",
@@ -371,6 +419,14 @@
     "published": "2026-12-29T18:19:23.340",
     "summary": "node-tar is a tar archive manipulation library for Node.js. From 8.0.0 until 8.1.4, ReadEntry.arrayBuffer() and ReadEntry.bytes() in src/read-entry.ts can return the backing ArrayBuffer of a Buffer-backed input chunk instead of a copy of the entry body because concat() in src/concat.ts uses Buffer.prototype.slice() for a single part. Applications that expose or store the returned value can disclos",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-162092"
+   },
+   {
+    "id": "CVE-2026-162118",
+    "score": 7.0,
+    "cvss": "3.1",
+    "published": "2026-12-29T21:18:45.160",
+    "summary": "Vite+ is a unified toolchain and entry point for web development. From 0.1.0 until 1.12.0, npm could forward an untrusted project's registry settings through environment variables when launching Vite+, and Vite+ trusted those settings while resolving and downloading a managed package manager. If the selected manager was not cached and lacked an independent integrity pin, a malicious repository cou",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-162118"
    }
   ]
  }
