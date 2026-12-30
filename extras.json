@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T22:12:46+00:00",
+ "generated_at": "2026-12-30T00:12:32+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 28,
+  "aqi": 25,
   "pollutant": "OZONE",
   "category": "Good",
-  "observed": "2026-12-29 16:00 EST"
+  "observed": "2026-12-29 18:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -333,6 +333,30 @@
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-161566"
    },
    {
+    "id": "CVE-2026-162146",
+    "score": 8.7,
+    "cvss": "4.0",
+    "published": "2026-12-29T22:19:32.877",
+    "summary": "Needle before 2.9.2, 3.0.0 before 3.5.3, and 4.0.0 before 4.0.1 contains an uncaught exception in send_request() in lib/needle.js when decompressed text exceeds Node.js maximum string length. Attackers controlling a requested server can return a small brotli-compressed response that expands past this limit, crashing the Node.js process under default options.",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-162146"
+   },
+   {
+    "id": "CVE-2026-162147",
+    "score": 8.7,
+    "cvss": "4.0",
+    "published": "2026-12-29T22:19:33.043",
+    "summary": "Needle before 2.9.2, 3.0.0 before 3.5.3, and 4.0.0 before 4.0.1 contains an uncaught exception in the send_request() response handler in lib/needle.js. Malicious servers can return redirects with invalid Location headers, https redirects with custom http.Agent, or crafted 401 Digest challenges to crash the Node.js process.",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-162147"
+   },
+   {
+    "id": "CVE-2026-162149",
+    "score": 8.7,
+    "cvss": "4.0",
+    "published": "2026-12-29T22:19:33.407",
+    "summary": "adm-zip 0.5.15 before 0.6.2 contains an inefficient algorithmic complexity vulnerability in makeTemporaryFolders() in zipFile.js that costs quadratic time and memory per entry name depth. Attackers can supply a crafted 64 KB archive with an entry name of tens of thousands of segments to block the Node.js event loop and consume gigabytes of memory.",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-162149"
+   },
+   {
     "id": "CVE-2026-160654",
     "score": 8.5,
     "cvss": "4.0",
@@ -397,12 +421,36 @@
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-162110"
    },
    {
-    "id": "CVE-2026-145734",
+    "id": "CVE-2026-162250",
     "score": 7.5,
     "cvss": "3.1",
-    "published": "2026-12-27T23:18:01.610",
-    "summary": "In HAProxy before 3.4.9, a reachable assertion in the HTTP/3 implementation of allows a remote, unauthenticated attacker to crash the entire HAProxy process by sending a crafted HTTP/3 stream ending in an incomplete DATA frame, resulting in a denial of service. Only deployments with a QUIC/HTTP/3 listener are affected. The issue affects HAProxy Community Edition 2.8.x through 3.4.x, as well as HAP",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145734"
+    "published": "2026-12-29T22:19:38.383",
+    "summary": "ws is an open source WebSocket client and server for Node.js. From 2.0.0 until 5.2.10, 6.2.9, 7.5.16, and 8.23.4, ws with permessage-deflate enabled allows a remote peer to send a compact compressed frame whose zlib inflation continues after maxPayload is exceeded. The continued inflation can perform gigabytes of work per frame, occupy shared decompression concurrency slots, starve other connectio",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-162250"
+   },
+   {
+    "id": "CVE-2026-162251",
+    "score": 7.5,
+    "cvss": "3.1",
+    "published": "2026-12-29T22:19:38.560",
+    "summary": "ws is an open source WebSocket client and server for Node.js. From 2.0.0 until 5.2.10, 6.2.9, 7.5.16, and 8.23.4, a remote WebSocket peer can cause ws to process a large number of tiny buffered chunks with quadratic time complexity because the frame receiver repeatedly removes the first queue element with Array.prototype.shift(). TLS makes the attack practical because decrypted records are surface",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-162251"
+   },
+   {
+    "id": "CVE-2026-162252",
+    "score": 7.5,
+    "cvss": "3.1",
+    "published": "2026-12-29T22:19:38.763",
+    "summary": "ws is an open source WebSocket client and server for Node.js. From 5.0.0 until 5.2.9, 6.2.8, 7.5.15, and 8.23.2, a remote peer can send properly timed WebSocket frames that trigger an uncaught TypeError. The advisory demonstrates one trigger sequence using a compressed frame followed by invalid UTF-8 and additional bytes. The resulting exception can crash the peer's process and cause a denial of s",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-162252"
+   },
+   {
+    "id": "CVE-2026-162253",
+    "score": 7.5,
+    "cvss": "3.1",
+    "published": "2026-12-29T22:19:38.950",
+    "summary": "ws is an open source WebSocket client and server for Node.js. Prior to 5.2.9, 6.2.8, 7.5.15, and 8.23.2, a remote peer can send an incomplete fragmented WebSocket message that causes each small non-final fragment to retain a much larger backing buffer. Only the fragment bytes count toward maxPayload, so many large buffers can remain alive until the message completes or memory is exhausted, denying",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-162253"
    },
    {
     "id": "CVE-2026-161344",
