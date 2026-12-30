@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T02:11:22+00:00",
+ "generated_at": "2026-12-30T04:11:21+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 23,
-  "pollutant": "OZONE",
+  "aqi": 26,
+  "pollutant": "PM2.5",
   "category": "Good",
-  "observed": "2026-12-29 20:00 EST"
+  "observed": "2026-12-29 22:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -355,14 +355,6 @@
     "published": "2026-12-29T22:19:33.407",
     "summary": "adm-zip 0.5.15 before 0.6.2 contains an inefficient algorithmic complexity vulnerability in makeTemporaryFolders() in zipFile.js that costs quadratic time and memory per entry name depth. Attackers can supply a crafted 64 KB archive with an entry name of tens of thousands of segments to block the Node.js event loop and consume gigabytes of memory.",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-162149"
-   },
-   {
-    "id": "CVE-2026-160654",
-    "score": 8.5,
-    "cvss": "4.0",
-    "published": "2026-12-28T02:19:20.380",
-    "summary": "Semantic Notes Vault MCP (obsidian-mcp-plugin) before 0.13.4 contains a code injection vulnerability in ExpressionEvaluator.evaluate() that allows attackers to bypass assertNoForbiddenAccess() using non-literal computed property keys. Attackers can place a crafted .base file in a shared or synced vault to execute JavaScript with Node.js access when an MCP client queries it through the bases tool.",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160654"
    },
    {
     "id": "CVE-2026-162119",
