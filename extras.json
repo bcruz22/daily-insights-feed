@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T12:12:34+00:00",
+ "generated_at": "2026-12-30T14:11:22+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 23,
+  "aqi": 22,
   "pollutant": "OZONE",
   "category": "Good",
-  "observed": "2026-12-30 06:00 EST"
+  "observed": "2026-12-30 08:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -335,6 +335,14 @@
     "published": "2026-12-29T22:19:33.407",
     "summary": "adm-zip 0.5.15 before 0.6.2 contains an inefficient algorithmic complexity vulnerability in makeTemporaryFolders() in zipFile.js that costs quadratic time and memory per entry name depth. Attackers can supply a crafted 64 KB archive with an entry name of tens of thousands of segments to block the Node.js event loop and consume gigabytes of memory.",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-162149"
+   },
+   {
+    "id": "CVE-2026-162431",
+    "score": 8.7,
+    "cvss": "4.0",
+    "published": "2026-12-30T12:19:27.237",
+    "summary": "Checkeasy 1.0.1 before 1.2.2 contains a regular expression denial of service vulnerability in the email() validator in src/index.ts due to ambiguous backslash matching in the address-literal pattern. Remote attackers can submit a crafted address literal of about 70 characters to trigger exponential backtracking and block the Node.js event loop for several seconds per request.",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-162431"
    },
    {
     "id": "CVE-2026-162119",
