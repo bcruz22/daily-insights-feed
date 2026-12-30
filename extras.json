@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T16:10:42+00:00",
+ "generated_at": "2026-12-30T18:09:35+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 23,
+  "aqi": 24,
   "pollutant": "OZONE",
   "category": "Good",
-  "observed": "2026-12-30 10:00 EST"
+  "observed": "2026-12-30 12:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -176,6 +176,94 @@
   "status": "ok",
   "window_days": 7,
   "cves": [
+   {
+    "id": "CVE-2026-94182",
+    "score": 9.3,
+    "cvss": "4.0",
+    "published": "2026-12-10T05:20:13.563",
+    "summary": "A weak authentication vulnerability exists in PaperCut NG/MF\u2019s XML-RPC system. Under some circumstances an attacker can obtain a valid token which may then be used to abuse restricted functionality.",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182",
+    "kev_added": "2026-12-30",
+    "kev_due": "2027-01-02",
+    "kev_name": "PaperCut NG/MF Weak Authentication Vulnerability"
+   },
+   {
+    "id": "CVE-2026-107101",
+    "score": 9.2,
+    "cvss": "4.0",
+    "published": "2026-12-14T20:18:33.380",
+    "summary": "An authentication bypass via host header injection vulnerability, exists in HX version 10.0.5. It leads to the attacker gaining the protected information.",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-107101",
+    "kev_added": "2026-12-30",
+    "kev_due": "2027-01-02",
+    "kev_name": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability"
+   },
+   {
+    "id": "CVE-2026-107105",
+    "score": 9.2,
+    "cvss": "4.0",
+    "published": "2026-12-14T20:18:33.527",
+    "summary": "An unauthenticated remote attacker with access to an HX Console 10.0.5, may send specially-crafted data to the HX console which bypasses all authorization controls across the application. This bypass enables uploading arbitrary files to the security content update directory with no restrictions.",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-107105",
+    "kev_added": "2026-12-30",
+    "kev_due": "2027-01-02",
+    "kev_name": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability"
+   },
+   {
+    "id": "CVE-2026-13403",
+    "score": 10.0,
+    "cvss": "4.0",
+    "published": "2026-12-14T20:18:34.073",
+    "summary": "An unauthenticated user executes arbitrary commands on the Trellix HX Console 10.0.5, it exposes a PDF generation endpoint and that can be accessed without authentication by supplying an arbitrary code query parameter which causes the server side request forgery.",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-13403",
+    "kev_added": "2026-12-30",
+    "kev_due": "2027-01-02",
+    "kev_name": "Trellix HX Console Server-Side Request Forgery Vulnerability"
+   },
+   {
+    "id": "CVE-2026-149566",
+    "score": 7.2,
+    "cvss": "3.1",
+    "published": "2026-12-17T17:20:29.443",
+    "summary": "VMware vCenter contains an authenticated command-injection vulnerability in the sendmail workflow. A malicious actor with network access to vCenter and administrative privileges may be able to run arbitrary commands on vCenter. VMware vCenter 9.1.x.x: fixed in 9.1.2.0100 VMware vCenter 9.0.x.x: affected (see advisory for remediation) VMware vCenter 8.0: fixed in 8.0 U3n VMware Cloud Foundation (vC",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566",
+    "kev_added": "2026-12-30",
+    "kev_due": "2027-01-02",
+    "kev_name": "Broadcom VMware vCenter OS Command Injection Vulnerability"
+   },
+   {
+    "id": "CVE-2026-160616",
+    "score": 7.1,
+    "cvss": "4.0",
+    "published": "2026-12-29T00:18:45.430",
+    "summary": "An external API in PaperCut MF/NG doesn\u2019t enforce all permission checks. This can allow an authenticated, non-privileged attacker with network access to the API to modify restricted configuration and integration settings as well as remove security controls.",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160616",
+    "kev_added": "2026-12-30",
+    "kev_due": "2027-01-13",
+    "kev_name": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability"
+   },
+   {
+    "id": "CVE-2026-160618",
+    "score": 5.9,
+    "cvss": "4.0",
+    "published": "2026-12-29T00:18:45.673",
+    "summary": "PaperCut MF does not adequately validate the destination folder supplied with scan jobs submitted through an external API. On servers with a scan-to-folder action configured, this allows an attacker with privileged access and network access to the API to write files with attacker-controlled content to any folder writable by the Application Server account.",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160618",
+    "kev_added": "2026-12-30",
+    "kev_due": "2027-01-13",
+    "kev_name": "PaperCut MF External Control of File Name or Path Vulnerability"
+   },
+   {
+    "id": "CVE-2026-160619",
+    "score": 9.2,
+    "cvss": "4.0",
+    "published": "2026-12-29T00:18:45.793",
+    "summary": "Under some circumstances, a PaperCut MF device integration will deserialize untrusted data. This allows an unauthenticated attacker with network access and the ability to write a crafted file into a sensitive location to execute arbitrary code with the privileges of the application server.",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160619",
+    "kev_added": "2026-12-30",
+    "kev_due": "2027-01-02",
+    "kev_name": "PaperCut MF Deserialization of Untrusted Data Vulnerability"
+   },
    {
     "id": "CVE-2020-15175",
     "score": 7.4,
@@ -375,14 +463,6 @@
     "published": "2026-12-30T09:18:22.050",
     "summary": "A malicious actor with local access and low privileges could exploit an Incorrect Ownership Assignment vulnerability found in UniFi OS to escalate privileges on the host device.",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-162358"
-   },
-   {
-    "id": "CVE-2026-159083",
-    "score": 7.5,
-    "cvss": "3.1",
-    "published": "2026-12-28T17:24:41.937",
-    "summary": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.5.0, pki.verifyCertificateChain() does not bound the aggregate work spent checking attacker-controlled certificate chains. Numerous certificates with costly RSA public exponents can force many signature checks, and long directoryName values used with name constraints can add substantial ",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159083"
    },
    {
     "id": "CVE-2026-162048",
