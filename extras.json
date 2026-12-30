@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T08:07:38+00:00",
+ "generated_at": "2026-12-30T09:45:30+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -45,16 +45,16 @@
  },
  "uv": {
   "status": "ok",
-  "date": "Dec/29/2026",
+  "date": "Dec/30/2026",
   "uv_index": "1",
   "alert": "0"
  },
  "aqi": {
   "status": "ok",
-  "aqi": 26,
+  "aqi": 23,
   "pollutant": "PM2.5",
   "category": "Good",
-  "observed": "2026-12-30 02:00 EST"
+  "observed": "2026-12-30 04:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -249,6 +249,22 @@
   "window_hours": 48,
   "cves": [
    {
+    "id": "CVE-2026-162355",
+    "score": 9.6,
+    "cvss": "3.1",
+    "published": "2026-12-30T09:18:21.523",
+    "summary": "A malicious actor with access to the network and low privileges could exploit an External Control of File Name or Path vulnerability found in UniFi OS to obtain sensitive information that could be used to make unauthorized changes to user accounts in an external directory.",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-162355"
+   },
+   {
+    "id": "CVE-2026-162356",
+    "score": 9.6,
+    "cvss": "3.1",
+    "published": "2026-12-30T09:18:21.713",
+    "summary": "A malicious actor with access to the network and low privileges could exploit a Missing Authorization vulnerability found in UniFi OS to obtain sensitive information that could be used to make unauthorized changes to user accounts in an external directory.",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-162356"
+   },
+   {
     "id": "CVE-2026-61522",
     "score": 9.3,
     "cvss": "4.0",
@@ -263,6 +279,14 @@
     "published": "2026-12-29T02:25:34.220",
     "summary": "Tunarr before 2026.12.1 contains an insufficiently protected credentials vulnerability that allows unauthenticated attackers to change a media source uri without supplying a new accessToken. Attackers can send PUT requests to /api/media-sources/:id to rebind Plex, Jellyfin or Emby sources to their server, capturing the stored access token.",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-161355"
+   },
+   {
+    "id": "CVE-2026-162357",
+    "score": 9.0,
+    "cvss": "3.1",
+    "published": "2026-12-30T09:18:21.883",
+    "summary": "A malicious actor with access to the network could, under certain conditions, exploit a Session Isolation vulnerability found in UniFi OS to bypass authentication and gain unauthorized access to the host device.",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-162357"
    },
    {
     "id": "CVE-2026-161956",
@@ -345,6 +369,14 @@
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-162180"
    },
    {
+    "id": "CVE-2026-162358",
+    "score": 7.8,
+    "cvss": "3.1",
+    "published": "2026-12-30T09:18:22.050",
+    "summary": "A malicious actor with local access and low privileges could exploit an Incorrect Ownership Assignment vulnerability found in UniFi OS to escalate privileges on the host device.",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-162358"
+   },
+   {
     "id": "CVE-2026-159083",
     "score": 7.5,
     "cvss": "3.1",
@@ -415,6 +447,30 @@
     "published": "2026-12-29T18:19:23.340",
     "summary": "node-tar is a tar archive manipulation library for Node.js. From 8.0.0 until 8.1.4, ReadEntry.arrayBuffer() and ReadEntry.bytes() in src/read-entry.ts can return the backing ArrayBuffer of a Buffer-backed input chunk instead of a copy of the entry body because concat() in src/concat.ts uses Buffer.prototype.slice() for a single part. Applications that expose or store the returned value can disclos",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-162092"
+   },
+   {
+    "id": "CVE-2026-162359",
+    "score": 7.1,
+    "cvss": "3.1",
+    "published": "2026-12-30T09:18:22.220",
+    "summary": "A malicious actor with access to the network and low privileges could exploit a Missing Authorization vulnerability found in UniFi OS to make unauthorized changes to user accounts.",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-162359"
+   },
+   {
+    "id": "CVE-2026-162360",
+    "score": 7.1,
+    "cvss": "3.1",
+    "published": "2026-12-30T09:18:22.380",
+    "summary": "A malicious actor with access to the network and low privileges could exploit a Missing Authorization vulnerability found in UniFi OS to make unauthorized changes to the Directory configuration and disrupt Directory services.",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-162360"
+   },
+   {
+    "id": "CVE-2026-162361",
+    "score": 7.1,
+    "cvss": "3.1",
+    "published": "2026-12-30T09:18:22.550",
+    "summary": "A malicious actor with access to the network and low privileges could exploit a Missing Authorization vulnerability found in UniFi OS to perform unauthorized restore operations and disrupt Directory services.",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-162361"
    },
    {
     "id": "CVE-2026-162118",
