@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T12:08:22+00:00",
+ "generated_at": "2026-12-31T14:09:33+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 26,
+  "aqi": 31,
   "pollutant": "PM2.5",
   "category": "Good",
-  "observed": "2026-12-31 06:00 EST"
+  "observed": "2026-12-31 08:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -375,14 +375,6 @@
     "published": "2026-12-29T16:20:26.033",
     "summary": "safehttpx before 0.1.8 and 0.2.0 before 0.2.1 contains a server-side request forgery vulnerability in is_public_ip() that fails to block the 100.64.0.0/10 shared address space. Attackers can supply URLs to applications fetching through safehttpx to reach internal services like cloud metadata endpoints or Tailscale hosts and read responses.",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-161956"
-   },
-   {
-    "id": "CVE-2026-161566",
-    "score": 8.7,
-    "cvss": "4.0",
-    "published": "2026-12-29T12:19:29.267",
-    "summary": "MQTT.js 5.6.0 before 5.18.0 contains an improper input validation vulnerability in MQTT 5 CONNACK handling that allows malicious brokers to crash clients by repeating the Server Keep Alive property. Attackers controlling a broker or modifying unencrypted mqtt or ws connections can send a crafted CONNACK whose array value causes KeepaliveManager.setKeepalive() to throw uncaught, terminating the Nod",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-161566"
    },
    {
     "id": "CVE-2026-162146",
