@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T16:08:42+00:00",
+ "generated_at": "2026-12-31T18:11:22+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 25,
-  "pollutant": "OZONE",
+  "aqi": 26,
+  "pollutant": "PM2.5",
   "category": "Good",
-  "observed": "2026-12-31 10:00 EST"
+  "observed": "2026-12-31 12:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -176,6 +176,17 @@
   "status": "ok",
   "window_days": 7,
   "cves": [
+   {
+    "id": "CVE-2026-160777",
+    "score": 9.3,
+    "cvss": "4.0",
+    "published": "2026-12-28T22:19:27.153",
+    "summary": "HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains an authentication bypass vulnerability in the /api/Tickets endpoint, where setting the Slack import flags _isimport and _importtype to slack causes an anonymous request to be treated as a trusted import. Unauthenticated attackers can submit nested extra_actions, including asset records with caller-defined custom fields whose sq",
+    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777",
+    "kev_added": "2026-12-31",
+    "kev_due": "2027-01-03",
+    "kev_name": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability"
+   },
    {
     "id": "CVE-2026-94182",
     "score": 9.3,
@@ -367,14 +378,6 @@
     "published": "2026-12-30T09:18:21.883",
     "summary": "A malicious actor with access to the network could, under certain conditions, exploit a Session Isolation vulnerability found in UniFi OS to bypass authentication and gain unauthorized access to the host device.",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-162357"
-   },
-   {
-    "id": "CVE-2026-161956",
-    "score": 8.9,
-    "cvss": "4.0",
-    "published": "2026-12-29T16:20:26.033",
-    "summary": "safehttpx before 0.1.8 and 0.2.0 before 0.2.1 contains a server-side request forgery vulnerability in is_public_ip() that fails to block the 100.64.0.0/10 shared address space. Attackers can supply URLs to applications fetching through safehttpx to reach internal services like cloud metadata endpoints or Tailscale hosts and read responses.",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-161956"
    },
    {
     "id": "CVE-2026-162146",
