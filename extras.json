@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T22:09:30+00:00",
+ "generated_at": "2027-01-01T00:10:33+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -54,7 +54,7 @@
   "aqi": 31,
   "pollutant": "OZONE",
   "category": "Good",
-  "observed": "2026-12-31 16:00 EST"
+  "observed": "2026-12-31 18:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -153,22 +153,6 @@
      "Web"
     ],
     "summary": "When you receive a table in an email on Outlook Web or New Outlook for Windows, your ability to select content will be much improved. Soon, you will be able to use your mouse to select content in a column, not just content across a row or the whole table. GA date: January CY2027"
-   },
-   {
-    "title": "Outlook: Quick Actions for Calendar Events",
-    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582580",
-    "published": "2026-12-29T00:05:34+00:00",
-    "categories": [
-     "In development",
-     "General Availability",
-     "Worldwide (Standard Multi-Tenant)",
-     "GCC",
-     "GCC High",
-     "Outlook",
-     "Android",
-     "iOS"
-    ],
-    "summary": "Enable users to quickly edit, duplicate, RSVP to, and manage events directly from the calendar grid without opening event details. Simply long-press an event when viewing your calendar, and select the action from the context menu. GA date: January CY2027"
    }
   ]
  },
@@ -372,30 +356,6 @@
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-162357"
    },
    {
-    "id": "CVE-2026-162146",
-    "score": 8.7,
-    "cvss": "4.0",
-    "published": "2026-12-29T22:19:32.877",
-    "summary": "Needle before 2.9.2, 3.0.0 before 3.5.3, and 4.0.0 before 4.0.1 contains an uncaught exception in send_request() in lib/needle.js when decompressed text exceeds Node.js maximum string length. Attackers controlling a requested server can return a small brotli-compressed response that expands past this limit, crashing the Node.js process under default options.",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-162146"
-   },
-   {
-    "id": "CVE-2026-162147",
-    "score": 8.7,
-    "cvss": "4.0",
-    "published": "2026-12-29T22:19:33.043",
-    "summary": "Needle before 2.9.2, 3.0.0 before 3.5.3, and 4.0.0 before 4.0.1 contains an uncaught exception in the send_request() response handler in lib/needle.js. Malicious servers can return redirects with invalid Location headers, https redirects with custom http.Agent, or crafted 401 Digest challenges to crash the Node.js process.",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-162147"
-   },
-   {
-    "id": "CVE-2026-162149",
-    "score": 8.7,
-    "cvss": "4.0",
-    "published": "2026-12-29T22:19:33.407",
-    "summary": "adm-zip 0.5.15 before 0.6.2 contains an inefficient algorithmic complexity vulnerability in makeTemporaryFolders() in zipFile.js that costs quadratic time and memory per entry name depth. Attackers can supply a crafted 64 KB archive with an entry name of tens of thousands of segments to block the Node.js event loop and consume gigabytes of memory.",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-162149"
-   },
-   {
     "id": "CVE-2026-162431",
     "score": 8.7,
     "cvss": "4.0",
@@ -410,38 +370,6 @@
     "published": "2026-12-30T09:18:22.050",
     "summary": "A malicious actor with local access and low privileges could exploit an Incorrect Ownership Assignment vulnerability found in UniFi OS to escalate privileges on the host device.",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-162358"
-   },
-   {
-    "id": "CVE-2026-162250",
-    "score": 7.5,
-    "cvss": "3.1",
-    "published": "2026-12-29T22:19:38.383",
-    "summary": "ws is an open source WebSocket client and server for Node.js. From 2.0.0 until 5.2.10, 6.2.9, 7.5.16, and 8.23.4, ws with permessage-deflate enabled allows a remote peer to send a compact compressed frame whose zlib inflation continues after maxPayload is exceeded. The continued inflation can perform gigabytes of work per frame, occupy shared decompression concurrency slots, starve other connectio",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-162250"
-   },
-   {
-    "id": "CVE-2026-162251",
-    "score": 7.5,
-    "cvss": "3.1",
-    "published": "2026-12-29T22:19:38.560",
-    "summary": "ws is an open source WebSocket client and server for Node.js. From 2.0.0 until 5.2.10, 6.2.9, 7.5.16, and 8.23.4, a remote WebSocket peer can cause ws to process a large number of tiny buffered chunks with quadratic time complexity because the frame receiver repeatedly removes the first queue element with Array.prototype.shift(). TLS makes the attack practical because decrypted records are surface",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-162251"
-   },
-   {
-    "id": "CVE-2026-162252",
-    "score": 7.5,
-    "cvss": "3.1",
-    "published": "2026-12-29T22:19:38.763",
-    "summary": "ws is an open source WebSocket client and server for Node.js. From 5.0.0 until 5.2.9, 6.2.8, 7.5.15, and 8.23.2, a remote peer can send properly timed WebSocket frames that trigger an uncaught TypeError. The advisory demonstrates one trigger sequence using a compressed frame followed by invalid UTF-8 and additional bytes. The resulting exception can crash the peer's process and cause a denial of s",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-162252"
-   },
-   {
-    "id": "CVE-2026-162253",
-    "score": 7.5,
-    "cvss": "3.1",
-    "published": "2026-12-29T22:19:38.950",
-    "summary": "ws is an open source WebSocket client and server for Node.js. Prior to 5.2.9, 6.2.8, 7.5.15, and 8.23.2, a remote peer can send an incomplete fragmented WebSocket message that causes each small non-final fragment to retain a much larger backing buffer. Only the fragment bytes count toward maxPayload, so many large buffers can remain alive until the message completes or memory is exhausted, denying",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-162253"
    },
    {
     "id": "CVE-2026-162657",
