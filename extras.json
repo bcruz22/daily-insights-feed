@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T18:11:38+00:00",
+ "generated_at": "2027-01-01T20:11:16+00:00",
  "versions": {
   "tailscale": {
    "status": "ok",
@@ -51,10 +51,10 @@
  },
  "aqi": {
   "status": "ok",
-  "aqi": 36,
-  "pollutant": "PM2.5",
+  "aqi": 34,
+  "pollutant": "OZONE",
   "category": "Good",
-  "observed": "2027-01-01 12:00 EST"
+  "observed": "2027-01-01 14:00 EST"
  },
  "nodejs": {
   "status": "ok",
@@ -319,14 +319,6 @@
     "published": "2027-01-01T03:17:38.017",
     "summary": "Needle before 2.9.2 and 3.5.2 contains an uncaught exception in send_request() and StreamDecoder that allows malicious servers to crash clients via inherited property names. Attackers can return Content-Encoding, Content-Type, or charset values of constructor to trigger a TypeError that terminates the requesting Node.js process.",
     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-163744"
-   },
-   {
-    "id": "CVE-2026-162657",
-    "score": 7.1,
-    "cvss": "4.0",
-    "published": "2026-12-30T19:18:43.977",
-    "summary": "MCPHub 0.12.6 before 1.3.2 contains a regular expression injection vulnerability in the prompts/get handler in src/services/mcpPrompts.ts, allowing authenticated clients to cause denial of service. Attackers can send prompts/get requests with catastrophic-backtracking argument names interpolated unescaped into RegExp, blocking the Node.js event loop for all sessions.",
-    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-162657"
    }
   ]
  }
